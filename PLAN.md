@@ -2,12 +2,22 @@
 
 A small, self-hosted, single-tenant learning platform. Course pages and a quiz engine are the core, with Moodle XML import for questions.
 
+## Status (updated 2026-12-02)
+Phases 1 to 5 are built and the 32 tests pass. Phase 6 and the items in "Open items" remain. Not verified yet: a Docker deployment run, a browser walk-through, and a review of every view's permission checks.
+
 ## Scope
 - **In**: courses with rich-text pages, YouTube videos and file attachments; quiz engine with auto-grading; Moodle XML import; teacher and student roles.
-- **Out**: gradebook, messaging, manual grading (no essay type), Moodle XML export, self-registration, multi-tenancy.
+- **Out**: gradebook, messaging, manual grading (no essay type), Moodle XML export, self-registration, multi-tenancy, forums, direct import of `.mbz` backups.
+- **Added during the build** (not in the original plan):
+  - Administrator role: bootstrap admin with forced password change, administrators invite teachers and assign them to courses.
+  - Student onboarding: roster CSV import and shareable invitation links.
+  - Course tools: backup and restore as ZIP (optionally with the roster and quiz results), course copy, student preview.
+  - Lesson plan import: a Word `.docx` becomes a draft course, one section per day with subsections.
+  - Nested sections, quiz heading levels, and a question bank per imported filename, scoped to a course.
+  - `expire_quiz_attempts` management command, an administrator manual (`.docx`), and private-network deployment docs.
 
 ## Stack
-- Python, Django, HTMX, Alpine.js
+- Python, Django, HTMX, plain JavaScript (Alpine.js was dropped, not needed)
 - SQLite for dev, Postgres for deployment
 - Docker Compose on a VPS: gunicorn, Postgres, Caddy (HTTPS), media volume
 - `lxml` for XML parsing, `nh3` for HTML sanitizing, pytest-django for tests
@@ -83,12 +93,14 @@ Attempt (status, started_at, deadline_at, submitted_at, score, max_score, shuffl
 - Importing `.mbz` files directly stays out of scope. The converter script in `tools/` is a one-off and not part of the app. It reads only `questions.xml` and extracts nothing else.
 
 ## Phases
+Status: phases 1 to 5 built. Phase 6 pending.
+
 1. **Foundation**: scaffold, Docker Compose with Caddy, custom user model, invite and verify flow, roles, CI.
 2. **Courses**: course, section and block CRUD, rich text, YouTube blocks, file attachments, enrolment, student dashboard, drag-and-drop ordering.
 3. **Quiz core**: models, multichoice (single and multiple-answer) and truefalse, quiz builder, questions per page and navigation settings, attempt flow with shuffling, autosave, grading, results and teacher attempts table.
 4. **Moodle XML import**: importer with preview and duplicate detection, tested on the sample files and all 41 converted real files, plus generated fixtures.
-5. **More types and options** (not used by the real course, so lower priority): shortanswer, numerical, matching, cloze, and **optional question pools** (a quiz draws N random questions from a category per student).
-6. **Hardening**: accessibility, backups, deployment docs.
+5. **More types and options** (built; not used by the real course): shortanswer, numerical, matching, cloze, and **optional question pools** (a quiz draws N random questions from a category per student).
+6. **Hardening** (pending): permission review, accessibility, Docker deployment test on a VPS, backup routine. Backup and deployment docs exist but are untested.
 
 ## Project layout
 ```
@@ -104,6 +116,9 @@ lumilearn/
 ```
 
 ## Open items
+- Pasted YouTube links are not yet converted into video blocks (the editor pastes plain text only).
+- Permission review: confirm that file downloads and every view check enrolment and role.
+- Full Docker Compose deployment and browser walk-through have not been tested.
 - Later idea: a class storage folder for file sharing (large files, software), possibly after phase 6.
 - The sample backup has no images or cloze, so those need generated fixtures.
 - Vimeo or file-upload video is assumed out of scope.
