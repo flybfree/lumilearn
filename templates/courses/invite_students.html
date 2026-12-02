@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}{% if bulk %}Import roster{% else %}Invite student{% endif %} | LumiLearn{% endblock %}
+{% block content %}
+<p><a href="{% url 'courses:enrolments' course.pk %}">Back to enrolments</a></p>
+<h1>{% if bulk %}Import roster{% else %}Invite student{% endif %} for {{ course.title }}</h1>
+{% if results %}
+  <h2>Enrolled students</h2>
+  <p>Share each invitation link privately with the student listed next to it.</p>
+  {% if not course.is_published %}
+    <p>The course is still a draft. Students can open it after it is published.</p>
+  {% endif %}
+  <ul>
+    {% for result in results %}
+      <li>
+        <strong>{{ result.student.name }}</strong> ({{ result.student.email }})
+        {% if result.link %}
+          <div data-copy-link>
+            <input type="text" readonly aria-label="Invitation link for {{ result.student.name }}" value="{{ result.link }}">
+            <button type="button">Copy invitation link</button>
+            <span role="status"></span>
+          </div>
+        {% elif result.student.is_active %}
+          <span>Can sign in with their existing account.</span>
+        {% else %}
+          <span>Account inactive. An administrator can review the account.</span>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+  <script src="{% static 'courses/copy-invite.js' %}" defer></script>
+{% else %}
+  {% if bulk %}
+    <p>Upload a UTF-8 CSV with <code>name,email</code> in the first row. Additional columns are ignored.</p>
+  {% else %}
+    <p>Enter a name and email to enrol the student and generate a link you can share. Students with active accounts can sign in as usual.</p>
+  {% endif %}
+  <form method="post"{% if bulk %} enctype="multipart/form-data"{% endif %}>
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">{% if bulk %}Import and enrol{% else %}Enrol and generate link{% endif %}</button>
+  </form>
+{% endif %}
+{% endblock %}

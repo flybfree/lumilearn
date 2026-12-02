@@ -2,6 +2,10 @@
 {% block content %}
 <h1>Enrolments for {{ course.title }}</h1>
 <p><a href="{% url 'courses:detail' course.pk %}">Back to course</a></p>
+<p class="page-actions">
+  <a class="primary-action" href="{% url 'courses:invite_student' course.pk %}">Invite student by link</a>
+  <a href="{% url 'courses:import_roster' course.pk %}">Import CSV roster</a>
+</p>
 <form method="post">
   {% csrf_token %}
   {{ form.as_p }}

@@ -50,12 +50,16 @@ class InviteForm(forms.Form):
         return email
 
 
-def send_invite(request, student):
+def invitation_link(student):
     path = reverse("accept_invite", args=[
         urlsafe_base64_encode(force_bytes(student.pk)),
         invite_tokens.make_token(student),
     ])
-    url = f"{settings.PUBLIC_BASE_URL}{path}"
+    return f"{settings.PUBLIC_BASE_URL}{path}"
+
+
+def send_invite(request, student):
+    url = invitation_link(student)
     try:
         delivered = send_mail(
             "Your LumiLearn invitation",

@@ -20,6 +20,11 @@ teachers** on a course. Teachers can edit the courses they are assigned to. The
 **Students** page sends student invitations. In development Django prints
 invitation emails to the server console.
 
+From a course's **Enrolments** page, use **Invite student by link** or upload a
+UTF-8 CSV under **Import CSV roster**. Include the columns `name,email`.
+Existing student accounts are matched by email. Share pending students'
+invitation links privately so they can set their own passwords.
+
 Run the tests with `python -m pytest`.
 
 Teachers can create a course from the Courses dashboard, add sections and content, and

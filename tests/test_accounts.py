@@ -6,6 +6,7 @@ from unittest.mock import patch
 import pytest
 from django.core import mail
 from django.core.management import call_command
+from django.core.files.uploadedfile import SimpleUploadedFile
 from django.urls import reverse
 
 from apps.accounts.models import User
@@ -63,6 +64,58 @@ def test_expired_invite_can_be_resent(client, teacher, settings):
     assert b"expired" in client.get(expired_url).content
     assert client.post(reverse("resend_invite", args=[student.pk])).status_code == 302
     assert client.get(latest_invite()).status_code == 302
+
+
+def test_student_invite_opens_access_to_an_enrolled_course(client, teacher):
+    course = Course.objects.create(title="Invitation test course", is_published=True)
+    email = "course-invite@example.test"
+    assert client.post(reverse("students"), {"name": "Invite Test Student", "email": email}).status_code == 302
+    student = User.objects.get(email=email)
+    assert not student.is_active
+    assert mail.outbox[-1].to == [email]
+    assert client.post(reverse("courses:enrolments", args=[course.pk]), {"student": student.pk}).status_code == 302
+    invitation = latest_invite()
+
+    client.logout()
+    setup = client.get(invitation)
+    assert setup.status_code == 302
+    assert client.post(setup.url, {"new_password1": PASSWORD, "new_password2": PASSWORD}).url == reverse("login")
+    assert client.login(email=email, password=PASSWORD)
+    assert b"Invitation test course" in client.get(reverse("home")).content
+    assert client.get(reverse("courses:detail", args=[course.pk])).status_code == 200
+
+
+def test_link_invite_enrols_without_sending_mail(client, teacher, mailoutbox):
+    course = Course.objects.create(title="Published course", is_published=True)
+    response = client.post(reverse("courses:invite_student", args=[course.pk]), {
+        "name": "Link Student", "email": "link@example.test",
+    })
+    assert response.status_code == 200 and "no-store" in response["Cache-Control"]
+    assert not mailoutbox
+    student = course.students.get()
+    invitation = re.search(rb'value="(http[^"]+/invite/[^"]+)"', response.content)[1].decode()
+    client.logout()
+    setup = client.get(invitation)
+    assert client.post(setup.url, {"new_password1": PASSWORD, "new_password2": PASSWORD}).url == reverse("login")
+    assert client.login(email=student.email, password=PASSWORD)
+    assert client.get(reverse("courses:detail", args=[course.pk])).status_code == 200
+
+
+def test_csv_roster_matches_students_and_rolls_back_invalid_rows(client, teacher, mailoutbox):
+    course = Course.objects.create(title="Roster course")
+    existing = User.objects.create_user("existing@example.test", "Existing", PASSWORD, is_active=True)
+    url = reverse("courses:import_roster", args=[course.pk])
+    bad = b"name,email\nNew,new@example.test\nTeacher,teacher@example.com\n"
+    response = client.post(url, {"roster": SimpleUploadedFile("roster.csv", bad)})
+    assert b"belongs to a staff account" in response.content
+    assert not course.students.exists() and not User.objects.filter(email="new@example.test").exists()
+    good = b'\xef\xbb\xbfName,Email,Notes\n"New, Student",new@example.test,Lab\nUpdated,EXISTING@example.test,Lab\n'
+    response = client.post(url, {"roster": SimpleUploadedFile("roster.csv", good)})
+    assert response.content.count(b"Copy invitation link") == 1
+    assert b"Can sign in with their existing account" in response.content
+    assert set(course.students.values_list("email", flat=True)) == {"new@example.test", existing.email}
+    existing.refresh_from_db()
+    assert existing.name == "Existing" and not mailoutbox
 
 
 def test_delivery_failure_can_be_retried_without_duplicate_account(client, teacher):
