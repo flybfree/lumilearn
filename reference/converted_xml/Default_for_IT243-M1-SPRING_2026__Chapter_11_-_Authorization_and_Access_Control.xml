@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 11 - Authorization and Access Control]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Q1 Authentication vs Authorization]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the primary difference between authentication and authorization?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Authentication verifies identity, while authorization determines access rights]]></text>
+<feedback format="html"><text><![CDATA[Correct. Authentication is identity verification; authorization determines permissions.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Authentication assigns permissions, authorization logs activity]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Authentication encrypts data, authorization decrypts it]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Authentication manages roles, authorization manages passwords]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q2 Access Control Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[What does an access control system primarily determine?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Who can access a resource and what they can do]]></text>
+<feedback format="html"><text><![CDATA[Correct. It governs both identity access and permission levels.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[How passwords are stored]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[How data is encrypted]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Network bandwidth usage]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q3 Implicit Deny]]></text></name>
+<questiontext format="html"><text><![CDATA[What does "implicit deny" mean?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Access is denied unless explicitly allowed]]></text>
+<feedback format="html"><text><![CDATA[Correct. This reduces accidental exposure.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[All access is allowed unless denied]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only admins can deny access]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Users must request access every time]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q4 ACL Definition]]></text></name>
+<questiontext format="html"><text><![CDATA[What is an Access Control List (ACL)?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[A list defining which users or systems can access a resource]]></text>
+<feedback format="html"><text><![CDATA[Correct. ACLs map subjects to permissions.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A password storage system]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A type of encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A monitoring tool]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q5 Administrative Controls]]></text></name>
+<questiontext format="html"><text><![CDATA[Which is an example of an administrative control?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Security awareness training]]></text>
+<feedback format="html"><text><![CDATA[Correct. Administrative controls define policies and procedures.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall rules]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encryption software]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Locks and cameras]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q6 Logical Controls]]></text></name>
+<questiontext format="html"><text><![CDATA[Which is a logical (technical) control?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Firewall]]></text>
+<feedback format="html"><text><![CDATA[Correct. Logical controls enforce access via systems.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Security policy]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Guard patrol]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Background checks]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q7 Preventative Control]]></text></name>
+<questiontext format="html"><text><![CDATA[Which control type aims to stop incidents before they occur?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Preventative]]></text>
+<feedback format="html"><text><![CDATA[Correct. Preventative controls block threats.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Detective]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Corrective]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Compensating]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q8 False Negative]]></text></name>
+<questiontext format="html"><text><![CDATA[What is a false negative?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[A real issue that is not detected]]></text>
+<feedback format="html"><text><![CDATA[Correct. This creates dangerous blind spots.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[An alert with no issue]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A denied login attempt]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A misconfigured password]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q9 Least Privilege]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the principle of least privilege?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Grant only the minimum access necessary]]></text>
+<feedback format="html"><text><![CDATA[Correct. This limits damage from compromise.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Grant all access to admins]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Share access among users]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Deny all access permanently]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q10 Separation of Duties]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the purpose of separation of duties?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Prevent one person from controlling an entire process]]></text>
+<feedback format="html"><text><![CDATA[Correct. It reduces fraud and abuse risk.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Increase administrative privileges]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Speed up system access]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Eliminate authentication]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q11 Onboarding]]></text></name>
+<questiontext format="html"><text><![CDATA[What is onboarding?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Creating accounts and granting access]]></text>
+<feedback format="html"><text><![CDATA[Correct. It includes training and permissions setup.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Removing user accounts]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Auditing logs]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting data]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q12 Offboarding Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[Why is delayed offboarding dangerous?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Accounts may still be active and abused]]></text>
+<feedback format="html"><text><![CDATA[Correct. This is a common breach vector.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It slows login times]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It increases storage costs]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It weakens encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q13 DAC]]></text></name>
+<questiontext format="html"><text><![CDATA[Who controls permissions in DAC?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The resource owner]]></text>
+<feedback format="html"><text><![CDATA[Correct. Owners decide access in DAC.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The central authority]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The system automatically]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The firewall]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q14 MAC]]></text></name>
+<questiontext format="html"><text><![CDATA[What defines access in MAC?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Clearance and classification labels]]></text>
+<feedback format="html"><text><![CDATA[Correct. MAC is centrally controlled.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[User preferences]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Group membership]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Password strength]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q15 RBAC]]></text></name>
+<questiontext format="html"><text><![CDATA[What is RBAC based on?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Roles]]></text>
+<feedback format="html"><text><![CDATA[Correct. Users inherit permissions from roles.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[IP addresses]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[File ownership]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encryption keys]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q16 ABAC]]></text></name>
+<questiontext format="html"><text><![CDATA[What does ABAC use for decisions?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Attributes of users and resources]]></text>
+<feedback format="html"><text><![CDATA[Correct. ABAC is context-aware.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only roles]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only ownership]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Passwords]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q17 Rule-Based Control]]></text></name>
+<questiontext format="html"><text><![CDATA[Where is rule-based access control commonly used?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Firewalls and routers]]></text>
+<feedback format="html"><text><![CDATA[Correct. Rules are evaluated sequentially.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Databases only]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Password managers]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Email clients]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q18 Shared Accounts]]></text></name>
+<questiontext format="html"><text><![CDATA[What is a major risk of shared accounts?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Lack of accountability]]></text>
+<feedback format="html"><text><![CDATA[Correct. Actions cannot be traced to individuals.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Stronger security]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Faster logins]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Better auditing]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q19 Service Accounts]]></text></name>
+<questiontext format="html"><text><![CDATA[What is best practice for service accounts?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Grant minimal privileges]]></text>
+<feedback format="html"><text><![CDATA[Correct. Limits escalation risk.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Give admin rights]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Share passwords]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Disable logging]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q20 Rights vs Permissions]]></text></name>
+<questiontext format="html"><text><![CDATA[What is a "right"?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Ability to perform system actions]]></text>
+<feedback format="html"><text><![CDATA[Correct. Rights apply to actions like login.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[File access level]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encryption key]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Network rule]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q21 File Permission]]></text></name>
+<questiontext format="html"><text><![CDATA[Which permission allows changing permissions and ownership?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Full control]]></text>
+<feedback format="html"><text><![CDATA[Correct. Full control includes ownership changes.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Read]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Modify]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Execute]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q22 Firewall Rule Order]]></text></name>
+<questiontext format="html"><text><![CDATA[Why does rule order matter in firewalls?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[First matching rule is applied]]></text>
+<feedback format="html"><text><![CDATA[Correct. Misordering can allow unintended access.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Rules are random]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only last rule matters]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Rules are ignored]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q23 Group Policy]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the purpose of group policy?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Centralized management of settings]]></text>
+<feedback format="html"><text><![CDATA[Correct. It enforces policies across systems.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypt files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Monitor traffic]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Assign IP addresses]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q24 Policy Precedence]]></text></name>
+<questiontext format="html"><text><![CDATA[Which policy overrides others in conflicts?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Later-applied policies]]></text>
+<feedback format="html"><text><![CDATA[Correct. Order determines precedence.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Local policy]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Oldest policy]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Smallest scope]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q25 Database Security]]></text></name>
+<questiontext format="html"><text><![CDATA[What should be used to assign database privileges?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Roles]]></text>
+<feedback format="html"><text><![CDATA[Correct. Roles simplify privilege management.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Passwords]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[IP filters]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Logs]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q26 Account Lockout]]></text></name>
+<questiontext format="html"><text><![CDATA[What does lockout threshold define?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Number of failed login attempts allowed]]></text>
+<feedback format="html"><text><![CDATA[Correct. It helps prevent brute force attacks.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Password length]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Session timeout]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[User roles]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q27 Privilege Creep]]></text></name>
+<questiontext format="html"><text><![CDATA[What is privilege creep?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Accumulation of excessive permissions over time]]></text>
+<feedback format="html"><text><![CDATA[Correct. It increases risk significantly.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Password reuse]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encryption failure]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Network congestion]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q28 Location-Based Access]]></text></name>
+<questiontext format="html"><text><![CDATA[What is a limitation of location-based policies?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Location alone does not guarantee trust]]></text>
+<feedback format="html"><text><![CDATA[Correct. It is only one signal.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They cannot be implemented]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They replace authentication]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They eliminate encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q29 Monitoring]]></text></name>
+<questiontext format="html"><text><![CDATA[Why is continuous monitoring important?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Access control must be reviewed and updated regularly]]></text>
+<feedback format="html"><text><![CDATA[Correct. Security is an ongoing process.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It reduces storage usage]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It speeds up systems]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It removes authentication]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q30 Misconfiguration Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[What was the key issue in the firewall misconfiguration example?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[A broad allow rule placed before a deny rule]]></text>
+<feedback format="html"><text><![CDATA[Correct. Rule order allowed unintended traffic.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encryption failure]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Weak passwords]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Missing antivirus]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+</quiz>

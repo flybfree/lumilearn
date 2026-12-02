@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/2026-Cengage/Mod_13_Incident_Preparation_and_Investigation]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[A company has been involved in a three-month project to ensure they do not ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company has been involved in a three-month project to ensure they do not suffer downtime due to threats that could hamper their operations. They are now ready to test some of the elements in the project. Which of the following most likely represents what the company is doing?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are implementing mission-essential backup functions to ensure high availability.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Creating a Business Continuity Plan (BCP) involves identifying exposure to threats, creating preventive and recovery procedures, and then testing them to determine if they are sufficient.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are implementing and testing systems that provide redundancy.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Creating a Business Continuity Plan (BCP) involves identifying exposure to threats, creating preventive and recovery procedures, and then testing them to determine if they are sufficient.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are in the process of developing a BCP.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Creating a Business Continuity Plan (BCP) involves identifying exposure to threats, creating preventive and recovery procedures, and then testing them to determine if they are sufficient.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are verifying their hot site availability.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Creating a Business Continuity Plan (BCP) involves identifying exposure to threats, creating preventive and recovery procedures, and then testing them to determine if they are sufficient.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Three members of a larger task force at an enterprise are responsible for ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Three members of a larger task force at an enterprise are responsible for ensuring a variety of technologies, diverse vendors, and encryption capabilities are part of the company's networking infrastructure. Which of the following is most likely to be a true statement regarding their activities?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >This is part of a plan to ensure their operations are not disrupted if a major disaster occurs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Business continuity is the ability of an organization to maintain its operations and services in the face of a disruptive event or a major disaster. A Business Continuity Plan must also include diversity in the form of different technologies, third-party vendors, controls, and even cryptographic solutions.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To ensure their infrastructure is scalable and able to meet growth demands of the future.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Business continuity is the ability of an organization to maintain its operations and services in the face of a disruptive event or a major disaster. A Business Continuity Plan must also include diversity in the form of different technologies, third-party vendors, controls, and even cryptographic solutions.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are locking down their network to make it more difficult for threat actors to break in.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Business continuity is the ability of an organization to maintain its operations and services in the face of a disruptive event or a major disaster. A Business Continuity Plan must also include diversity in the form of different technologies, third-party vendors, controls, and even cryptographic solutions.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are exploring different cloud technology options that encompass the stated requirements.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Business continuity is the ability of an organization to maintain its operations and services in the face of a disruptive event or a major disaster. A Business Continuity Plan must also include diversity in the form of different technologies, third-party vendors, controls, and even cryptographic solutions.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following events could hamper a mission-essential function? ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following events could hamper a mission-essential function? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The antenna used to broadcast a rocket ship launch on TV takes a tumble.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A mission-essential function is the activity that serves as the core purpose of the enterprise. A failure in an airline reservation system can result in flight cancellations. If a water treatment plant shuts down, it can't deliver on its core mission. A Business Impact Analysis will help determine the mission-essential function.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >An attacker compromises the email server at an academic institution.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A mission-essential function is the activity that serves as the core purpose of the enterprise. A failure in an airline reservation system can result in flight cancellations. If a water treatment plant shuts down, it can't deliver on its core mission. A Business Impact Analysis will help determine the mission-essential function.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The reservation system for an airline is affected by ransomware.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A mission-essential function is the activity that serves as the core purpose of the enterprise. A failure in an airline reservation system can result in flight cancellations. If a water treatment plant shuts down, it can't deliver on its core mission. A Business Impact Analysis will help determine the mission-essential function.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A cyberattack on a SCADA system shuts down a water treatment plant .</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A mission-essential function is the activity that serves as the core purpose of the enterprise. A failure in an airline reservation system can result in flight cancellations. If a water treatment plant shuts down, it can't deliver on its core mission. A Business Impact Analysis will help determine the mission-essential function.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The tracking system for a package delivery company experiences a failover event.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A mission-essential function is the activity that serves as the core purpose of the enterprise. A failure in an airline reservation system can result in flight cancellations. If a water treatment plant shuts down, it can't deliver on its core mission. A Business Impact Analysis will help determine the mission-essential function.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A data center suffered damage due to a natural disaster. The IT staff is in ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A data center suffered damage due to a natural disaster. The IT staff is in the process of restoring service, but they need to follow a specific series of steps due to critical dependencies. The content of which document are they most likely to follow?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >BIA</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A disaster recovery plan (DRP) is involved with restoring IT functions and services. A DRP is a written document that details the process for restoring IT resources following an event that causes a significant disruption in service. Most DRPs cover a standard set of topics, including the sequence in restoring systems.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >BCP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A disaster recovery plan (DRP) is involved with restoring IT functions and services. A DRP is a written document that details the process for restoring IT resources following an event that causes a significant disruption in service. Most DRPs cover a standard set of topics, including the sequence in restoring systems.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DRP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A disaster recovery plan (DRP) is involved with restoring IT functions and services. A DRP is a written document that details the process for restoring IT resources following an event that causes a significant disruption in service. Most DRPs cover a standard set of topics, including the sequence in restoring systems.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >COOP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A disaster recovery plan (DRP) is involved with restoring IT functions and services. A DRP is a written document that details the process for restoring IT resources following an event that causes a significant disruption in service. Most DRPs cover a standard set of topics, including the sequence in restoring systems.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[In the process of responding to a security event, Fram identifies the cause ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In the process of responding to a security event, Fram identifies the cause of the event and temporarily disconnects the system that may be causing damage from the network. What action did Fram take in terms of response?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Containment</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Eradication is the process of finding the cause of the incident and temporarily removing any systems that may be causing damage. This is one of the action steps that should be spelled out as part of the incident response process.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Eradication</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Eradication is the process of finding the cause of the incident and temporarily removing any systems that may be causing damage. This is one of the action steps that should be spelled out as part of the incident response process.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Quarantine</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Eradication is the process of finding the cause of the incident and temporarily removing any systems that may be causing damage. This is one of the action steps that should be spelled out as part of the incident response process.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Isolation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Eradication is the process of finding the cause of the incident and temporarily removing any systems that may be causing damage. This is one of the action steps that should be spelled out as part of the incident response process.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An organization suffers what appears to be a security breach. However, upon ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An organization suffers what appears to be a security breach. However, upon further analysis, they quickly determine it is not a significant event and no further action is taken. Which of the following most likely allowed them to make this determination?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The lessons learned documented from previous incidents.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An incident response plan should provide clear descriptions of the types and categories of documented incident definitions. It should outline in detail what is, and is not, an incident that requires a response.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The collective experience of the incident response team.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An incident response plan should provide clear descriptions of the types and categories of documented incident definitions. It should outline in detail what is, and is not, an incident that requires a response.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The definitions spelled out in the incident response plan.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An incident response plan should provide clear descriptions of the types and categories of documented incident definitions. It should outline in detail what is, and is not, an incident that requires a response.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Their ability to contain the threat quickly and automatically.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An incident response plan should provide clear descriptions of the types and categories of documented incident definitions. It should outline in detail what is, and is not, an incident that requires a response.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Givon, a skilled technician with extensive knowledge of a company's network, ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Givon, a skilled technician with extensive knowledge of a company's network, is reviewing a recovery procedure in detail. What is the most likely reason why Givon is doing this? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >He is walking through a testing exercise to see if there are any errors or false assumptions.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A walkthrough is an incident response testing exercise where a technician with knowledge of the current system will walk through the proposed recovery procedures to determine if there are omissions, gaps, errors, or false assumptions.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >He is walking through a testing exercise to confirm failover processes are fully spelled out.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A walkthrough is an incident response testing exercise where a technician with knowledge of the current system will walk through the proposed recovery procedures to determine if there are omissions, gaps, errors, or false assumptions.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >He is walking through a testing exercise to confirm the specified simulation will be successful.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A walkthrough is an incident response testing exercise where a technician with knowledge of the current system will walk through the proposed recovery procedures to determine if there are omissions, gaps, errors, or false assumptions.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >He is walking through a testing exercise just before he physically implements it to prevent issues.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A walkthrough is an incident response testing exercise where a technician with knowledge of the current system will walk through the proposed recovery procedures to determine if there are omissions, gaps, errors, or false assumptions.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >He is walking through a testing exercise to confirm there are no omissions or gaps.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A walkthrough is an incident response testing exercise where a technician with knowledge of the current system will walk through the proposed recovery procedures to determine if there are omissions, gaps, errors, or false assumptions.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company has a central office and two satellite branches. The security team ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company has a central office and two satellite branches. The security team simultaneously renders the DNS servers at the three satellite sites inoperable. The goal is to test how effective the same incident response will be at the branch sites. Which term best describes this exercise?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Denial of Service simulation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Parallel processing is an incident response testing exercise where the same tests are conducted simultaneously in multiple environments.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Failover simulation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Parallel processing is an incident response testing exercise where the same tests are conducted simultaneously in multiple environments.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Multi kill chain</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Parallel processing is an incident response testing exercise where the same tests are conducted simultaneously in multiple environments.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Parallel processing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Parallel processing is an incident response testing exercise where the same tests are conducted simultaneously in multiple environments.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An organization is researching a series of documents that spell out the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An organization is researching a series of documents that spell out the process that should be used to define policies and procedures that relate to security. What is the organization most likely trying to accomplish?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They want to adopt a security framework.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An information security framework is a series of documented processes used to define policies and procedures for implementation and management of security controls in an enterprise environment.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are getting ready for a security audit.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An information security framework is a series of documented processes used to define policies and procedures for implementation and management of security controls in an enterprise environment.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They failed an audit and are addressing deficiencies.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An information security framework is a series of documented processes used to define policies and procedures for implementation and management of security controls in an enterprise environment.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They want government contracts but need to comply with certain security requirements.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An information security framework is a series of documented processes used to define policies and procedures for implementation and management of security controls in an enterprise environment.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A series of security students are analyzing entries in a knowledge base of ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A series of security students are analyzing entries in a knowledge base of attacker techniques used against systems. They would like to replicate some of the attacks, but the database makes no reference to the tools used during the attacks. Which of the following statements is most likely to be true?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The database focuses on how attackers interact with systems and not on attack tools.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MITRE ATT&amp;CK is a knowledge base of attacker techniques that have been broken down and classified in detail. The attacks are offensively oriented actions that can be used against platforms. The focus of ATT&amp;CK is not on the tools and malware that attackers use but on how they interact with systems during an operation.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The students need to access the Diamond Model of Intrusion Analysis database instead.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MITRE ATT&amp;CK is a knowledge base of attacker techniques that have been broken down and classified in detail. The attacks are offensively oriented actions that can be used against platforms. The focus of ATT&amp;CK is not on the tools and malware that attackers use but on how they interact with systems during an operation.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The information is available, but the students need privileged credentials to access it.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MITRE ATT&amp;CK is a knowledge base of attacker techniques that have been broken down and classified in detail. The attacks are offensively oriented actions that can be used against platforms. The focus of ATT&amp;CK is not on the tools and malware that attackers use but on how they interact with systems during an operation.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The intention is to help protect against attacks, not provide information to malicious actors.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MITRE ATT&amp;CK is a knowledge base of attacker techniques that have been broken down and classified in detail. The attacks are offensively oriented actions that can be used against platforms. The focus of ATT&amp;CK is not on the tools and malware that attackers use but on how they interact with systems during an operation.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following are true statements regarding the MITRE ATT&amp;CK and the...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following are true statements regarding the MITRE ATT&amp;CK and the Diamond Model of Intrusion Analysis frameworks? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Victims and capabilities are elements associated with the Diamond Model of Intrusion Analysis.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Diamond Model of Intrusion Analysis is a framework for examining network intrusion events. This framework derives its name and shape from the four core interconnected elements that comprise any event: adversary, infrastructure, capability, and victim.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Adversary and infrastructure are elements associated with the MITRE ATT&amp;CK framework.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Diamond Model of Intrusion Analysis is a framework for examining network intrusion events. This framework derives its name and shape from the four core interconnected elements that comprise any event: adversary, infrastructure, capability, and victim.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MITRE ATT&amp;CK pieces together information to understand the threat in its full context.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Diamond Model of Intrusion Analysis is a framework for examining network intrusion events. This framework derives its name and shape from the four core interconnected elements that comprise any event: adversary, infrastructure, capability, and victim.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The Diamond Model of Intrusion Analysis uses a variety of interconnected elements.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Diamond Model of Intrusion Analysis is a framework for examining network intrusion events. This framework derives its name and shape from the four core interconnected elements that comprise any event: adversary, infrastructure, capability, and victim.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MITRE ATT&amp;CK focuses on network intrusion events but not the tools used.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Diamond Model of Intrusion Analysis is a framework for examining network intrusion events. This framework derives its name and shape from the four core interconnected elements that comprise any event: adversary, infrastructure, capability, and victim.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An attacker is trying to break into a network by following the typical ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker is trying to break into a network by following the typical process threat actors engage. Which of the following should be disrupted to help minimize the impact of the breach?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Command &amp; control</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Cyber Kill Chain outlines the steps of an attack. Disrupting any one of the steps will interrupt the entire attack process, but the ability to disrupt the early steps of the chain is the most effective and least costly. The Cyber Kill Chain follows these steps: reconnaissance, weaponization, delivery, exploitation, installation, command &amp; control, and actions on objectives. Thus, if weaponization is disrupted, subsequent steps in the chain cannot be carried out.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Weaponization</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Cyber Kill Chain outlines the steps of an attack. Disrupting any one of the steps will interrupt the entire attack process, but the ability to disrupt the early steps of the chain is the most effective and least costly. The Cyber Kill Chain follows these steps: reconnaissance, weaponization, delivery, exploitation, installation, command &amp; control, and actions on objectives. Thus, if weaponization is disrupted, subsequent steps in the chain cannot be carried out.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Exploitation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Cyber Kill Chain outlines the steps of an attack. Disrupting any one of the steps will interrupt the entire attack process, but the ability to disrupt the early steps of the chain is the most effective and least costly. The Cyber Kill Chain follows these steps: reconnaissance, weaponization, delivery, exploitation, installation, command &amp; control, and actions on objectives. Thus, if weaponization is disrupted, subsequent steps in the chain cannot be carried out.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Installation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Cyber Kill Chain outlines the steps of an attack. Disrupting any one of the steps will interrupt the entire attack process, but the ability to disrupt the early steps of the chain is the most effective and least costly. The Cyber Kill Chain follows these steps: reconnaissance, weaponization, delivery, exploitation, installation, command &amp; control, and actions on objectives. Thus, if weaponization is disrupted, subsequent steps in the chain cannot be carried out.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A software tester is using a system in a computer lab. The computer lab has ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A software tester is using a system in a computer lab. The computer lab has internet access but is not connected to the corporate network. The tester clicks on a link in an email that renders the computer inoperable. The tester then sits idle for 30 minutes waiting for the IT staff to replace the computer. What preventive measure should have been put in place?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The computer should have been clustered.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Most endpoint devices, like desktop or laptop computers, are commodity items so there is little need for redundancy for these devices. If necessary, the entire device can be quickly replaced in the event of a corruption or failure.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >None, computers can be quickly replaced.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Most endpoint devices, like desktop or laptop computers, are commodity items so there is little need for redundancy for these devices. If necessary, the entire device can be quickly replaced in the event of a corruption or failure.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A backup computer next to the original.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Most endpoint devices, like desktop or laptop computers, are commodity items so there is little need for redundancy for these devices. If necessary, the entire device can be quickly replaced in the event of a corruption or failure.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >More comprehensive technology capacity planning.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Most endpoint devices, like desktop or laptop computers, are commodity items so there is little need for redundancy for these devices. If necessary, the entire device can be quickly replaced in the event of a corruption or failure.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company is in the process of transitioning from having physical on-premises...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company is in the process of transitioning from having physical on-premises servers to the cloud.<br />A particular database server is clustered and has both a public cluster connection and a private cluster connection. Which of the following best explains these connections?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The private connection is used by technicians and administrators for remote management.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A server cluster is the combination of two or more servers that are interconnected to appear as one. The servers are connected through both a public cluster connection so that clients see them as a single unit as well as a private cluster connection so that the servers can exchange data when necessary.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The private connection is for internal users and the public connection is for external users.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A server cluster is the combination of two or more servers that are interconnected to appear as one. The servers are connected through both a public cluster connection so that clients see them as a single unit as well as a private cluster connection so that the servers can exchange data when necessary.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To ensure all traffic flowing through the private connection is protected with encryption.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A server cluster is the combination of two or more servers that are interconnected to appear as one. The servers are connected through both a public cluster connection so that clients see them as a single unit as well as a private cluster connection so that the servers can exchange data when necessary.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The private connection allows the servers in a cluster to communicate with each other.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A server cluster is the combination of two or more servers that are interconnected to appear as one. The servers are connected through both a public cluster connection so that clients see them as a single unit as well as a private cluster connection so that the servers can exchange data when necessary.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A storage company sells large data storage systems each containing thousands ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A storage company sells large data storage systems each containing thousands of SSDs. They calculated the MTBF rating of the SSDs to be about 2 million hours. What does this mean?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It means most SSDs are expected to fail after about 2 million hours of operation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MTBF is the mean time between failures. If 10,000 drives run for 1000 hours each, and 5 failures are reported, the MTBF would be 2 million hours: (10,000 x 1000) hours/5 = 2 million hours.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It means 10,000 SSDs running for 1000 hours can expect to see about 5 failures.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MTBF is the mean time between failures. If 10,000 drives run for 1000 hours each, and 5 failures are reported, the MTBF would be 2 million hours: (10,000 x 1000) hours/5 = 2 million hours.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It means that if 2 million SSDs are running, one SSD is expected to fail each hour.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MTBF is the mean time between failures. If 10,000 drives run for 1000 hours each, and 5 failures are reported, the MTBF would be 2 million hours: (10,000 x 1000) hours/5 = 2 million hours.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It means that after 2 million hours of operation, only one drive is expected to fail.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MTBF is the mean time between failures. If 10,000 drives run for 1000 hours each, and 5 failures are reported, the MTBF would be 2 million hours: (10,000 x 1000) hours/5 = 2 million hours.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company uses a RAID configuration such that only 50 percent of the raw ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company uses a RAID configuration such that only 50 percent of the raw capacity can be used for storage. They want to transition to a different type of RAID level to increase the percentage of usable storage to be greater than 50 percent. What is the current RAID level and what is the desired RAID level?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >From RAID 0 to RAID 1</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">They are currently using RAID 1 and want to transition to RAID 5. RAID 1 is mirroring so every drive needs a mirror (another drive onto which to copy the data). Thus, with RAID 1 the usable storage is only 50 percent of the raw capacity. A RAID 5 configuration using three disks allows 66 percent of the raw capacity to be used. A RAID 5 configuration using four disks allows 75 percent of the raw capacity to be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >From RAID 0 to RAID 5</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">They are currently using RAID 1 and want to transition to RAID 5. RAID 1 is mirroring so every drive needs a mirror (another drive onto which to copy the data). Thus, with RAID 1 the usable storage is only 50 percent of the raw capacity. A RAID 5 configuration using three disks allows 66 percent of the raw capacity to be used. A RAID 5 configuration using four disks allows 75 percent of the raw capacity to be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >From RAID 1 to RAID 5</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">They are currently using RAID 1 and want to transition to RAID 5. RAID 1 is mirroring so every drive needs a mirror (another drive onto which to copy the data). Thus, with RAID 1 the usable storage is only 50 percent of the raw capacity. A RAID 5 configuration using three disks allows 66 percent of the raw capacity to be used. A RAID 5 configuration using four disks allows 75 percent of the raw capacity to be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >From RAID 5 to RAID 6</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">They are currently using RAID 1 and want to transition to RAID 5. RAID 1 is mirroring so every drive needs a mirror (another drive onto which to copy the data). Thus, with RAID 1 the usable storage is only 50 percent of the raw capacity. A RAID 5 configuration using three disks allows 66 percent of the raw capacity to be used. A RAID 5 configuration using four disks allows 75 percent of the raw capacity to be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >From RAID 5 to RAID 10</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">They are currently using RAID 1 and want to transition to RAID 5. RAID 1 is mirroring so every drive needs a mirror (another drive onto which to copy the data). Thus, with RAID 1 the usable storage is only 50 percent of the raw capacity. A RAID 5 configuration using three disks allows 66 percent of the raw capacity to be used. A RAID 5 configuration using four disks allows 75 percent of the raw capacity to be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >From RAID 6 to RAID 10</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">They are currently using RAID 1 and want to transition to RAID 5. RAID 1 is mirroring so every drive needs a mirror (another drive onto which to copy the data). Thus, with RAID 1 the usable storage is only 50 percent of the raw capacity. A RAID 5 configuration using three disks allows 66 percent of the raw capacity to be used. A RAID 5 configuration using four disks allows 75 percent of the raw capacity to be used.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An organization analyzes flight data collected for a small commercial airline...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An organization analyzes flight data collected for a small commercial airline. They want to ensure the data is available in at least two locations simultaneously for reasons that include backup availability. Which of the following best describes what they should use?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SAN</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A storage area network (SAN) is a dedicated network storage facility that provides access to data storage over a high-speed network. A SAN at one site can update a duplicate SAN at another site to serve as a backup copy.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RAID 1</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A storage area network (SAN) is a dedicated network storage facility that provides access to data storage over a high-speed network. A SAN at one site can update a duplicate SAN at another site to serve as a backup copy.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Warm site</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A storage area network (SAN) is a dedicated network storage facility that provides access to data storage over a high-speed network. A SAN at one site can update a duplicate SAN at another site to serve as a backup copy.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Real-time backups</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A storage area network (SAN) is a dedicated network storage facility that provides access to data storage over a high-speed network. A SAN at one site can update a duplicate SAN at another site to serve as a backup copy.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following network hardware components cannot be duplicated to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following network hardware components cannot be duplicated to provide redundancy?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >NIC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Network interface cards (NICs), routers, and switches can all be duplicated to provide a redundant network.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Switch</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Network interface cards (NICs), routers, and switches can all be duplicated to provide a redundant network.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Router</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Network interface cards (NICs), routers, and switches can all be duplicated to provide a redundant network.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >None of these</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Network interface cards (NICs), routers, and switches can all be duplicated to provide a redundant network.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company decides to use an online UPS instead of an offline UPS for a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company decides to use an online UPS instead of an offline UPS for a particular set of systems. Although they both essentially perform the same fundamental function, why would they opt to use an online UPS?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The online UPS is more energy efficient.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An online UPS is not affected by dips or sags in voltage. An online UPS can clean the electrical power before it reaches the server to ensure that a correct and constant level of power is delivered to the server. The online UPS can also serve as a surge protector, which keeps intense spikes of electrical current, common during thunderstorms, from reaching systems.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The offline UPS is easier to breach.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An online UPS is not affected by dips or sags in voltage. An online UPS can clean the electrical power before it reaches the server to ensure that a correct and constant level of power is delivered to the server. The online UPS can also serve as a surge protector, which keeps intense spikes of electrical current, common during thunderstorms, from reaching systems.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The offline UPS is more expensive.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An online UPS is not affected by dips or sags in voltage. An online UPS can clean the electrical power before it reaches the server to ensure that a correct and constant level of power is delivered to the server. The online UPS can also serve as a surge protector, which keeps intense spikes of electrical current, common during thunderstorms, from reaching systems.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The online UPS protects from spikes.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An online UPS is not affected by dips or sags in voltage. An online UPS can clean the electrical power before it reaches the server to ensure that a correct and constant level of power is delivered to the server. The online UPS can also serve as a surge protector, which keeps intense spikes of electrical current, common during thunderstorms, from reaching systems.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An organization stores all their data with a cloud provider that uses zones ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An organization stores all their data with a cloud provider that uses zones to help protect against disasters. What type of redundancy does the cloud provider most closely mimic as far as the company's data is concerned?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Hot site</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hot site is generally run by a commercial disaster recovery service that allows a business to continue computer and network operations to maintain business continuity. A hot site is essentially a duplicate of the production site and has all the equipment needed for an organization to continue running. While a cloud provider is not technically a hot site in the absolute sense of the word, one could say it shares characteristics of a hot site as far as the data is concerned in terms of quick availability if a disaster strikes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Cold site</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hot site is generally run by a commercial disaster recovery service that allows a business to continue computer and network operations to maintain business continuity. A hot site is essentially a duplicate of the production site and has all the equipment needed for an organization to continue running. While a cloud provider is not technically a hot site in the absolute sense of the word, one could say it shares characteristics of a hot site as far as the data is concerned in terms of quick availability if a disaster strikes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Warm site</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hot site is generally run by a commercial disaster recovery service that allows a business to continue computer and network operations to maintain business continuity. A hot site is essentially a duplicate of the production site and has all the equipment needed for an organization to continue running. While a cloud provider is not technically a hot site in the absolute sense of the word, one could say it shares characteristics of a hot site as far as the data is concerned in terms of quick availability if a disaster strikes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Active site</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hot site is generally run by a commercial disaster recovery service that allows a business to continue computer and network operations to maintain business continuity. A hot site is essentially a duplicate of the production site and has all the equipment needed for an organization to continue running. While a cloud provider is not technically a hot site in the absolute sense of the word, one could say it shares characteristics of a hot site as far as the data is concerned in terms of quick availability if a disaster strikes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Passive site</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hot site is generally run by a commercial disaster recovery service that allows a business to continue computer and network operations to maintain business continuity. A hot site is essentially a duplicate of the production site and has all the equipment needed for an organization to continue running. While a cloud provider is not technically a hot site in the absolute sense of the word, one could say it shares characteristics of a hot site as far as the data is concerned in terms of quick availability if a disaster strikes.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A small business has decided to use the services of a small and recently ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A small business has decided to use the services of a small and recently established cloud provider. Unfortunately, the cloud provider suffers a severe breach that corrupts their data. If you had been hired as a consultant beforehand, which of the following recommendations would you have made?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Do not use small and recently established cloud providers.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Spreading cloud computing across multiple cloud providers is known as using multicloud systems. This has the advantage of an organization being able to tolerate a critical issue that could occur with a single cloud provider.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Spread cloud computing across multiple cloud providers.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Spreading cloud computing across multiple cloud providers is known as using multicloud systems. This has the advantage of an organization being able to tolerate a critical issue that could occur with a single cloud provider.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure the cloud provider uses RAID level 1 or RAID level 5.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Spreading cloud computing across multiple cloud providers is known as using multicloud systems. This has the advantage of an organization being able to tolerate a critical issue that could occur with a single cloud provider.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Keep a backup of the data onsite and another copy offsite.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Spreading cloud computing across multiple cloud providers is known as using multicloud systems. This has the advantage of an organization being able to tolerate a critical issue that could occur with a single cloud provider.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An agency has an RPO of two hours and an RTO of 30 minutes. The agency ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An agency has an RPO of two hours and an RTO of 30 minutes. The agency suffers a disaster and starts restoring data at noon. By what time can the agency expect to be up and running?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >2:30 p.m.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">It will take the agency up to 30 minutes to be up and running. The RTO is the length of time it will take to recover the data that has been copied. The recovery point objective (RPO) is the maximum length of time that an organization can tolerate between copies. It is the age of the data that an organization wants the ability to restore in the event of a disaster.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >2:00 p.m.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">It will take the agency up to 30 minutes to be up and running. The RTO is the length of time it will take to recover the data that has been copied. The recovery point objective (RPO) is the maximum length of time that an organization can tolerate between copies. It is the age of the data that an organization wants the ability to restore in the event of a disaster.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >12:30 p.m.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">It will take the agency up to 30 minutes to be up and running. The RTO is the length of time it will take to recover the data that has been copied. The recovery point objective (RPO) is the maximum length of time that an organization can tolerate between copies. It is the age of the data that an organization wants the ability to restore in the event of a disaster.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >None of these</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">It will take the agency up to 30 minutes to be up and running. The RTO is the length of time it will take to recover the data that has been copied. The recovery point objective (RPO) is the maximum length of time that an organization can tolerate between copies. It is the age of the data that an organization wants the ability to restore in the event of a disaster.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following are true statements regarding backups and replication?...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following are true statements regarding backups and replication? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A backup uses snapshots and replication uses journaling.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Backups are relatively inexpensive, but replication requires a sizeable investment in another infrastructure to continuously capture, store, and retrieve data. The recovery time for backups is long but immediate when replication is used.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Backups require fewer financial resources than replication.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Backups are relatively inexpensive, but replication requires a sizeable investment in another infrastructure to continuously capture, store, and retrieve data. The recovery time for backups is long but immediate when replication is used.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The number 2 in the 3-2-1 backup plan means store backups at two offsite locations.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Backups are relatively inexpensive, but replication requires a sizeable investment in another infrastructure to continuously capture, store, and retrieve data. The recovery time for backups is long but immediate when replication is used.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Restoring data from a backup takes longer than restoring data when using replication.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Backups are relatively inexpensive, but replication requires a sizeable investment in another infrastructure to continuously capture, store, and retrieve data. The recovery time for backups is long but immediate when replication is used.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Replication is the same as making multiple copies of backup data for long-term archival.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Backups are relatively inexpensive, but replication requires a sizeable investment in another infrastructure to continuously capture, store, and retrieve data. The recovery time for backups is long but immediate when replication is used.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An individual stores all passwords in cleartext format in the notes area of a...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An individual stores all passwords in cleartext format in the notes area of a free online email system and in a piece of paper in their wallet. They also use a weak password to access their email. The individual loses their wallet at a theme park, and a system at work ends up being compromised as a result. An RCA is likely to yield which of the following at the top of the list?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The individual lost their wallet at a theme park.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Root-cause analysis (RCA) is the process of discovering the origin (root) cause of the security event. It is likely an RCA would have discovered all the above but ultimately the root of the problem was due to the individual storing passwords on a piece of paper.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The individual stored passwords on a piece of paper.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Root-cause analysis (RCA) is the process of discovering the origin (root) cause of the security event. It is likely an RCA would have discovered all the above but ultimately the root of the problem was due to the individual storing passwords on a piece of paper.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The individual uses a weak password to access email.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Root-cause analysis (RCA) is the process of discovering the origin (root) cause of the security event. It is likely an RCA would have discovered all the above but ultimately the root of the problem was due to the individual storing passwords on a piece of paper.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The individual stored passwords in cleartext format.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Root-cause analysis (RCA) is the process of discovering the origin (root) cause of the security event. It is likely an RCA would have discovered all the above but ultimately the root of the problem was due to the individual storing passwords on a piece of paper.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The individual needs to attend security training.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Root-cause analysis (RCA) is the process of discovering the origin (root) cause of the security event. It is likely an RCA would have discovered all the above but ultimately the root of the problem was due to the individual storing passwords on a piece of paper.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A team of security analysts are reviewing log files. In their investigation, ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A team of security analysts are reviewing log files. In their investigation, they identify incoming and outgoing connections, as well as traffic that was allowed and traffic that was blocked. What type of log was most likely being analyzed?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Application logs</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Firewall logs can be used to determine whether new IP addresses are attempting to probe the network and if stronger firewall rules are necessary to block them. In addition, outgoing connections, incoming connections, denied traffic, and permitted traffic can also be recorded.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Metadata logs</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Firewall logs can be used to determine whether new IP addresses are attempting to probe the network and if stronger firewall rules are necessary to block them. In addition, outgoing connections, incoming connections, denied traffic, and permitted traffic can also be recorded.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Endpoint logs</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Firewall logs can be used to determine whether new IP addresses are attempting to probe the network and if stronger firewall rules are necessary to block them. In addition, outgoing connections, incoming connections, denied traffic, and permitted traffic can also be recorded.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Firewall logs</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Firewall logs can be used to determine whether new IP addresses are attempting to probe the network and if stronger firewall rules are necessary to block them. In addition, outgoing connections, incoming connections, denied traffic, and permitted traffic can also be recorded.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IDS/IPS logs</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Firewall logs can be used to determine whether new IP addresses are attempting to probe the network and if stronger firewall rules are necessary to block them. In addition, outgoing connections, incoming connections, denied traffic, and permitted traffic can also be recorded.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Zabrina is the team leader for the group responsible for managing logs when a...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Zabrina is the team leader for the group responsible for managing logs when a security incident occurs. They have a relatively small budget so a significant portion of their activity lacks automation. Which of the following is most likely to represent the most significant challenge?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The amount of data that needs to be analyzed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Perhaps the biggest obstacle to log management is that different devices record log information in different formats and even with different data captured. Combining multiple logs, each with a different format, can be a major challenge.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The large number of devices that generate logs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Perhaps the biggest obstacle to log management is that different devices record log information in different formats and even with different data captured. Combining multiple logs, each with a different format, can be a major challenge.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Correlating the time stamps between all the devices.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Perhaps the biggest obstacle to log management is that different devices record log information in different formats and even with different data captured. Combining multiple logs, each with a different format, can be a major challenge.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Combining logs generated using different formats.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Perhaps the biggest obstacle to log management is that different devices record log information in different formats and even with different data captured. Combining multiple logs, each with a different format, can be a major challenge.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security team is looking for a solution capable of consolidating real-time ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security team is looking for a solution capable of consolidating real-time security monitoring along with analysis of security events. Which of the following is most likely to meet their requirements?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Vulnerability scan</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security information and event management (SIEM) products that consolidate real-time security monitoring and management of security information with analysis and reporting of security events can be a valuable source. A SIEM dashboard can provide information collected from its sensors. This information includes alerts, trends, sensitivity, and correlation data.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SNMP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security information and event management (SIEM) products that consolidate real-time security monitoring and management of security information with analysis and reporting of security events can be a valuable source. A SIEM dashboard can provide information collected from its sensors. This information includes alerts, trends, sensitivity, and correlation data.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SIEM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security information and event management (SIEM) products that consolidate real-time security monitoring and management of security information with analysis and reporting of security events can be a valuable source. A SIEM dashboard can provide information collected from its sensors. This information includes alerts, trends, sensitivity, and correlation data.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >NetFlow</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security information and event management (SIEM) products that consolidate real-time security monitoring and management of security information with analysis and reporting of security events can be a valuable source. A SIEM dashboard can provide information collected from its sensors. This information includes alerts, trends, sensitivity, and correlation data.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A judge sternly warns a prosecutor and a defense attorney, both of whom are ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A judge sternly warns a prosecutor and a defense attorney, both of whom are suspected of being a bit deviant, to not violate the e-discovery protocols that have been established. What message is the judge most likely trying to convey to the attorneys?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To ensure incriminating or exonerating electronic documents are not intentionally suppressed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When preparing for trial, both the prosecution and the defense engage in what is called discovery. This is the formal process of exchanging information between the two parties about witnesses and evidence that will be presented at a trial. E-discovery is the electronic counterpart of manually sifting through documents in discovery.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To ensure any electronic evidence obtained by either of the parties is not intentionally altered.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When preparing for trial, both the prosecution and the defense engage in what is called discovery. This is the formal process of exchanging information between the two parties about witnesses and evidence that will be presented at a trial. E-discovery is the electronic counterpart of manually sifting through documents in discovery.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To ensure the order of volatility as it applies to electronic data is strictly followed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When preparing for trial, both the prosecution and the defense engage in what is called discovery. This is the formal process of exchanging information between the two parties about witnesses and evidence that will be presented at a trial. E-discovery is the electronic counterpart of manually sifting through documents in discovery.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To ensure digital forensics tools used to discover electronic data are properly calibrated.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When preparing for trial, both the prosecution and the defense engage in what is called discovery. This is the formal process of exchanging information between the two parties about witnesses and evidence that will be presented at a trial. E-discovery is the electronic counterpart of manually sifting through documents in discovery.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A tech-savvy banker is suspected of money laundering using an unauthorized ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A tech-savvy banker is suspected of money laundering using an unauthorized app. When the banker is called into the branch manager's office, the banker is immediately locked out of the office. A digital forensics incident response team goes into the office, documents the surroundings, and takes custody of the computer as well as other devices. What is the response team doing?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are documenting the chain of custody.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When a digital forensics incident response team is contacted, their first job is to secure the scene. This involves documenting the physical surroundings, identifying and tagging all cables connected to the device, and taking custody of the device along with any peripherals.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are preparing to generate a report.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When a digital forensics incident response team is contacted, their first job is to secure the scene. This involves documenting the physical surroundings, identifying and tagging all cables connected to the device, and taking custody of the device along with any peripherals.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are preserving evidence.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When a digital forensics incident response team is contacted, their first job is to secure the scene. This involves documenting the physical surroundings, identifying and tagging all cables connected to the device, and taking custody of the device along with any peripherals.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are securing the scene.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When a digital forensics incident response team is contacted, their first job is to secure the scene. This involves documenting the physical surroundings, identifying and tagging all cables connected to the device, and taking custody of the device along with any peripherals.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A digital forensics incident response team seizes a series of computers. ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A digital forensics incident response team seizes a series of computers. Which of the following, albeit not necessarily a complete list, represents the order in which the specified artifact should be preserved? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Hard drive, RAM, CPU, archival media, remote monitoring data, temporary files</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When examining technology devices that may contain evidence, it is critical to follow a specific order. This is because different data sources have different degrees of preservation. An order of volatility must be followed to preserve the most fragile data first. The order is as follows: (1) registers and CPU cache; (2) routing tables, ARP cache, process table, kernel statistics, RAM; (3) temporary file systems; (4) hard drive; (5) remote logging and monitoring data; (6) physical configuration and network topology; and (7) archival media.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >CPU, RAM, temporary files, hard drive, network topology, archival media</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When examining technology devices that may contain evidence, it is critical to follow a specific order. This is because different data sources have different degrees of preservation. An order of volatility must be followed to preserve the most fragile data first. The order is as follows: (1) registers and CPU cache; (2) routing tables, ARP cache, process table, kernel statistics, RAM; (3) temporary file systems; (4) hard drive; (5) remote logging and monitoring data; (6) physical configuration and network topology; and (7) archival media.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Registers, ARP cache, temporary files, hard drive, remote logging data, physical configuration</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When examining technology devices that may contain evidence, it is critical to follow a specific order. This is because different data sources have different degrees of preservation. An order of volatility must be followed to preserve the most fragile data first. The order is as follows: (1) registers and CPU cache; (2) routing tables, ARP cache, process table, kernel statistics, RAM; (3) temporary file systems; (4) hard drive; (5) remote logging and monitoring data; (6) physical configuration and network topology; and (7) archival media.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Routing tables, registers, CPU, hard drive, remote logging data, physical configuration</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When examining technology devices that may contain evidence, it is critical to follow a specific order. This is because different data sources have different degrees of preservation. An order of volatility must be followed to preserve the most fragile data first. The order is as follows: (1) registers and CPU cache; (2) routing tables, ARP cache, process table, kernel statistics, RAM; (3) temporary file systems; (4) hard drive; (5) remote logging and monitoring data; (6) physical configuration and network topology; and (7) archival media.</div>]]></text></feedback>
+</answer>
+</question>
+</quiz>

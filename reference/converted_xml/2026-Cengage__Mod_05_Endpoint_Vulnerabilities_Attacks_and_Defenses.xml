@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/2026-Cengage/Mod_05_Endpoint_Vulnerabilities_Attacks_and_Defenses]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[A user is browsing a website when they get a popup from what appears to be a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A user is browsing a website when they get a popup from what appears to be a government agency. The message says the computer is involved in an illegal activity and they need to pay a fine online by entering their credit card number. The user tries to close the message, but they cannot. What category of action did the user most likely experience?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Malware</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Diverse types of malware can be categorized based on the primary action the malware performs and then grouping it with other malware that performs similar primary actions. One of the malware actions used for groupings include kidnap. In this case, the attacker performs "kidnapping" of the user's device and holds it "hostage" until a ransom is paid.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Extortion</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Diverse types of malware can be categorized based on the primary action the malware performs and then grouping it with other malware that performs similar primary actions. One of the malware actions used for groupings include kidnap. In this case, the attacker performs "kidnapping" of the user's device and holds it "hostage" until a ransom is paid.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Kidnap</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Diverse types of malware can be categorized based on the primary action the malware performs and then grouping it with other malware that performs similar primary actions. One of the malware actions used for groupings include kidnap. In this case, the attacker performs "kidnapping" of the user's device and holds it "hostage" until a ransom is paid.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Blackmail</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Diverse types of malware can be categorized based on the primary action the malware performs and then grouping it with other malware that performs similar primary actions. One of the malware actions used for groupings include kidnap. In this case, the attacker performs "kidnapping" of the user's device and holds it "hostage" until a ransom is paid.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Jennifer's computer is infected due to a phishing scam. Based on the message ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jennifer's computer is infected due to a phishing scam. Based on the message presented, she is willing to pay in Bitcoin to regain access to her computer because she does not want to lose her video productions. However, she is having a difficult time launching a browser to pay the ransom. What type of malware was most likely installed?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Crypto ransomware</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Blocking ransomware infects the computer and then manipulates the operating system (OS) in such a way as to block all normal access to the device, such as the inability to launch a browser. This type of infection can make it more difficult to pay the ransom.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Encrypting ransomware</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Blocking ransomware infects the computer and then manipulates the operating system (OS) in such a way as to block all normal access to the device, such as the inability to launch a browser. This type of infection can make it more difficult to pay the ransom.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Locking ransomware</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Blocking ransomware infects the computer and then manipulates the operating system (OS) in such a way as to block all normal access to the device, such as the inability to launch a browser. This type of infection can make it more difficult to pay the ransom.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Blocking ransomware</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Blocking ransomware infects the computer and then manipulates the operating system (OS) in such a way as to block all normal access to the device, such as the inability to launch a browser. This type of infection can make it more difficult to pay the ransom.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company's network is infected with ransomware. They are told data has been ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company's network is infected with ransomware. They are told data has been stolen. In addition, they are told to pay a ransom to decrypt the data on their servers, or the stolen data will be released to the public. Which of the following would be the best option for the company?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >There is no best option.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is a blended attack that puts the company in a bind, so there is no best option. If they restore the data, successfully decrypt the data themselves, or pay, the malicious actor will or may release the stolen data anyway. In addition, there is no guarantee there will be no data corruption once the data has been decrypted after paying the ransom.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Pay the ransom.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is a blended attack that puts the company in a bind, so there is no best option. If they restore the data, successfully decrypt the data themselves, or pay, the malicious actor will or may release the stolen data anyway. In addition, there is no guarantee there will be no data corruption once the data has been decrypted after paying the ransom.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Decrypt the data themselves.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is a blended attack that puts the company in a bind, so there is no best option. If they restore the data, successfully decrypt the data themselves, or pay, the malicious actor will or may release the stolen data anyway. In addition, there is no guarantee there will be no data corruption once the data has been decrypted after paying the ransom.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Restore data from their backups.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is a blended attack that puts the company in a bind, so there is no best option. If they restore the data, successfully decrypt the data themselves, or pay, the malicious actor will or may release the stolen data anyway. In addition, there is no guarantee there will be no data corruption once the data has been decrypted after paying the ransom.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following are reasons for which ransomware is considered the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following are reasons for which ransomware is considered the most serious malware threat? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The consequences are considerable.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Ransomware has a low barrier to entry due to the simplicity with which it could be launched and is relatively inexpensive. In 2021, 66% of organizations experienced a successful attack, so they are pervasive. Results of ransomware include layoffs, temporary suspension of business operations, and resignation of senior-level managers, so the consequences have a significant impact.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They occur with very high frequency.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Ransomware has a low barrier to entry due to the simplicity with which it could be launched and is relatively inexpensive. In 2021, 66% of organizations experienced a successful attack, so they are pervasive. Results of ransomware include layoffs, temporary suspension of business operations, and resignation of senior-level managers, so the consequences have a significant impact.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Even though it's expensive, it does not require a lot of skill.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Ransomware has a low barrier to entry due to the simplicity with which it could be launched and is relatively inexpensive. In 2021, 66% of organizations experienced a successful attack, so they are pervasive. Results of ransomware include layoffs, temporary suspension of business operations, and resignation of senior-level managers, so the consequences have a significant impact.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Payments must be made using cryptocurrency, making it difficult to track the attacker.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Ransomware has a low barrier to entry due to the simplicity with which it could be launched and is relatively inexpensive. In 2021, 66% of organizations experienced a successful attack, so they are pervasive. Results of ransomware include layoffs, temporary suspension of business operations, and resignation of senior-level managers, so the consequences have a significant impact.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following represents a disadvantage of a hardware keylogger?]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following represents a disadvantage of a hardware keylogger?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It needs to be installed and retrieved without the threat actor being detected.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A disadvantage of a hardware keylogger is that the threat actor must install and then later return to physically remove the device to access the information it has stored, each time being careful not to be detected.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because of its physical nature, it can easily be visually detected and removed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A disadvantage of a hardware keylogger is that the threat actor must install and then later return to physically remove the device to access the information it has stored, each time being careful not to be detected.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Installation requires physically opening the case and inserting it internally.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A disadvantage of a hardware keylogger is that the threat actor must install and then later return to physically remove the device to access the information it has stored, each time being careful not to be detected.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Operating systems can easily detect the presence of a hardware keylogger.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A disadvantage of a hardware keylogger is that the threat actor must install and then later return to physically remove the device to access the information it has stored, each time being careful not to be detected.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Florentina is analyzing a network and notices an unusual amount of traffic is...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Florentina is analyzing a network and notices an unusual amount of traffic is being generated by some computers. Additional investigation reveals that most of the traffic is in the form of images being transmitted to an unfamiliar site. What specific type of malware was most likely installed on the compromised systems?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Exfiltration malware</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Software keyloggers can make screen captures of everything that is on the user's screen and send captured information to the attacker through the victim's own internet connection.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Tracking software</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Software keyloggers can make screen captures of everything that is on the user's screen and send captured information to the attacker through the victim's own internet connection.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Software keylogger</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Software keyloggers can make screen captures of everything that is on the user's screen and send captured information to the attacker through the victim's own internet connection.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Eavesdropping software</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Software keyloggers can make screen captures of everything that is on the user's screen and send captured information to the attacker through the victim's own internet connection.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following represents a true statement regarding the similarities...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following represents a true statement regarding the similarities or differences between keyloggers and spyware?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Spyware and keyloggers capture keystrokes.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Spyware typically secretly monitors users but, unlike a keylogger, makes no attempts to gather sensitive user keyboard input. It collects information without the user's approval by using the computer's resources, including programs already installed on the computer, to collect and distribute personal or sensitive information.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Spyware does not capture keyboard input.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Spyware typically secretly monitors users but, unlike a keylogger, makes no attempts to gather sensitive user keyboard input. It collects information without the user's approval by using the computer's resources, including programs already installed on the computer, to collect and distribute personal or sensitive information.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Keyloggers can track user activity by using the computer's resources.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Spyware typically secretly monitors users but, unlike a keylogger, makes no attempts to gather sensitive user keyboard input. It collects information without the user's approval by using the computer's resources, including programs already installed on the computer, to collect and distribute personal or sensitive information.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Keyloggers can probe installed programs to capture sensitive information.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Spyware typically secretly monitors users but, unlike a keylogger, makes no attempts to gather sensitive user keyboard input. It collects information without the user's approval by using the computer's resources, including programs already installed on the computer, to collect and distribute personal or sensitive information.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Pamela installed a program that scanned the internet for coupons. A week ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Pamela installed a program that scanned the internet for coupons. A week later her bank account was hacked. How was Pamela's bank account most likely compromised?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A website where she used one of the coupons was hacked.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A computer Trojan is an executable program that masquerades as performing a benign activity but also does something malicious. For example, in addition to finding coupons, a Trojan may also install malware to scan the system for sensitive financial information and transmit it to the attacker.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A "too good to be true" coupon led her to a malicious website.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A computer Trojan is an executable program that masquerades as performing a benign activity but also does something malicious. For example, in addition to finding coupons, a Trojan may also install malware to scan the system for sensitive financial information and transmit it to the attacker.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A hardware keylogger was installed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A computer Trojan is an executable program that masquerades as performing a benign activity but also does something malicious. For example, in addition to finding coupons, a Trojan may also install malware to scan the system for sensitive financial information and transmit it to the attacker.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >She installed a computer Trojan.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A computer Trojan is an executable program that masquerades as performing a benign activity but also does something malicious. For example, in addition to finding coupons, a Trojan may also install malware to scan the system for sensitive financial information and transmit it to the attacker.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A user sees a message in their browser that appears to be from the company ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A user sees a message in their browser that appears to be from the company whose OS is installed on their computer. It displays a number to call support to fix the problem. When the user calls, the threat actor requests permission to install software to scan the system but instead installs a threat agent for later access. What type of malware did the attacker most likely install?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Buffer overflow</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A remote access Trojan (RAT) has the basic functionality of a Trojan but also gives the threat agent unauthorized remote access to the victim's computer. This creates an opening into the victim's computer, allowing the threat actor unrestricted access. In this scenario, the attacker may very well scan the computer and request money to fix the "problem," but leave an opening for unauthorized remote access.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bloatware</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A remote access Trojan (RAT) has the basic functionality of a Trojan but also gives the threat agent unauthorized remote access to the victim's computer. This creates an opening into the victim's computer, allowing the threat actor unrestricted access. In this scenario, the attacker may very well scan the computer and request money to fix the "problem," but leave an opening for unauthorized remote access.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Keylogger</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A remote access Trojan (RAT) has the basic functionality of a Trojan but also gives the threat agent unauthorized remote access to the victim's computer. This creates an opening into the victim's computer, allowing the threat actor unrestricted access. In this scenario, the attacker may very well scan the computer and request money to fix the "problem," but leave an opening for unauthorized remote access.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RAT</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A remote access Trojan (RAT) has the basic functionality of a Trojan but also gives the threat agent unauthorized remote access to the victim's computer. This creates an opening into the victim's computer, allowing the threat actor unrestricted access. In this scenario, the attacker may very well scan the computer and request money to fix the "problem," but leave an opening for unauthorized remote access.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Jefferson downloads a version of PowerShell that is purported to have ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jefferson downloads a version of PowerShell that is purported to have capabilities that exceed those of the native version. Shortly thereafter his computer starts to exhibit unusual behavior. The installed anti-malware tool does not reveal anything he does not already know. What type of malware is most likely to be installed on the system?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bot</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unlike a file-based virus, a fileless virus does not infect a file and wait for that file to be launched. The malicious code of a fileless virus is loaded directly in the computer's random access memory (RAM) through the living-off-the-land binaries (LOLBins), such as PowerShell, and is then executed. Several LOLBins have extensive control and authority on a computer, in addition, fileless viruses can automatically launch; they cannot be detected by anti-malware tools.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Worm</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unlike a file-based virus, a fileless virus does not infect a file and wait for that file to be launched. The malicious code of a fileless virus is loaded directly in the computer's random access memory (RAM) through the living-off-the-land binaries (LOLBins), such as PowerShell, and is then executed. Several LOLBins have extensive control and authority on a computer, in addition, fileless viruses can automatically launch; they cannot be detected by anti-malware tools.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Fileless virus</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unlike a file-based virus, a fileless virus does not infect a file and wait for that file to be launched. The malicious code of a fileless virus is loaded directly in the computer's random access memory (RAM) through the living-off-the-land binaries (LOLBins), such as PowerShell, and is then executed. Several LOLBins have extensive control and authority on a computer, in addition, fileless viruses can automatically launch; they cannot be detected by anti-malware tools.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >File-based virus</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unlike a file-based virus, a fileless virus does not infect a file and wait for that file to be launched. The malicious code of a fileless virus is loaded directly in the computer's random access memory (RAM) through the living-off-the-land binaries (LOLBins), such as PowerShell, and is then executed. Several LOLBins have extensive control and authority on a computer, in addition, fileless viruses can automatically launch; they cannot be detected by anti-malware tools.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[How does a worm deliver its malicious payload?]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">How does a worm deliver its malicious payload?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It replicates itself over the network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A worm enters a computer through the network and then takes advantage of a vulnerability in an application or an OS on the host computer. Once the worm has exploited the vulnerability on one system, it immediately searches for another computer on the network that has the same vulnerability.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is loaded into RAM by LOLBins.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A worm enters a computer through the network and then takes advantage of a vulnerability in an application or an OS on the host computer. Once the worm has exploited the vulnerability on one system, it immediately searches for another computer on the network that has the same vulnerability.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is carried from one computer to another by an individual.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A worm enters a computer through the network and then takes advantage of a vulnerability in an application or an OS on the host computer. Once the worm has exploited the vulnerability on one system, it immediately searches for another computer on the network that has the same vulnerability.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is usually embedded in a bloatware bundle.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A worm enters a computer through the network and then takes advantage of a vulnerability in an application or an OS on the host computer. Once the worm has exploited the vulnerability on one system, it immediately searches for another computer on the network that has the same vulnerability.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following best describes the risks of installing bloatware that ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following best describes the risks of installing bloatware that is not harmful and does not contain malware? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The bundle may contain an unpatched application.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An unpatched application can be a threat vector that allows malware to be installed. The scenario states the bloatware does not contain malware. However, it may display advertisements that affect the web-browsing experience.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >In may contain malware unbeknownst to the user.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An unpatched application can be a threat vector that allows malware to be installed. The scenario states the bloatware does not contain malware. However, it may display advertisements that affect the web-browsing experience.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It unnecessarily consumes resources on the computer.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An unpatched application can be a threat vector that allows malware to be installed. The scenario states the bloatware does not contain malware. However, it may display advertisements that affect the web-browsing experience.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It may inject advertising that interferes with web browsing.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An unpatched application can be a threat vector that allows malware to be installed. The scenario states the bloatware does not contain malware. However, it may display advertisements that affect the web-browsing experience.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company determines that some of their computers are using specially coded ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company determines that some of their computers are using specially coded attack commands that have been posted on certain social media sites. Every single one of the infected computers is considered a ________.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >malicious actor</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A popular payload of malware is software that allows the infected computer to be placed under the remote control of an attacker for the purpose of launching attacks. This infected robot computer is known as a bot or zombie. When a multitude of bot computers are gathered into a logical computer network, they create a botnet under the control of a bot herder.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >bot herder</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A popular payload of malware is software that allows the infected computer to be placed under the remote control of an attacker for the purpose of launching attacks. This infected robot computer is known as a bot or zombie. When a multitude of bot computers are gathered into a logical computer network, they create a botnet under the control of a bot herder.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >zombie</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A popular payload of malware is software that allows the infected computer to be placed under the remote control of an attacker for the purpose of launching attacks. This infected robot computer is known as a bot or zombie. When a multitude of bot computers are gathered into a logical computer network, they create a botnet under the control of a bot herder.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >command and control node</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A popular payload of malware is software that allows the infected computer to be placed under the remote control of an attacker for the purpose of launching attacks. This infected robot computer is known as a bot or zombie. When a multitude of bot computers are gathered into a logical computer network, they create a botnet under the control of a bot herder.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[On December 15, a small company starts transitioning to a new accounting ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">On December 15, a small company starts transitioning to a new accounting package during their holiday break. Suddenly, on January 2, when employees return to work at 9:00 a.m., all computers in the accounting department repeatedly shut down within 15 minutes of being powered up. What type of malware is likely to have infected the computers?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Rootkit</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A logic bomb is computer code that is typically added to a legitimate program but lies dormant and evades detection until a specific logical event triggers it. Once it is started, the program then deletes data or performs other malicious activities.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Backdoor</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A logic bomb is computer code that is typically added to a legitimate program but lies dormant and evades detection until a specific logical event triggers it. Once it is started, the program then deletes data or performs other malicious activities.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Logic bomb</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A logic bomb is computer code that is typically added to a legitimate program but lies dormant and evades detection until a specific logical event triggers it. Once it is started, the program then deletes data or performs other malicious activities.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IoA triggered by an IoC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A logic bomb is computer code that is typically added to a legitimate program but lies dormant and evades detection until a specific logical event triggers it. Once it is started, the program then deletes data or performs other malicious activities.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security company is testing an unpatched server running an older OS ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security company is testing an unpatched server running an older OS connected to the internet in an isolated network. However, the anti-malware software installed on the server was consistently not able to detect a particular type of infection. What type of infection was least likely to be detected by the anti-malware app?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Virus</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A rootkit is malware that can hide its presence and the presence of other malware on the device. It does this by accessing lower layers of the OS or even using undocumented functions to make alterations. This enables the rootkit and any accompanying software to become undetectable by the OS or anti-malware scanning software.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Rootkit</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A rootkit is malware that can hide its presence and the presence of other malware on the device. It does this by accessing lower layers of the OS or even using undocumented functions to make alterations. This enables the rootkit and any accompanying software to become undetectable by the OS or anti-malware scanning software.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Worm</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A rootkit is malware that can hide its presence and the presence of other malware on the device. It does this by accessing lower layers of the OS or even using undocumented functions to make alterations. This enables the rootkit and any accompanying software to become undetectable by the OS or anti-malware scanning software.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Trojan</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A rootkit is malware that can hide its presence and the presence of other malware on the device. It does this by accessing lower layers of the OS or even using undocumented functions to make alterations. This enables the rootkit and any accompanying software to become undetectable by the OS or anti-malware scanning software.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bot</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A rootkit is malware that can hide its presence and the presence of other malware on the device. It does this by accessing lower layers of the OS or even using undocumented functions to make alterations. This enables the rootkit and any accompanying software to become undetectable by the OS or anti-malware scanning software.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A malicious actor manages to install a backdoor on a system. What are some of...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A malicious actor manages to install a backdoor on a system. What are some of the most likely reasons why they would do this? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To install bloatware</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A backdoor gives access to a computer, program, or service that circumvents any normal security protections. Backdoors that are installed on a computer allow the attacker to return later and bypass security settings. If the user bypasses security protections, they can engage in privilege escalation.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To mask impossible travel</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A backdoor gives access to a computer, program, or service that circumvents any normal security protections. Backdoors that are installed on a computer allow the attacker to return later and bypass security settings. If the user bypasses security protections, they can engage in privilege escalation.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >For privilege escalation purposes</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A backdoor gives access to a computer, program, or service that circumvents any normal security protections. Backdoors that are installed on a computer allow the attacker to return later and bypass security settings. If the user bypasses security protections, they can engage in privilege escalation.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To circumvent security protections</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A backdoor gives access to a computer, program, or service that circumvents any normal security protections. Backdoors that are installed on a computer allow the attacker to return later and bypass security settings. If the user bypasses security protections, they can engage in privilege escalation.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements are true regarding an IoA or can be an ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements are true regarding an IoA or can be an example of an IoA? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >An IoA is evidence an attack occurred.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An indicator of attack (IoA) is a sign an attack is currently underway. This includes account lockout and impossible travel (performing actions from distant geographic locations within, for example, minutes).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >An IoA includes the log files used to analyze how a security breach was successful.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An indicator of attack (IoA) is a sign an attack is currently underway. This includes account lockout and impossible travel (performing actions from distant geographic locations within, for example, minutes).</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >An IoA is a sign an attack is currently in progress.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An indicator of attack (IoA) is a sign an attack is currently underway. This includes account lockout and impossible travel (performing actions from distant geographic locations within, for example, minutes).</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A user is not able to log into their account a day before their password expires.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An indicator of attack (IoA) is a sign an attack is currently underway. This includes account lockout and impossible travel (performing actions from distant geographic locations within, for example, minutes).</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A user checks email while in Europe and downloads a file as if in Australia within 6 minutes.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An indicator of attack (IoA) is a sign an attack is currently underway. This includes account lockout and impossible travel (performing actions from distant geographic locations within, for example, minutes).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Company Beta does some testing on a highly anticipated software application ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Company Beta does some testing on a highly anticipated software application and soon installs it in a production environment. Problems ensue so they contact Company Alpha, the company who released the software. While investigating the problem, Company Alpha discovers a buffer overflow vulnerability. What could have caused the vulnerability?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A race condition</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A buffer overflow vulnerability is the result of poor coding on the part of software developers.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Poor coding practices</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A buffer overflow vulnerability is the result of poor coding on the part of software developers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Memory injection malware</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A buffer overflow vulnerability is the result of poor coding on the part of software developers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A distributed and coordinated TOE attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A buffer overflow vulnerability is the result of poor coding on the part of software developers.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A malicious actor modifies the return address in an application to execute ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A malicious actor modifies the return address in an application to execute the code in the malware they injected into memory. What type of attack is this?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >TOC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A buffer overflow attack occurs when a process attempts to store data in RAM beyond the boundaries of a fixed-length storage buffer. The extra data overflows into the adjacent memory locations. Because the storage buffer typically contains the "return address" memory location of the software program being executed when another function interrupted the process, an attacker can overflow the buffer with a new address pointing to the attacker's malware code.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >TOU</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A buffer overflow attack occurs when a process attempts to store data in RAM beyond the boundaries of a fixed-length storage buffer. The extra data overflows into the adjacent memory locations. Because the storage buffer typically contains the "return address" memory location of the software program being executed when another function interrupted the process, an attacker can overflow the buffer with a new address pointing to the attacker's malware code.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >TOCTTOU</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A buffer overflow attack occurs when a process attempts to store data in RAM beyond the boundaries of a fixed-length storage buffer. The extra data overflows into the adjacent memory locations. Because the storage buffer typically contains the "return address" memory location of the software program being executed when another function interrupted the process, an attacker can overflow the buffer with a new address pointing to the attacker's malware code.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Buffer overflow</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A buffer overflow attack occurs when a process attempts to store data in RAM beyond the boundaries of a fixed-length storage buffer. The extra data overflows into the adjacent memory locations. Because the storage buffer typically contains the "return address" memory location of the software program being executed when another function interrupted the process, an attacker can overflow the buffer with a new address pointing to the attacker's malware code.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Exception handling malware</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A buffer overflow attack occurs when a process attempts to store data in RAM beyond the boundaries of a fixed-length storage buffer. The extra data overflows into the adjacent memory locations. Because the storage buffer typically contains the "return address" memory location of the software program being executed when another function interrupted the process, an attacker can overflow the buffer with a new address pointing to the attacker's malware code.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements best describes a TOCTTOU race condition?]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements best describes a TOCTTOU race condition?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >When the TOC expires before the corresponding data in memory is retrieved.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If two threads have access to the same location in memory, a second thread may overwrite the data stored in the memory location before the first thread is done. When the first thread retrieves the data, it will retrieve the value stored by the second thread. Even though the software checks the state of a resource before using that resource, the resource's state can change between the check and the use in a way that invalidates the results of the check. This is called a time of check (TOC) to time of use (TOU) race condition (TOCTTOU).</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >When one thread overwrites the data created by another thread.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If two threads have access to the same location in memory, a second thread may overwrite the data stored in the memory location before the first thread is done. When the first thread retrieves the data, it will retrieve the value stored by the second thread. Even though the software checks the state of a resource before using that resource, the resource's state can change between the check and the use in a way that invalidates the results of the check. This is called a time of check (TOC) to time of use (TOU) race condition (TOCTTOU).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >When software is used to trap a memory error condition.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If two threads have access to the same location in memory, a second thread may overwrite the data stored in the memory location before the first thread is done. When the first thread retrieves the data, it will retrieve the value stored by the second thread. Even though the software checks the state of a resource before using that resource, the resource's state can change between the check and the use in a way that invalidates the results of the check. This is called a time of check (TOC) to time of use (TOU) race condition (TOCTTOU).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >When data is written to the wrong memory location.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If two threads have access to the same location in memory, a second thread may overwrite the data stored in the memory location before the first thread is done. When the first thread retrieves the data, it will retrieve the value stored by the second thread. Even though the software checks the state of a resource before using that resource, the resource's state can change between the check and the use in a way that invalidates the results of the check. This is called a time of check (TOC) to time of use (TOU) race condition (TOCTTOU).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A software quality assurance associate is testing two modules in an ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A software quality assurance associate is testing two modules in an application on a web server. One module generates data and the other reads data. However, whenever data is being generated, as soon as the module that reads data is initiated, the application crashes. Which of the following is most likely to be causing the problem?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dereferencing a pointer with a NULL value.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An improper handling situation is a NULL pointer/object dereference. A dereference obtains from a pointer the address of a data item held in another location. When an application dereferences a pointer that it expects to be valid but instead has a value of NULL, it typically causes a program to crash or exit. A NULL pointer/object dereference can occur through several flaws, including careless programming practices. In the scenario, the module that is supposed to be reading data could be overwriting a critical memory location with a NULL value.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A cross-site scripting condition that was not sanitized.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An improper handling situation is a NULL pointer/object dereference. A dereference obtains from a pointer the address of a data item held in another location. When an application dereferences a pointer that it expects to be valid but instead has a value of NULL, it typically causes a program to crash or exit. A NULL pointer/object dereference can occur through several flaws, including careless programming practices. In the scenario, the module that is supposed to be reading data could be overwriting a critical memory location with a NULL value.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >An unauthorized directory traversal injection condition.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An improper handling situation is a NULL pointer/object dereference. A dereference obtains from a pointer the address of a data item held in another location. When an application dereferences a pointer that it expects to be valid but instead has a value of NULL, it typically causes a program to crash or exit. A NULL pointer/object dereference can occur through several flaws, including careless programming practices. In the scenario, the module that is supposed to be reading data could be overwriting a critical memory location with a NULL value.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A cross-site request forgery condition with weak input validation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An improper handling situation is a NULL pointer/object dereference. A dereference obtains from a pointer the address of a data item held in another location. When an application dereferences a pointer that it expects to be valid but instead has a value of NULL, it typically causes a program to crash or exit. A NULL pointer/object dereference can occur through several flaws, including careless programming practices. In the scenario, the module that is supposed to be reading data could be overwriting a critical memory location with a NULL value.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A vulnerability in a web application infrastructure is most likely to affect ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A vulnerability in a web application infrastructure is most likely to affect which of the following? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Backups</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The multiple elements in a web application infrastructure provide multiple attack points: a single vulnerability could expose many other users on a network who are accessing the web server. An attack could also compromise backend databases and app servers, as well as the connected network infrastructure.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Network</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The multiple elements in a web application infrastructure provide multiple attack points: a single vulnerability could expose many other users on a network who are accessing the web server. An attack could also compromise backend databases and app servers, as well as the connected network infrastructure.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Databases</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The multiple elements in a web application infrastructure provide multiple attack points: a single vulnerability could expose many other users on a network who are accessing the web server. An attack could also compromise backend databases and app servers, as well as the connected network infrastructure.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >App servers</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The multiple elements in a web application infrastructure provide multiple attack points: a single vulnerability could expose many other users on a network who are accessing the web server. An attack could also compromise backend databases and app servers, as well as the connected network infrastructure.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Operating system</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The multiple elements in a web application infrastructure provide multiple attack points: a single vulnerability could expose many other users on a network who are accessing the web server. An attack could also compromise backend databases and app servers, as well as the connected network infrastructure.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Hissana enters information on a compromised website, which does a poor job ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hissana enters information on a compromised website, which does a poor job sanitizing the input. As a result, the web server sends back a response that infects her system. What type of attack is this?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SSRF</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a cross-site scripting (XSS) attack, a website that accepts user input without validating it (called "sanitizing") and uses that input in a response can be exploited. If the input is not verified it could instead be added to a code segment that becomes part of an automated response. An attacker can take advantage of this in an XSS attack by tricking a valid website into feeding a malicious script to another user's web browser, which will then execute it.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >CSRF</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a cross-site scripting (XSS) attack, a website that accepts user input without validating it (called "sanitizing") and uses that input in a response can be exploited. If the input is not verified it could instead be added to a code segment that becomes part of an automated response. An attacker can take advantage of this in an XSS attack by tricking a valid website into feeding a malicious script to another user's web browser, which will then execute it.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >XSS</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a cross-site scripting (XSS) attack, a website that accepts user input without validating it (called "sanitizing") and uses that input in a response can be exploited. If the input is not verified it could instead be added to a code segment that becomes part of an automated response. An attacker can take advantage of this in an XSS attack by tricking a valid website into feeding a malicious script to another user's web browser, which will then execute it.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Replay</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a cross-site scripting (XSS) attack, a website that accepts user input without validating it (called "sanitizing") and uses that input in a response can be exploited. If the input is not verified it could instead be added to a code segment that becomes part of an automated response. An attacker can take advantage of this in an XSS attack by tricking a valid website into feeding a malicious script to another user's web browser, which will then execute it.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company is developing an online app that will require users to sign in ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company is developing an online app that will require users to sign in using their email and a password. What should the company do to prevent SQLi attacks?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Physically secure the database servers</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A successful Structured Query Language injection (SQLi) attack is the result of improperly filtering the input. This results in a response from the database that gives an indication to the attacker that proper input validation is not taking place. The attacker can then formulate an input string, which will induce the database to display information the attacker is not authorized to access.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Require an OTP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A successful Structured Query Language injection (SQLi) attack is the result of improperly filtering the input. This results in a response from the database that gives an indication to the attacker that proper input validation is not taking place. The attacker can then formulate an input string, which will induce the database to display information the attacker is not authorized to access.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Filter inputs</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A successful Structured Query Language injection (SQLi) attack is the result of improperly filtering the input. This results in a response from the database that gives an indication to the attacker that proper input validation is not taking place. The attacker can then formulate an input string, which will induce the database to display information the attacker is not authorized to access.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Filter outputs</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A successful Structured Query Language injection (SQLi) attack is the result of improperly filtering the input. This results in a response from the database that gives an indication to the attacker that proper input validation is not taking place. The attacker can then formulate an input string, which will induce the database to display information the attacker is not authorized to access.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements accurately describe similarities or ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements accurately describe similarities or differences between a CSRF and a SSRF attack? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A CSRF attack takes advantage of an authentication token.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A cross-site request forgery (CSRF) takes advantage of an authentication "token" that a website sends to a user's web browser. It forces the target to perform an action on behalf of the attacker while pretending to be the authorized user. A server-side request forgery (SSRF) takes advantage of a trusting relationship between web servers. Some web applications are designed to read information from or write information to a specific URL. If an attacker can modify that target URL, they can potentially extract sensitive information from the application or inject untrusted input into it.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A SSRF attack targets a user.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A cross-site request forgery (CSRF) takes advantage of an authentication "token" that a website sends to a user's web browser. It forces the target to perform an action on behalf of the attacker while pretending to be the authorized user. A server-side request forgery (SSRF) takes advantage of a trusting relationship between web servers. Some web applications are designed to read information from or write information to a specific URL. If an attacker can modify that target URL, they can potentially extract sensitive information from the application or inject untrusted input into it.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A CSRF attack pretends to be an authorized user.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A cross-site request forgery (CSRF) takes advantage of an authentication "token" that a website sends to a user's web browser. It forces the target to perform an action on behalf of the attacker while pretending to be the authorized user. A server-side request forgery (SSRF) takes advantage of a trusting relationship between web servers. Some web applications are designed to read information from or write information to a specific URL. If an attacker can modify that target URL, they can potentially extract sensitive information from the application or inject untrusted input into it.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A CSRF and a SSRF attack are not necessarily web-based attacks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A cross-site request forgery (CSRF) takes advantage of an authentication "token" that a website sends to a user's web browser. It forces the target to perform an action on behalf of the attacker while pretending to be the authorized user. A server-side request forgery (SSRF) takes advantage of a trusting relationship between web servers. Some web applications are designed to read information from or write information to a specific URL. If an attacker can modify that target URL, they can potentially extract sensitive information from the application or inject untrusted input into it.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A SSRF attack can inject harmful data.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A cross-site request forgery (CSRF) takes advantage of an authentication "token" that a website sends to a user's web browser. It forces the target to perform an action on behalf of the attacker while pretending to be the authorized user. A server-side request forgery (SSRF) takes advantage of a trusting relationship between web servers. Some web applications are designed to read information from or write information to a specific URL. If an attacker can modify that target URL, they can potentially extract sensitive information from the application or inject untrusted input into it.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An attacker captures traffic with the intention of impersonating a legitimate...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker captures traffic with the intention of impersonating a legitimate user. In what type of attack is the malicious actor engaging?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Concurrent session attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A replay attack copies data and then uses it for an attack. Replay attacks are commonly used against digital identities-after intercepting and copying data, the threat actor retransmits selected and edited portions of the copied communications later to impersonate the legitimate user.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Privilege escalation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A replay attack copies data and then uses it for an attack. Replay attacks are commonly used against digital identities-after intercepting and copying data, the threat actor retransmits selected and edited portions of the copied communications later to impersonate the legitimate user.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Web-based attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A replay attack copies data and then uses it for an attack. Replay attacks are commonly used against digital identities-after intercepting and copying data, the threat actor retransmits selected and edited portions of the copied communications later to impersonate the legitimate user.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Replay attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A replay attack copies data and then uses it for an attack. Replay attacks are commonly used against digital identities-after intercepting and copying data, the threat actor retransmits selected and edited portions of the copied communications later to impersonate the legitimate user.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Identify the differences and/or similarities between static analysis and ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Identify the differences and/or similarities between static analysis and dynamic analysis regarding AV software. Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Static analysis uses signature-based monitoring.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Static analysis uses signature-based monitoring. The antivirus (AV) software scans files by attempting to match known virus patterns against potentially infected files. A newer approach to AV is heuristic monitoring (called dynamic analysis), which uses a variety of techniques to spot the characteristics of a virus instead of attempting to make matches.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dynamic analysis looks for characteristics of a virus.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Static analysis uses signature-based monitoring. The antivirus (AV) software scans files by attempting to match known virus patterns against potentially infected files. A newer approach to AV is heuristic monitoring (called dynamic analysis), which uses a variety of techniques to spot the characteristics of a virus instead of attempting to make matches.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dynamic analysis waits until a file is opened before scanning it.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Static analysis uses signature-based monitoring. The antivirus (AV) software scans files by attempting to match known virus patterns against potentially infected files. A newer approach to AV is heuristic monitoring (called dynamic analysis), which uses a variety of techniques to spot the characteristics of a virus instead of attempting to make matches.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A technique of static analysis is code emulation in a virtual environment.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Static analysis uses signature-based monitoring. The antivirus (AV) software scans files by attempting to match known virus patterns against potentially infected files. A newer approach to AV is heuristic monitoring (called dynamic analysis), which uses a variety of techniques to spot the characteristics of a virus instead of attempting to make matches.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Static analysis deletes infected files whereas dynamic analysis cleans infected files.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Static analysis uses signature-based monitoring. The antivirus (AV) software scans files by attempting to match known virus patterns against potentially infected files. A newer approach to AV is heuristic monitoring (called dynamic analysis), which uses a variety of techniques to spot the characteristics of a virus instead of attempting to make matches.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[What means of protection can be used to help ensure a browsing experience is ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">What means of protection can be used to help ensure a browsing experience is not susceptible to unauthorized interception of certain elements of the transmission? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use first-party cookies</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">As a means of protection for cookies, a web browser can send a secure cookie. This cookie is only sent to the server with an encrypted request over the secure HTTPS protocol. This prevents an unauthorized person from intercepting a cookie that is being transmitted between the browser and the web server.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use secure cookies</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">As a means of protection for cookies, a web browser can send a secure cookie. This cookie is only sent to the server with an encrypted request over the secure HTTPS protocol. This prevents an unauthorized person from intercepting a cookie that is being transmitted between the browser and the web server.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use XSSX</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">As a means of protection for cookies, a web browser can send a secure cookie. This cookie is only sent to the server with an encrypted request over the secure HTTPS protocol. This prevents an unauthorized person from intercepting a cookie that is being transmitted between the browser and the web server.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use HTTPS</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">As a means of protection for cookies, a web browser can send a secure cookie. This cookie is only sent to the server with an encrypted request over the secure HTTPS protocol. This prevents an unauthorized person from intercepting a cookie that is being transmitted between the browser and the web server.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use session cookies</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">As a means of protection for cookies, a web browser can send a secure cookie. This cookie is only sent to the server with an encrypted request over the secure HTTPS protocol. This prevents an unauthorized person from intercepting a cookie that is being transmitted between the browser and the web server.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use third-party cookies</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">As a means of protection for cookies, a web browser can send a secure cookie. This cookie is only sent to the server with an encrypted request over the secure HTTPS protocol. This prevents an unauthorized person from intercepting a cookie that is being transmitted between the browser and the web server.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Spiro is doing research on HIDS, HIPS, and EDRs in his quest to implement a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Spiro is doing research on HIDS, HIPS, and EDRs in his quest to implement a stronger security posture in a small company that was recently awarded a government contract. Which of the following statements are true regarding the technologies he is researching? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A HIDS attempts to defeat malware by deleting it before it infects a system.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Endpoint detection and response (EDR) tools have host intrusion detection system (HIDS) and host intrusion prevention system (HIPS) capabilities but also aggregate data from multiple endpoint computers to a centralized database so that security professionals can further investigate. EDR tools can perform more sophisticated analytics that identify patterns and detect anomalies. A HIDS is a software-based application that runs on an endpoint computer and can detect that an attack has occurred. A HIPS monitors to detect malicious activities and attempts to stop them.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >HIDS, HIPS, and EDRs monitor endpoints, servers, and networking devices.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Endpoint detection and response (EDR) tools have host intrusion detection system (HIDS) and host intrusion prevention system (HIPS) capabilities but also aggregate data from multiple endpoint computers to a centralized database so that security professionals can further investigate. EDR tools can perform more sophisticated analytics that identify patterns and detect anomalies. A HIDS is a software-based application that runs on an endpoint computer and can detect that an attack has occurred. A HIPS monitors to detect malicious activities and attempts to stop them.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EDR tools perform analytics that identify patterns and detect anomalies.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Endpoint detection and response (EDR) tools have host intrusion detection system (HIDS) and host intrusion prevention system (HIPS) capabilities but also aggregate data from multiple endpoint computers to a centralized database so that security professionals can further investigate. EDR tools can perform more sophisticated analytics that identify patterns and detect anomalies. A HIDS is a software-based application that runs on an endpoint computer and can detect that an attack has occurred. A HIPS monitors to detect malicious activities and attempts to stop them.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A HIPS attempts to block a malicious attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Endpoint detection and response (EDR) tools have host intrusion detection system (HIDS) and host intrusion prevention system (HIPS) capabilities but also aggregate data from multiple endpoint computers to a centralized database so that security professionals can further investigate. EDR tools can perform more sophisticated analytics that identify patterns and detect anomalies. A HIDS is a software-based application that runs on an endpoint computer and can detect that an attack has occurred. A HIPS monitors to detect malicious activities and attempts to stop them.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You are serving as a contractor at a company to help harden endpoints. Which ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You are serving as a contractor at a company to help harden endpoints. Which of the following could you implement to help achieve the goal? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a patch management system.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hardening endpoints involves patch management and OS protections. One of the most important steps in hardening an endpoint computer is patching, which involves installing software security updates. Hardening the OS includes employing application allow listing. This is approving in advance only specific applications to run on the OS so that any item not approved will not function.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Install a HIPS, HIDS, and/or an EDR.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hardening endpoints involves patch management and OS protections. One of the most important steps in hardening an endpoint computer is patching, which involves installing software security updates. Hardening the OS includes employing application allow listing. This is approving in advance only specific applications to run on the OS so that any item not approved will not function.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Disable all ports and protocols.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hardening endpoints involves patch management and OS protections. One of the most important steps in hardening an endpoint computer is patching, which involves installing software security updates. Hardening the OS includes employing application allow listing. This is approving in advance only specific applications to run on the OS so that any item not approved will not function.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use an application allow list.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hardening endpoints involves patch management and OS protections. One of the most important steps in hardening an endpoint computer is patching, which involves installing software security updates. Hardening the OS includes employing application allow listing. This is approving in advance only specific applications to run on the OS so that any item not approved will not function.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Install antivirus software.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hardening endpoints involves patch management and OS protections. One of the most important steps in hardening an endpoint computer is patching, which involves installing software security updates. Hardening the OS includes employing application allow listing. This is approving in advance only specific applications to run on the OS so that any item not approved will not function.</div>]]></text></feedback>
+</answer>
+</question>
+</quiz>

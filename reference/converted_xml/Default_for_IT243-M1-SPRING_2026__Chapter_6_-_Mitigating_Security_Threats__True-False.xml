@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 6 - Mitigating Security Threats/True-False]]></text></category></question>
+<question type="truefalse">
+<name><text><![CDATA[TF01 Hardening Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>System hardening is intended to reduce risk by decreasing the number of opportunities available to attackers.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Hardening reduces attack surface and lowers risk.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The goal of hardening is proactive threat reduction through reduced exposure.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF02 Risk Elimination]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Security mitigation eliminates all risk if enough controls are added.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text><![CDATA[Incorrect. Mitigation reduces risk but does not eliminate it entirely.]]></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text><![CDATA[Correct. Security focuses on reducing risk to acceptable levels, not eliminating all possibility of compromise.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF03 Attack Surface]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Removing unnecessary software helps reduce the system attack surface.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Less software usually means fewer vulnerabilities and fewer exposed entry points.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Unneeded software increases exposure and should be removed.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF04 Default Installations]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Default operating system installations usually prioritize minimal functionality over usability.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text><![CDATA[Incorrect. Default installations often prioritize usability and compatibility.]]></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text><![CDATA[Correct. Security-focused setups typically aim for minimal functionality instead.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF05 Services and Ports]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Unnecessary services should be disabled because they may run continuously and listen on network ports.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Services can increase exposure to remote exploitation.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Unneeded services expand attack surface and should be turned off when possible.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF06 Management Interfaces]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Management interfaces are low-value targets and generally require fewer protections than user-facing services.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text><![CDATA[Incorrect. Management interfaces are high-value targets.]]></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text><![CDATA[Correct. Administrative tools should be tightly restricted and protected.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF07 Account Security]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Unused accounts should be disabled as part of system hardening.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Dormant accounts create unnecessary risk.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Disabling unused accounts is a standard hardening measure.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF08 Patch Management]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Unpatched systems are attractive targets because attackers often exploit publicly known vulnerabilities.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Patch management addresses known weaknesses before attackers can exploit them.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Known flaws in unpatched systems are commonly targeted.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF09 Patch Deployment]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Patches should be tested on non-production systems before organization-wide deployment.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Testing reduces the chance of production disruption.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. A staged deployment strategy is a recommended best practice.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF10 Boot Security]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Preventing automatic logon and protecting firmware settings with a password are examples of boot security controls.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. These measures help protect systems from compromise through physical access.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Both are valid boot and startup protection measures.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF11 Network Device Hardening]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Routers and switches should retain default administrative credentials so configuration management remains consistent.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text><![CDATA[Incorrect. Default credentials should always be changed.]]></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text><![CDATA[Correct. Network devices must be hardened like other critical systems.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF12 Switch Port Control]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Disabling unused switch ports helps prevent unauthorized physical connections to the network.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. This reduces internal attack surface and supports segmentation.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Unused active ports can provide easy access for rogue devices.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF13 8021X]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>802.1X provides port-based access control by requiring authentication before network access is granted.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. 802.1X enforces identity at the connection point.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. 802.1X is specifically used to control access before a device joins the network.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF14 Security Baseline]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A security baseline defines an approved minimum secure configuration for a system role.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Baselines set the minimum acceptable security state.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. That is exactly what a security baseline is intended to do.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF15 Continuous Monitoring]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Security monitoring is a one-time task performed after a device is initially configured.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text><![CDATA[Incorrect. Monitoring must be continuous.]]></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text><![CDATA[Correct. Ongoing scans, compliance checks, and log review help maintain security posture.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF16 Server Side Validation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Client-side validation alone is sufficient because users cannot bypass browser-based checks.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text><![CDATA[Incorrect. Client-side validation can be bypassed.]]></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text><![CDATA[Correct. Server-side validation is authoritative and required.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF17 Stored Procedures]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Stored procedures can help reduce SQL injection risk when used with parameterized queries.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. They centralize database logic and can limit injected code execution.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Properly implemented stored procedures can support database security.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF18 Code Signing]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Code signing helps verify software origin and detect unauthorized modification.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Code signing supports integrity and trust.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Code signing is used to verify authenticity and integrity.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF19 Misconfiguration]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Leaving default credentials unchanged and using overly permissive firewall rules are examples of security misconfiguration.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Misconfiguration is a major and preventable cause of breaches.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Those are classic examples of preventable misconfiguration.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF20 Firewall Case Study]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In the chapter case study, a broad firewall rule exposed a sensitive database to the entire internal network, contributing to a data breach.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. The scenario illustrates segmentation and least privilege failures.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. That was the core problem described in the case study.]]></text></feedback>
+</answer>
+</question>
+</quiz>

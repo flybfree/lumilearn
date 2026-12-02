@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/2026-Cengage/Mod_15_Information_Security_Management]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[An executive who works for a large corporation goes on a business trip. ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An executive who works for a large corporation goes on a business trip. During the trip, the executive's $2,500 laptop is stolen. Which of the following is most likely to be true regarding the value of the asset that was stolen? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The data could be restored from a backup, so the data is not a high-value asset in this context.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A laptop computer can easily be replaced and may not necessarily be considered an asset with a high value. However, the information contained on that computer may have a very high value.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Even though the laptop costs $2,500, it may not necessarily be considered a high-value asset.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A laptop computer can easily be replaced and may not necessarily be considered an asset with a high value. However, the information contained on that computer may have a very high value.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >There is a high probability the laptop itself is worth more than the data it contains.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A laptop computer can easily be replaced and may not necessarily be considered an asset with a high value. However, the information contained on that computer may have a very high value.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The data in the laptop is likely to be an asset with a greater value than the laptop itself.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A laptop computer can easily be replaced and may not necessarily be considered an asset with a high value. However, the information contained on that computer may have a very high value.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The operating system installed in the laptop is considered a high-value asset.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A laptop computer can easily be replaced and may not necessarily be considered an asset with a high value. However, the information contained on that computer may have a very high value.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A technician is documenting the entities considered to be IT assets. Which of...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A technician is documenting the entities considered to be IT assets. Which of the following should be included in the list? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Data center</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Enterprise assets range from people (employees, customers, business partners, contractors, and vendors) to physical assets (buildings, automobiles, and plant equipment). Information technology (IT) assets primarily include hardware (storage media), software (including operating systems), and data.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IT personnel</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Enterprise assets range from people (employees, customers, business partners, contractors, and vendors) to physical assets (buildings, automobiles, and plant equipment). Information technology (IT) assets primarily include hardware (storage media), software (including operating systems), and data.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Operating systems</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Enterprise assets range from people (employees, customers, business partners, contractors, and vendors) to physical assets (buildings, automobiles, and plant equipment). Information technology (IT) assets primarily include hardware (storage media), software (including operating systems), and data.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >USB drives</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Enterprise assets range from people (employees, customers, business partners, contractors, and vendors) to physical assets (buildings, automobiles, and plant equipment). Information technology (IT) assets primarily include hardware (storage media), software (including operating systems), and data.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Marketing data</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Enterprise assets range from people (employees, customers, business partners, contractors, and vendors) to physical assets (buildings, automobiles, and plant equipment). Information technology (IT) assets primarily include hardware (storage media), software (including operating systems), and data.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A SOC team is puzzled because they are monitoring periodic evidence of a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A SOC team is puzzled because they are monitoring periodic evidence of a breach but are unable to definitively identify the compromised device. Which of the following best describes what may be happening and/or how it could have been prevented? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Run quarterly vulnerability scans to identify rogue devices in the network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attack that compromises data on a new but uncounted asset can leave security operations center (SOC) personnel unable to identify the owner of the asset to provide an alert or request additional information. If an attack compromises an unrecorded asset, it can then become the foothold launching point for broader attacks on other assets; SOC personnel would be unable to identify the asset. Cybersecurity asset management (CAM) combines asset management with information security. CAM can identify assets on a continuous and real-time basis. In the event of an attack, CAM provides an up-to-date listing of assets that can immediately be referenced.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A threat actor compromised a system that has not been accounted for.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attack that compromises data on a new but uncounted asset can leave security operations center (SOC) personnel unable to identify the owner of the asset to provide an alert or request additional information. If an attack compromises an unrecorded asset, it can then become the foothold launching point for broader attacks on other assets; SOC personnel would be unable to identify the asset. Cybersecurity asset management (CAM) combines asset management with information security. CAM can identify assets on a continuous and real-time basis. In the event of an attack, CAM provides an up-to-date listing of assets that can immediately be referenced.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A comprehensive CAM program could have prevented this situation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attack that compromises data on a new but uncounted asset can leave security operations center (SOC) personnel unable to identify the owner of the asset to provide an alert or request additional information. If an attack compromises an unrecorded asset, it can then become the foothold launching point for broader attacks on other assets; SOC personnel would be unable to identify the asset. Cybersecurity asset management (CAM) combines asset management with information security. CAM can identify assets on a continuous and real-time basis. In the event of an attack, CAM provides an up-to-date listing of assets that can immediately be referenced.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Adopt gamification to use game-based scenarios that emulate this situation for security training.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attack that compromises data on a new but uncounted asset can leave security operations center (SOC) personnel unable to identify the owner of the asset to provide an alert or request additional information. If an attack compromises an unrecorded asset, it can then become the foothold launching point for broader attacks on other assets; SOC personnel would be unable to identify the asset. Cybersecurity asset management (CAM) combines asset management with information security. CAM can identify assets on a continuous and real-time basis. In the event of an attack, CAM provides an up-to-date listing of assets that can immediately be referenced.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company replaced a router just before it became an EOL (end-of-life) ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company replaced a router just before it became an EOL (end-of-life) product. Thus, it would no longer be supported by the manufacturer. Which of the following are costs that were likely NOT incurred during the lifecycle of the asset? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Energy</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Costs associated with an asset are not just when the asset is first acquired. There are costs throughout its lifecycle that can vary depending on the current phase in the lifecycle of the asset. Costs can include energy, disposal, staff time, and license renewals, among others.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Disposal</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Costs associated with an asset are not just when the asset is first acquired. There are costs throughout its lifecycle that can vary depending on the current phase in the lifecycle of the asset. Costs can include energy, disposal, staff time, and license renewals, among others.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Staff time</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Costs associated with an asset are not just when the asset is first acquired. There are costs throughout its lifecycle that can vary depending on the current phase in the lifecycle of the asset. Costs can include energy, disposal, staff time, and license renewals, among others.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Transportation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Costs associated with an asset are not just when the asset is first acquired. There are costs throughout its lifecycle that can vary depending on the current phase in the lifecycle of the asset. Costs can include energy, disposal, staff time, and license renewals, among others.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >License renewals</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Costs associated with an asset are not just when the asset is first acquired. There are costs throughout its lifecycle that can vary depending on the current phase in the lifecycle of the asset. Costs can include energy, disposal, staff time, and license renewals, among others.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Shipping and handling</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Costs associated with an asset are not just when the asset is first acquired. There are costs throughout its lifecycle that can vary depending on the current phase in the lifecycle of the asset. Costs can include energy, disposal, staff time, and license renewals, among others.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Your company sells equipment to help secure internal networks. You are asked ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Your company sells equipment to help secure internal networks. You are asked to submit a proposal electronically to a potential client. The proposal includes information on price, availability, service contract, and additional information. What process is being used to deliver the proposal?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Auction process</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a standard bidding process, the organization solicits bids from qualified vendors before making a purchase decision. Vendors submit proposals that contain information about the products they offer. After reviewing the proposals, the organization decides which vendor to buy from based on price, quality, availability, servicing, and other factors.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >E-bidding process</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a standard bidding process, the organization solicits bids from qualified vendors before making a purchase decision. Vendors submit proposals that contain information about the products they offer. After reviewing the proposals, the organization decides which vendor to buy from based on price, quality, availability, servicing, and other factors.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >E-proposal process</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a standard bidding process, the organization solicits bids from qualified vendors before making a purchase decision. Vendors submit proposals that contain information about the products they offer. After reviewing the proposals, the organization decides which vendor to buy from based on price, quality, availability, servicing, and other factors.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Standard bidding process</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a standard bidding process, the organization solicits bids from qualified vendors before making a purchase decision. Vendors submit proposals that contain information about the products they offer. After reviewing the proposals, the organization decides which vendor to buy from based on price, quality, availability, servicing, and other factors.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Elema owns a company that provides security services but also sells computers...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Elema owns a company that provides security services but also sells computers and security equipment such as intrusion detection system, intrusion prevention system, and firewalls. In terms of assets, how is the computer she uses in her office different from the two spare computers they keep in the stockroom for internal use and the computers they sell? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The computers they sell are considered a fixed asset.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A current asset is one that can be used up or turned into cash within one fiscal year (the computers they sell). A fixed asset is a long-term asset that is kept for more than a year (the computer in Elema's office). An operating asset is one needed for the primary business function of the enterprise (Elema's computer). Nonoperating assets are those that are not used daily but nevertheless help keep the business financially stable (spare computers).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The computers they sell are considered a transient asset.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A current asset is one that can be used up or turned into cash within one fiscal year (the computers they sell). A fixed asset is a long-term asset that is kept for more than a year (the computer in Elema's office). An operating asset is one needed for the primary business function of the enterprise (Elema's computer). Nonoperating assets are those that are not used daily but nevertheless help keep the business financially stable (spare computers).</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The computer in Elema's office is considered a fixed asset.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A current asset is one that can be used up or turned into cash within one fiscal year (the computers they sell). A fixed asset is a long-term asset that is kept for more than a year (the computer in Elema's office). An operating asset is one needed for the primary business function of the enterprise (Elema's computer). Nonoperating assets are those that are not used daily but nevertheless help keep the business financially stable (spare computers).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The computer in Elema's office is considered a current asset.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A current asset is one that can be used up or turned into cash within one fiscal year (the computers they sell). A fixed asset is a long-term asset that is kept for more than a year (the computer in Elema's office). An operating asset is one needed for the primary business function of the enterprise (Elema's computer). Nonoperating assets are those that are not used daily but nevertheless help keep the business financially stable (spare computers).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The computers in the stockroom are considered intangible assets.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A current asset is one that can be used up or turned into cash within one fiscal year (the computers they sell). A fixed asset is a long-term asset that is kept for more than a year (the computer in Elema's office). An operating asset is one needed for the primary business function of the enterprise (Elema's computer). Nonoperating assets are those that are not used daily but nevertheless help keep the business financially stable (spare computers).</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The computers in the stockroom are considered nonoperating assets.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A current asset is one that can be used up or turned into cash within one fiscal year (the computers they sell). A fixed asset is a long-term asset that is kept for more than a year (the computer in Elema's office). An operating asset is one needed for the primary business function of the enterprise (Elema's computer). Nonoperating assets are those that are not used daily but nevertheless help keep the business financially stable (spare computers).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Gulussa works in the property control department. He is responsible for ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Gulussa works in the property control department. He is responsible for tagging all incoming networking and security equipment with an internal serial number, as well as keeping a record of their location. What is this process called?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Inventory</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Asset tracking is tracing the location of tangible assets. It is important to have a detailed tracking process as part of an asset management system for all assets. This can help determine what assets add value and when they should be upgraded, replaced, or disposed of.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Asset enumeration</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Asset tracking is tracing the location of tangible assets. It is important to have a detailed tracking process as part of an asset management system for all assets. This can help determine what assets add value and when they should be upgraded, replaced, or disposed of.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Asset tracking</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Asset tracking is tracing the location of tangible assets. It is important to have a detailed tracking process as part of an asset management system for all assets. This can help determine what assets add value and when they should be upgraded, replaced, or disposed of.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Information security enumeration</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Asset tracking is tracing the location of tangible assets. It is important to have a detailed tracking process as part of an asset management system for all assets. This can help determine what assets add value and when they should be upgraded, replaced, or disposed of.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A local municipality is finally getting around to replacing all the hard disk...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A local municipality is finally getting around to replacing all the hard disk drives (HDDs) in their data storage arrays connected to a storage area network with solid-state drives (SSDs). After transferring the data, destruction of the data on the HDDs needs to meet certain regulatory requirements. Which of the following methods of destroying data should they use? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Degauss the HDDs and then sanitize them.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assets that contain valuable data should first have that data transferred to a different device (data retention) before it is scrubbed clean of that data (sanitization). Sanitization of data involves wiping clean or destroying the media on which the data is stored. Data sanitation tools can be employed to securely remove data. Degaussing will permanently destroy the entire drive by reducing or eliminating the magnetic field, but it cannot provide verification that the drive was destroyed.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Sanitize the HDDs and then degauss them.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assets that contain valuable data should first have that data transferred to a different device (data retention) before it is scrubbed clean of that data (sanitization). Sanitization of data involves wiping clean or destroying the media on which the data is stored. Data sanitation tools can be employed to securely remove data. Degaussing will permanently destroy the entire drive by reducing or eliminating the magnetic field, but it cannot provide verification that the drive was destroyed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Degauss the HDDs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assets that contain valuable data should first have that data transferred to a different device (data retention) before it is scrubbed clean of that data (sanitization). Sanitization of data involves wiping clean or destroying the media on which the data is stored. Data sanitation tools can be employed to securely remove data. Degaussing will permanently destroy the entire drive by reducing or eliminating the magnetic field, but it cannot provide verification that the drive was destroyed.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Sanitize the HDDs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assets that contain valuable data should first have that data transferred to a different device (data retention) before it is scrubbed clean of that data (sanitization). Sanitization of data involves wiping clean or destroying the media on which the data is stored. Data sanitation tools can be employed to securely remove data. Degaussing will permanently destroy the entire drive by reducing or eliminating the magnetic field, but it cannot provide verification that the drive was destroyed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Format the HDDs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assets that contain valuable data should first have that data transferred to a different device (data retention) before it is scrubbed clean of that data (sanitization). Sanitization of data involves wiping clean or destroying the media on which the data is stored. Data sanitation tools can be employed to securely remove data. Degaussing will permanently destroy the entire drive by reducing or eliminating the magnetic field, but it cannot provide verification that the drive was destroyed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Delete the data.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assets that contain valuable data should first have that data transferred to a different device (data retention) before it is scrubbed clean of that data (sanitization). Sanitization of data involves wiping clean or destroying the media on which the data is stored. Data sanitation tools can be employed to securely remove data. Degaussing will permanently destroy the entire drive by reducing or eliminating the magnetic field, but it cannot provide verification that the drive was destroyed.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A senior official of a company was fired for unethical practices and replaced...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A senior official of a company was fired for unethical practices and replaced. The new senior official required the immediate implementation of new business processes. Which of the following changes can potentially impact information security in a negative way? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Replacing passive serial numbers on all networking and security appliances with radio frequency ID stickers.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Slowing down the acquisition of needed appliances or software for information security can leave the network exposed to recently discovered vulnerabilities if not immediately mitigated. Adding a management layer could potentially change the ownership of an asset and can affect how that asset is used while a change in a stakeholder can impact the perception of the asset and if it should be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >An approval process that adds up to two weeks before fixed assets can be purchased.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Slowing down the acquisition of needed appliances or software for information security can leave the network exposed to recently discovered vulnerabilities if not immediately mitigated. Adding a management layer could potentially change the ownership of an asset and can affect how that asset is used while a change in a stakeholder can impact the perception of the asset and if it should be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Adding a layer of managers to the organizational chart to ensure a greater degree of oversight.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Slowing down the acquisition of needed appliances or software for information security can leave the network exposed to recently discovered vulnerabilities if not immediately mitigated. Adding a management layer could potentially change the ownership of an asset and can affect how that asset is used while a change in a stakeholder can impact the perception of the asset and if it should be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Requiring everyone to enroll in security awareness training even if they don't use a computer.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Slowing down the acquisition of needed appliances or software for information security can leave the network exposed to recently discovered vulnerabilities if not immediately mitigated. Adding a management layer could potentially change the ownership of an asset and can affect how that asset is used while a change in a stakeholder can impact the perception of the asset and if it should be used.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A network engineer at a large facility gives a technician a configuration ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A network engineer at a large facility gives a technician a configuration file and verbally asks them to update one of the switches. However, the technician accidentally updates the wrong switch. The problem is discovered because members of a particular department are calling the help desk, saying that the internet is down. How could this situation have been prevented?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a systematic change management process when modifying device configurations.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Change management is particularly important to information security. While asset management monitors new assets that are added, change management watches for any adjustments or variations to assets that could impact security, such as making configuration changes to a switch.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Do not allow technicians to escalate their privileges unless they are being supervised.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Change management is particularly important to information security. While asset management monitors new assets that are added, change management watches for any adjustments or variations to assets that could impact security, such as making configuration changes to a switch.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use change management tools to automate device configuration modifications.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Change management is particularly important to information security. While asset management monitors new assets that are added, change management watches for any adjustments or variations to assets that could impact security, such as making configuration changes to a switch.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Have a business process in place that has a greater degree of oversight.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Change management is particularly important to information security. While asset management monitors new assets that are added, change management watches for any adjustments or variations to assets that could impact security, such as making configuration changes to a switch.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements are true regarding change management? ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements are true regarding change management? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Change management comprises policies and procedures that fall under regulatory compliance.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Documentation is a particularly critical step, both to maintain an audit trail should a rollback be necessary and to ensure compliance with internal and external controls. Version-control software tools assist with documentation and prevent more than one person from making changes to code at the same time. Such tools have capabilities to track changes and even back out of changes when necessary.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Documentation is important in change management to roll back changes as needed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Documentation is a particularly critical step, both to maintain an audit trail should a rollback be necessary and to ensure compliance with internal and external controls. Version-control software tools assist with documentation and prevent more than one person from making changes to code at the same time. Such tools have capabilities to track changes and even back out of changes when necessary.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Using Git for software version control is a type of tool used in change management.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Documentation is a particularly critical step, both to maintain an audit trail should a rollback be necessary and to ensure compliance with internal and external controls. Version-control software tools assist with documentation and prevent more than one person from making changes to code at the same time. Such tools have capabilities to track changes and even back out of changes when necessary.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Asset management and change management can be used interchangeably in some cases.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Documentation is a particularly critical step, both to maintain an audit trail should a rollback be necessary and to ensure compliance with internal and external controls. Version-control software tools assist with documentation and prevent more than one person from making changes to code at the same time. Such tools have capabilities to track changes and even back out of changes when necessary.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company has four routers, 24 switches, 500 computers, and a few security ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company has four routers, 24 switches, 500 computers, and a few security appliances in their network infrastructure. Which of the following would be beneficial to help keep track of configuration changes to these assets?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Spreadsheets</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Specialized change management software suites are used to maintain change logs digitally. These can provide stakeholders with an integrated and more holistic view of changes and their impacts. Typically, software suites can automatically bring up to date new diagrams that illustrate the flow of the changes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Version-control software</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Specialized change management software suites are used to maintain change logs digitally. These can provide stakeholders with an integrated and more holistic view of changes and their impacts. Typically, software suites can automatically bring up to date new diagrams that illustrate the flow of the changes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Flowcharts and Gantt charts</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Specialized change management software suites are used to maintain change logs digitally. These can provide stakeholders with an integrated and more holistic view of changes and their impacts. Typically, software suites can automatically bring up to date new diagrams that illustrate the flow of the changes.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Change management software</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Specialized change management software suites are used to maintain change logs digitally. These can provide stakeholders with an integrated and more holistic view of changes and their impacts. Typically, software suites can automatically bring up to date new diagrams that illustrate the flow of the changes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Network automation capabilities</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Specialized change management software suites are used to maintain change logs digitally. These can provide stakeholders with an integrated and more holistic view of changes and their impacts. Typically, software suites can automatically bring up to date new diagrams that illustrate the flow of the changes.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company that delivers technical consulting services in the information ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company that delivers technical consulting services in the information security space loses a major account that provides 25% of their total revenue. What type of threat just became a reality for this company?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Operational</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A strategic threat is an action that affects the long-term goals of the organization, such as the loss of a major account.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Strategic</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A strategic threat is an action that affects the long-term goals of the organization, such as the loss of a major account.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Financial</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A strategic threat is an action that affects the long-term goals of the organization, such as the loss of a major account.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Technical</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A strategic threat is an action that affects the long-term goals of the organization, such as the loss of a major account.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An individual with supervisory experience returns to school and earns a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An individual with supervisory experience returns to school and earns a degree in network security. The networking lab uses appliances from a specific vendor. Upon graduating, the individual gets a job as an IT manager but also performs a few technical tasks. When buying appliances, the individual insists on devices from the vendor the school uses. What kind of decision-making bias is the individual displaying?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Present</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A reason for the difficulty of identifying risks is due to human nature. One recognized reason for this difficulty is unconscious human biases. Anchoring bias is holding on to a specific feature or set of features of information early in the decision-making process. Biases are developed through preferences, intuition, or past experiences and influence our decision making and vision.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Anchoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A reason for the difficulty of identifying risks is due to human nature. One recognized reason for this difficulty is unconscious human biases. Anchoring bias is holding on to a specific feature or set of features of information early in the decision-making process. Biases are developed through preferences, intuition, or past experiences and influence our decision making and vision.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Confirmation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A reason for the difficulty of identifying risks is due to human nature. One recognized reason for this difficulty is unconscious human biases. Anchoring bias is holding on to a specific feature or set of features of information early in the decision-making process. Biases are developed through preferences, intuition, or past experiences and influence our decision making and vision.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Fundamental</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A reason for the difficulty of identifying risks is due to human nature. One recognized reason for this difficulty is unconscious human biases. Anchoring bias is holding on to a specific feature or set of features of information early in the decision-making process. Biases are developed through preferences, intuition, or past experiences and influence our decision making and vision.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company is in the middle of identifying and analyzing risks using the risk ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company is in the middle of identifying and analyzing risks using the risk and control self-assessment (RSCA) methodology. A goal of the methodology is to minimize the effects of human factors when identifying risks. What are some of those factors? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Overreacting to risks associated with accidents</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Human behavior has revealed that most people have difficulties seeing risks and are prejudiced toward particular risks while minimizing others. Generally, people tend to underreact to risks associated with natural phenomena and overreact to risks caused by intentional actions, among others. The goal of RCSA is to not only minimize biases and prejudices but also to integrate risk management practices into the culture of the organization.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Underreacting to risks caused by a natural disaster</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Human behavior has revealed that most people have difficulties seeing risks and are prejudiced toward particular risks while minimizing others. Generally, people tend to underreact to risks associated with natural phenomena and overreact to risks caused by intentional actions, among others. The goal of RCSA is to not only minimize biases and prejudices but also to integrate risk management practices into the culture of the organization.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Overreacting to long-term risks</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Human behavior has revealed that most people have difficulties seeing risks and are prejudiced toward particular risks while minimizing others. Generally, people tend to underreact to risks associated with natural phenomena and overreact to risks caused by intentional actions, among others. The goal of RCSA is to not only minimize biases and prejudices but also to integrate risk management practices into the culture of the organization.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Overreacting to risks caused by intentional actions</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Human behavior has revealed that most people have difficulties seeing risks and are prejudiced toward particular risks while minimizing others. Generally, people tend to underreact to risks associated with natural phenomena and overreact to risks caused by intentional actions, among others. The goal of RCSA is to not only minimize biases and prejudices but also to integrate risk management practices into the culture of the organization.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An engineering firm has a series of servers with proprietary information. ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An engineering firm has a series of servers with proprietary information. They want to perform a risk analysis based on the possibility of a data breach taking place as well as the impact of the breach should it be successful. What type of risk analysis should they perform?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Probabilistic</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Quantitative risk calculations can be divided into the likelihood of a cyber event occurring and the impact of the event if it is successful.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Historical</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Quantitative risk calculations can be divided into the likelihood of a cyber event occurring and the impact of the event if it is successful.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Qualitative</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Quantitative risk calculations can be divided into the likelihood of a cyber event occurring and the impact of the event if it is successful.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Quantitative</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Quantitative risk calculations can be divided into the likelihood of a cyber event occurring and the impact of the event if it is successful.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Larissa is including the mean time between failures reported by a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Larissa is including the mean time between failures reported by a manufacturer to help determine the likelihood of a certain risk taking place within a 365-day period. Which of the following is she trying to determine?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SLE</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Once historical data is compiled, it can be used to determine the likelihood of a risk occurring within a year. This is known as the annualized rate of occurrence (ARO).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ALE</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Once historical data is compiled, it can be used to determine the likelihood of a risk occurring within a year. This is known as the annualized rate of occurrence (ARO).</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ARO</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Once historical data is compiled, it can be used to determine the likelihood of a risk occurring within a year. This is known as the annualized rate of occurrence (ARO).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >AV</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Once historical data is compiled, it can be used to determine the likelihood of a risk occurring within a year. This is known as the annualized rate of occurrence (ARO).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[IT assets of a large security training center near the coast are worth $2 ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">IT assets of a large security training center near the coast are worth $2 million. If a severe hurricane hits, 25% of the equipment is likely to be damaged. What is the single-loss expectancy (SLE)?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Unable to determine without the ARO</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The SLE is the expected monetary loss every time a risk occurs. The SLE is the product of the Asset Value (AV) and the Exposure Factor (EF). Thus, in this scenario, SLE = AV x EF = 2,000,000 x 0.25 = 500,000.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Unable to determine without the ALE</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The SLE is the expected monetary loss every time a risk occurs. The SLE is the product of the Asset Value (AV) and the Exposure Factor (EF). Thus, in this scenario, SLE = AV x EF = 2,000,000 x 0.25 = 500,000.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >$250,000</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The SLE is the expected monetary loss every time a risk occurs. The SLE is the product of the Asset Value (AV) and the Exposure Factor (EF). Thus, in this scenario, SLE = AV x EF = 2,000,000 x 0.25 = 500,000.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >$500,000</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The SLE is the expected monetary loss every time a risk occurs. The SLE is the product of the Asset Value (AV) and the Exposure Factor (EF). Thus, in this scenario, SLE = AV x EF = 2,000,000 x 0.25 = 500,000.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A small insurance company has decided not to bid on a request to provide ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A small insurance company has decided not to bid on a request to provide flood insurance for the IT assets of a company because the ALE exceeds $100,000. Which of the following statements coincides with the conclusion the insurance company has drawn?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >There is a 15% chance a flood will damage 35% of the assets worth $2 million.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The annualized loss expectancy (ALE) is the product of the SLE and the annualized rate of occurrence (ARO): ALE = SLE x ARO. In this scenario, multiply all three values in a given response to obtain the ALE. Thus, 0.15 x 0.35 x 2,000,000 = 105,000. This is the only answer that exceeds $100,000. In this response, the SLE is 2,000,000 x .35, or 700,000. The ARO is 15% (0.15).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >There is a 10% chance a flood will damage 40% of the assets worth $2 million.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The annualized loss expectancy (ALE) is the product of the SLE and the annualized rate of occurrence (ARO): ALE = SLE x ARO. In this scenario, multiply all three values in a given response to obtain the ALE. Thus, 0.15 x 0.35 x 2,000,000 = 105,000. This is the only answer that exceeds $100,000. In this response, the SLE is 2,000,000 x .35, or 700,000. The ARO is 15% (0.15).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >There is a 5% chance a flood will damage 80% of the assets worth $2 million.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The annualized loss expectancy (ALE) is the product of the SLE and the annualized rate of occurrence (ARO): ALE = SLE x ARO. In this scenario, multiply all three values in a given response to obtain the ALE. Thus, 0.15 x 0.35 x 2,000,000 = 105,000. This is the only answer that exceeds $100,000. In this response, the SLE is 2,000,000 x .35, or 700,000. The ARO is 15% (0.15).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >There is a 20% chance a flood will damage 20% of the assets worth $2 million.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The annualized loss expectancy (ALE) is the product of the SLE and the annualized rate of occurrence (ARO): ALE = SLE x ARO. In this scenario, multiply all three values in a given response to obtain the ALE. Thus, 0.15 x 0.35 x 2,000,000 = 105,000. This is the only answer that exceeds $100,000. In this response, the SLE is 2,000,000 x .35, or 700,000. The ARO is 15% (0.15).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Takeshi is creating a document to help represent some of the risks associated...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Takeshi is creating a document to help represent some of the risks associated with information security. What type of document is Takeshi creating?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Risk tolerance heatmap</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Different tools that can be used to represent risks identified through a risk assessment is called risk reporting. A risk register is a list of potential threats and associated risks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Risk threshold report</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Different tools that can be used to represent risks identified through a risk assessment is called risk reporting. A risk register is a list of potential threats and associated risks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Key risk indicator matrix</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Different tools that can be used to represent risks identified through a risk assessment is called risk reporting. A risk register is a list of potential threats and associated risks.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Risk register</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Different tools that can be used to represent risks identified through a risk assessment is called risk reporting. A risk register is a list of potential threats and associated risks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Risk exposure document</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Different tools that can be used to represent risks identified through a risk assessment is called risk reporting. A risk register is a list of potential threats and associated risks.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Charlotte is filling out a color-coded tool to list the likelihood of risks ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Charlotte is filling out a color-coded tool to list the likelihood of risks and their potential impact. What tool is she using?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Risk matrix</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A tool that could be used to represent risk is a risk matrix. Also called a heatmap, it uses a color-coded scheme to list the possibility of risks and their potential consequences.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Risk mitigation heatmap</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A tool that could be used to represent risk is a risk matrix. Also called a heatmap, it uses a color-coded scheme to list the possibility of risks and their potential consequences.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Risk register matrix</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A tool that could be used to represent risk is a risk matrix. Also called a heatmap, it uses a color-coded scheme to list the possibility of risks and their potential consequences.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Risk appetite heatmap</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A tool that could be used to represent risk is a risk matrix. Also called a heatmap, it uses a color-coded scheme to list the possibility of risks and their potential consequences.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Valdis is on a team responsible for assessing the level of risk the company ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Valdis is on a team responsible for assessing the level of risk the company can accept for a given type of threat as well as the total risk the company can bear for a given risk posture. To succeed, which of the following best describes what they need to determine? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Their risk tolerance</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Risk tolerance is the level of risk that an organization can accept per individual risk. Risk appetite is the total risk that the organization can bear in a given risk profile.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Their risk acceptance</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Risk tolerance is the level of risk that an organization can accept per individual risk. Risk appetite is the total risk that the organization can bear in a given risk profile.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Their risk appetite</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Risk tolerance is the level of risk that an organization can accept per individual risk. Risk appetite is the total risk that the organization can bear in a given risk profile.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Risk mitigation strategy</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Risk tolerance is the level of risk that an organization can accept per individual risk. Risk appetite is the total risk that the organization can bear in a given risk profile.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Possible risk exceptions</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Risk tolerance is the level of risk that an organization can accept per individual risk. Risk appetite is the total risk that the organization can bear in a given risk profile.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Possible risk exemptions</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Risk tolerance is the level of risk that an organization can accept per individual risk. Risk appetite is the total risk that the organization can bear in a given risk profile.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Even though the internal policy of a company states they must install all ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Even though the internal policy of a company states they must install all patches, the security team decides to bypass one of the patches because they believe the risk of applying it is greater than not applying it. Instead, they will wait for the next version of the patch. In the meantime, what strategy has the company adopted? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The company is avoiding the risk.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The company is accepting the risk but there is an exception because they have opted to not fully implement the security requirement due to the conclusion they have drawn regarding the patch.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The company is granting an exception.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The company is accepting the risk but there is an exception because they have opted to not fully implement the security requirement due to the conclusion they have drawn regarding the patch.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The company is granting an exemption.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The company is accepting the risk but there is an exception because they have opted to not fully implement the security requirement due to the conclusion they have drawn regarding the patch.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The company is mitigating the risk.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The company is accepting the risk but there is an exception because they have opted to not fully implement the security requirement due to the conclusion they have drawn regarding the patch.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The company is accepting the risk.<br /></p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The company is accepting the risk but there is an exception because they have opted to not fully implement the security requirement due to the conclusion they have drawn regarding the patch.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company bought and installed a newly released router. A month after ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company bought and installed a newly released router. A month after installation the vendor issues a notice that a relatively difficult-to-exploit vulnerability has been found and will be patched in 30 days. Peter wants to do nothing and wait 30 days, Paul wants to revert to using the previous router, and Mary wants to buy cybersecurity insurance. Which one of the following statements is NOT true?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Peter wants to accept the risk.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mary is not trying to mitigate the risk; instead, she wants to transfer it to the insurance company. If, for example, the risk was related to a specific service running on the router, temporarily turning off the service until the patch is released could be considered a mitigation strategy.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Paul wants to avoid the risk.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mary is not trying to mitigate the risk; instead, she wants to transfer it to the insurance company. If, for example, the risk was related to a specific service running on the router, temporarily turning off the service until the patch is released could be considered a mitigation strategy.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Mary wants to transfer the risk.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mary is not trying to mitigate the risk; instead, she wants to transfer it to the insurance company. If, for example, the risk was related to a specific service running on the router, temporarily turning off the service until the patch is released could be considered a mitigation strategy.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Mary wants to mitigate the risk.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mary is not trying to mitigate the risk; instead, she wants to transfer it to the insurance company. If, for example, the risk was related to a specific service running on the router, temporarily turning off the service until the patch is released could be considered a mitigation strategy.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company makes a series of automotive parts for multiple foreign and ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company makes a series of automotive parts for multiple foreign and domestic automobile manufacturers. Their business practices require relationships with a wide variety of other organizations. Which of the following are most likely to pose third-party risks? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >In-network doctors employees select through their benefits package</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Most businesses use external entities known as third parties. These include vendors (suppliers), business partners such as subcontractors, and those that make up the supply chain (a network that delivers a product from the supplier to the customer). Most require access to the organization's computer network to perform their IT-related functions (such as outsourced code development) and even do basic tasks such as submitting online invoices.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Material and product delivery channels</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Most businesses use external entities known as third parties. These include vendors (suppliers), business partners such as subcontractors, and those that make up the supply chain (a network that delivers a product from the supplier to the customer). Most require access to the organization's computer network to perform their IT-related functions (such as outsourced code development) and even do basic tasks such as submitting online invoices.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Subcontractors</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Most businesses use external entities known as third parties. These include vendors (suppliers), business partners such as subcontractors, and those that make up the supply chain (a network that delivers a product from the supplier to the customer). Most require access to the organization's computer network to perform their IT-related functions (such as outsourced code development) and even do basic tasks such as submitting online invoices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Food trucks</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Most businesses use external entities known as third parties. These include vendors (suppliers), business partners such as subcontractors, and those that make up the supply chain (a network that delivers a product from the supplier to the customer). Most require access to the organization's computer network to perform their IT-related functions (such as outsourced code development) and even do basic tasks such as submitting online invoices.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Suppliers</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Most businesses use external entities known as third parties. These include vendors (suppliers), business partners such as subcontractors, and those that make up the supply chain (a network that delivers a product from the supplier to the customer). Most require access to the organization's computer network to perform their IT-related functions (such as outsourced code development) and even do basic tasks such as submitting online invoices.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You represent the IT department as a member of the team involved with ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You represent the IT department as a member of the team involved with establishing and maintaining partnerships with a variety of external entities. Which of the following most accurately represents potential third-party risks that need consideration? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensuring both parties back up each other's data</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When initiating a partnership, significant consideration must be given to how the entities will combine their services without compromising existing security defenses. When the relationship ends, work must be done to ensure that as the parties and their IT systems separate, no gaping holes are left open for attackers to exploit. Privacy policies must be reviewed to ensure one is not less restrictive than that of the other. All parties must clearly understand who owns the data (data ownership) generated through the partnership and how it will be backed up.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Initiating and terminating a partnership</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When initiating a partnership, significant consideration must be given to how the entities will combine their services without compromising existing security defenses. When the relationship ends, work must be done to ensure that as the parties and their IT systems separate, no gaping holes are left open for attackers to exploit. Privacy policies must be reviewed to ensure one is not less restrictive than that of the other. All parties must clearly understand who owns the data (data ownership) generated through the partnership and how it will be backed up.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Privacy policy of the third party</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When initiating a partnership, significant consideration must be given to how the entities will combine their services without compromising existing security defenses. When the relationship ends, work must be done to ensure that as the parties and their IT systems separate, no gaping holes are left open for attackers to exploit. Privacy policies must be reviewed to ensure one is not less restrictive than that of the other. All parties must clearly understand who owns the data (data ownership) generated through the partnership and how it will be backed up.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Data ownership</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When initiating a partnership, significant consideration must be given to how the entities will combine their services without compromising existing security defenses. When the relationship ends, work must be done to ensure that as the parties and their IT systems separate, no gaping holes are left open for attackers to exploit. Privacy policies must be reviewed to ensure one is not less restrictive than that of the other. All parties must clearly understand who owns the data (data ownership) generated through the partnership and how it will be backed up.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Data storage</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When initiating a partnership, significant consideration must be given to how the entities will combine their services without compromising existing security defenses. When the relationship ends, work must be done to ensure that as the parties and their IT systems separate, no gaping holes are left open for attackers to exploit. Privacy policies must be reviewed to ensure one is not less restrictive than that of the other. All parties must clearly understand who owns the data (data ownership) generated through the partnership and how it will be backed up.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Artemis visits a supplier to participate in a vendor monitoring effort to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Artemis visits a supplier to participate in a vendor monitoring effort to help reduce the risks associated with third parties. Which of the following are most likely to be included in the agenda? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Review the quarterly questionnaire about their supply-chain security protections.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Reducing risks can be accomplished through requiring a close oversight of a vendor and may include (1) demanding that third parties perform regular penetration testing and have a right-to-audit clause, (2) requiring evidence of internal audits and an independent assessment of the audits, and (3) conducting regular evaluations of the steps in the supply chain (supply-chain analysis).</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Audit the results of their penetration testing.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Reducing risks can be accomplished through requiring a close oversight of a vendor and may include (1) demanding that third parties perform regular penetration testing and have a right-to-audit clause, (2) requiring evidence of internal audits and an independent assessment of the audits, and (3) conducting regular evaluations of the steps in the supply chain (supply-chain analysis).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure the memorandum of understanding can be legally enforced.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Reducing risks can be accomplished through requiring a close oversight of a vendor and may include (1) demanding that third parties perform regular penetration testing and have a right-to-audit clause, (2) requiring evidence of internal audits and an independent assessment of the audits, and (3) conducting regular evaluations of the steps in the supply chain (supply-chain analysis).</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Review evidence of internal audits.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Reducing risks can be accomplished through requiring a close oversight of a vendor and may include (1) demanding that third parties perform regular penetration testing and have a right-to-audit clause, (2) requiring evidence of internal audits and an independent assessment of the audits, and (3) conducting regular evaluations of the steps in the supply chain (supply-chain analysis).</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Evaluate steps in the supply chain.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Reducing risks can be accomplished through requiring a close oversight of a vendor and may include (1) demanding that third parties perform regular penetration testing and have a right-to-audit clause, (2) requiring evidence of internal audits and an independent assessment of the audits, and (3) conducting regular evaluations of the steps in the supply chain (supply-chain analysis).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An independent contractor offers services providing practical and tangible ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An independent contractor offers services providing practical and tangible security training to adults in various organizations. The training program includes a heavy hands-on component and makes provision for applying concepts based on questions presented by attendees. Which of the following statements are true regarding this mode of instruction?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The instructor uses an andragogical approach that will benefit kinesthetic learners.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For adult learners, an andragogical approach (the art of helping an adult learn) is often preferred and learning is organized around situations in life or at work. Kinesthetic participants learn best through a lab environment or other hands-on approaches.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The instructor uses an andragogical approach that will benefit auditory learners.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For adult learners, an andragogical approach (the art of helping an adult learn) is often preferred and learning is organized around situations in life or at work. Kinesthetic participants learn best through a lab environment or other hands-on approaches.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The instructor uses an andragogical approach that will benefit visual learners.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For adult learners, an andragogical approach (the art of helping an adult learn) is often preferred and learning is organized around situations in life or at work. Kinesthetic participants learn best through a lab environment or other hands-on approaches.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The instructor uses a pedagogical approach that will benefit kinesthetic learners.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For adult learners, an andragogical approach (the art of helping an adult learn) is often preferred and learning is organized around situations in life or at work. Kinesthetic participants learn best through a lab environment or other hands-on approaches.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The instructor uses a pedagogical approach that will benefit auditory learners.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For adult learners, an andragogical approach (the art of helping an adult learn) is often preferred and learning is organized around situations in life or at work. Kinesthetic participants learn best through a lab environment or other hands-on approaches.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The instructor uses a pedagogical approach that will benefit visual learners.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For adult learners, an andragogical approach (the art of helping an adult learn) is often preferred and learning is organized around situations in life or at work. Kinesthetic participants learn best through a lab environment or other hands-on approaches.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company wants to implement a security awareness training program that ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company wants to implement a security awareness training program that includes sending certain types of emails to help keep track of the extent to which employees are behaving like human firewalls. They also want to rotate the different types of messages based on job description and include links to online games in some of the messages. What type of training should they include?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Phishing simulations</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Because phishing is the primary means by which threat actors initially launch an attack, many organizations use phishing simulations to help employees recognize phishing attempts so they will not be guilty of responding to reported suspicious messages.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Computer-based training</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Because phishing is the primary means by which threat actors initially launch an attack, many organizations use phishing simulations to help employees recognize phishing attempts so they will not be guilty of responding to reported suspicious messages.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Role-based awareness training</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Because phishing is the primary means by which threat actors initially launch an attack, many organizations use phishing simulations to help employees recognize phishing attempts so they will not be guilty of responding to reported suspicious messages.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Gamification</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Because phishing is the primary means by which threat actors initially launch an attack, many organizations use phishing simulations to help employees recognize phishing attempts so they will not be guilty of responding to reported suspicious messages.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following examples, whether it represents a threat, risk, or ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following examples, whether it represents a threat, risk, or neither, could or should be included in a security awareness program at an organization? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Inserting a USB flash drive a student left behind in a classroom to help identify the owner.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An awareness program should include, in addition to others, risks associated with removable media and attacks through social engineering such as the president of an organization requesting a forgotten password.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Receiving a call from the president of the company urgently requesting a forgotten password.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An awareness program should include, in addition to others, risks associated with removable media and attacks through social engineering such as the president of an organization requesting a forgotten password.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Displaying warning signs at an airport to use your own charging block when charging your device.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An awareness program should include, in addition to others, risks associated with removable media and attacks through social engineering such as the president of an organization requesting a forgotten password.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use computer-based training to deliver instruction because it is considered the best means of training.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An awareness program should include, in addition to others, risks associated with removable media and attacks through social engineering such as the president of an organization requesting a forgotten password.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Enforce a password that includes at least eight upper- and lowercase, special, and numeric characters.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An awareness program should include, in addition to others, risks associated with removable media and attacks through social engineering such as the president of an organization requesting a forgotten password.</div>]]></text></feedback>
+</answer>
+</question>
+</quiz>

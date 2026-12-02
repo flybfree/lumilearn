@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Introduction to AI/Chapter 3 - Modeling and Architectures]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Q01 Perceptron Function]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the perceptron described as in Chapter 3?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>The fundamental unit of neural computation that maps an input vector to a scalar output</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A database used to store vectors</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A recurrent structure used only for time series</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A clustering algorithm used for unlabeled data</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q02 Weighted Sum]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In a perceptron, what does each weight represent?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>The importance of an input</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The number of hidden layers</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The final class label</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The learning rate</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q03 Bias Term]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the purpose of the bias term in a perceptron?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To allow the decision boundary to shift away from the origin</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To eliminate the need for activation functions</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To store the previous hidden state</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To reduce the number of training examples</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q04 Activation Functions]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why are activation functions important in neural networks?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>They introduce non-linearity so the network can learn complex decision boundaries</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They make every layer purely linear</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They replace the need for weights</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They eliminate all training error</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q05 ReLU]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is a major benefit of the ReLU activation function?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It is computationally efficient and helps mitigate the vanishing gradient problem</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It always outputs values between 0 and 1</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It is non-differentiable everywhere</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It removes the need for backpropagation</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q06 MLP Structure]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which set correctly identifies the basic layers of a Multi-Layer Perceptron?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Input layer, one or more hidden layers, and output layer</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Kernel layer, pooling layer, and output gate</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Encoder, decoder, and attention head</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Centroid layer, cluster layer, and leaf layer</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q07 MLP Information Flow]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>How does information flow through a standard MLP?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>In one direction from input to output</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>In a recurrent loop through time</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Only from output back to input</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Randomly between layers</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q08 Universal Approximation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does the Universal Approximation Theorem imply about an MLP?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>With enough neurons, it can approximate very complex continuous functions</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It can only solve linear problems</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It never needs training data</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It can only be used for classification</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q09 Loss Function]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the role of a loss function in neural network training?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To measure the error between the model's prediction and the desired output</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To determine the number of input features</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To choose the database used for storage</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To control image resolution</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q10 Backpropagation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the main purpose of backpropagation?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To propagate error backward through the network so weights can be adjusted</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To move input data backward through time</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To increase the number of hidden layers automatically</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To convert images into tokens</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q11 Gradient Descent]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>During gradient descent, weights are updated in which direction?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Opposite the gradient of the loss</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>In the same direction as the gradient</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Randomly with no reference to the loss</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Toward the largest input value</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q12 MLP Spatial Limitation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why do MLPs struggle with image data?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>They flatten images and lose important spatial relationships between neighboring pixels</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They can only process audio</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They require recurrence between pixels</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They do not use weights</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q13 Parameter Explosion]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What causes parameter explosion in a fully connected MLP?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Every input is connected to every neuron in the next layer</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The network uses too few weights</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The activation function is too simple</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The training data is unlabeled</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q14 CNN Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why are Convolutional Neural Networks well suited for images?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>They preserve spatial structure and detect local patterns such as edges and textures</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They process each pixel independently with no local relationships</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They depend entirely on recurrent memory</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They eliminate the need for feature extraction</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q15 CNN Kernel]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is a kernel or filter in a CNN?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>A small pattern detector that slides across an image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A database index for storing features</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A memory gate used in an LSTM</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A loss function for regression</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q16 Stride]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In a CNN, what does stride control?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>How many pixels the kernel moves at each step</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The number of output classes</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The amount of memory stored in an RNN</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The number of attention heads</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q17 Padding]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why is padding used in convolutional neural networks?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To allow filters to process image edges more effectively</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To reduce the number of output classes</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To create temporal memory</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To remove all image noise</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q18 Weight Sharing]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the main advantage of weight sharing in a CNN?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>The same learned filter can detect a feature anywhere in the image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Every image location requires a completely different filter</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It forces the model to memorize the training data</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It converts convolution into recurrence</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q19 Pooling]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the main purpose of pooling in a CNN?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To reduce the size of feature maps while retaining important information</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To increase the number of pixels</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To add labels to images</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To create new hidden states</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q20 RNN Hidden State]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does the hidden state of an RNN represent?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>A running summary or memory of previous sequence information</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The final class label</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The convolution kernel</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The output of a database query</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q21 Vanishing Gradient]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What happens during the vanishing gradient problem in an RNN?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>The training signal becomes extremely small as it is propagated backward through many steps</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The training signal grows uncontrollably</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The model loses all input data immediately</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The network gains too many output classes</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q22 LSTM Gates]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the purpose of gates in an LSTM?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To control what information is kept, updated, or forgotten</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To determine image stride</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To create convolution kernels</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To perform nearest-neighbor search</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q23 Transformer Parallelism]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What major advantage do Transformers have over traditional RNNs?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>They can process many tokens in parallel rather than strictly one at a time</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They require every token to be processed sequentially</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They do not use any context</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They can only process images</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q24 Query Key Value]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In Transformer attention, what is the role of a Query?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It represents what a token is looking for in other tokens</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It stores the final model output</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It controls the learning rate</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It determines image padding</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q25 Scaling Laws]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>According to Chapter 3, model performance in the compute era is strongly related to which three factors?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Number of parameters, dataset size, and compute</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Stride, padding, and pooling</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Queries, keys, and values</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Bias, variance, and clustering</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+</quiz>

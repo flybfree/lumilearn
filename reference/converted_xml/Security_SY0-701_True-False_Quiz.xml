@@ -1,0 +1,704 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Security+ SY0-701 True-False Quiz]]></text></category></question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q01]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Confidentiality is primarily concerned with preventing unauthorized disclosure of information.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Confidentiality protects information from unauthorized access or disclosure.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q02]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Integrity ensures that data remains accurate and has not been improperly modified.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Integrity protects data from unauthorized or accidental alteration.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q03]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Availability means that only authorized users can view sensitive data.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Availability means systems and data are accessible when needed; confidentiality controls viewing access.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q04]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Multifactor authentication requires two or more factors from different authentication categories.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>MFA uses different factor types, such as something you know and something you have.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q05]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Using a password and a PIN together is always considered multifactor authentication.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A password and PIN are both something you know, so this is not true MFA by itself.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q06]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Least privilege means users should receive only the access required to perform their job duties.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Least privilege limits access to the minimum necessary permissions.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q07]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Separation of duties gives one user complete control over a sensitive process.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Separation of duties divides sensitive tasks among multiple people.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q08]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Hashing is commonly used to verify data integrity.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Hash values can be compared to determine whether data has changed.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q09]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Encryption and hashing are the same because both can be reversed with the correct key.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Encryption is reversible with the correct key; hashing is designed to be one-way.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q10]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A digital signature can help verify the sender and detect message tampering.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Digital signatures support authenticity, integrity, and non-repudiation.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q11]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Phishing uses deceptive messages to trick users into revealing information or taking unsafe actions.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Phishing commonly uses email or messages to manipulate users.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q12]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Vishing is phishing performed through voice communication.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Vishing uses phone calls or voice systems.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q13]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Smishing is phishing conducted through SMS or text messages.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Smishing uses text messaging as the attack channel.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q14]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Tailgating is a physical social engineering attack.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Tailgating involves following an authorized person into a restricted area.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q15]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Dumpster diving is a cryptographic attack against weak encryption keys.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Dumpster diving involves searching discarded materials for useful information.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q16]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Ransomware commonly affects availability by preventing users from accessing files or systems.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Ransomware often encrypts data and disrupts access.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q17]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A worm requires a user to manually copy it to every infected system.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Worms are self-propagating malware.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q18]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A Trojan disguises itself as legitimate software.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Trojans appear useful or legitimate while performing malicious activity.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q19]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A rootkit is designed to hide malicious activity and maintain privileged access.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Rootkits conceal malware or attacker presence.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q20]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A logic bomb activates only when a specific condition is met.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Logic bombs trigger based on conditions such as dates or events.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q21]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>SQL injection occurs when untrusted input is interpreted as part of a database query.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>SQL injection exploits improper handling of database input.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q22]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Cross-site scripting can allow malicious scripts to execute in a user&#x27;s browser.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>XSS injects script content into web pages viewed by users.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q23]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Directory traversal attacks use path manipulation to access unauthorized files.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Directory traversal often uses sequences such as ../ to move through directories.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q24]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A buffer overflow occurs when a program writes more data to a buffer than it can hold.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Buffer overflows can corrupt memory and may allow code execution.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q25]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Zero-day vulnerabilities always have a vendor patch available before exploitation.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A zero-day is exploited before a fix is available or widely deployed.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q26]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Default passwords are an example of secure baseline configuration.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Default passwords are a common misconfiguration and should be changed.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q27]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Patching helps reduce risk from known software vulnerabilities.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Patches often fix security weaknesses.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q28]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Network segmentation can reduce lateral movement after a compromise.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Segmentation limits how easily attackers can move between systems.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q29]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Input validation can help reduce injection attack risk.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Input validation and parameterized queries help prevent injection attacks.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q30]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Account lockout or throttling can reduce the effectiveness of brute-force attacks.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Lockout and throttling slow repeated login attempts.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q31]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A firewall filters network traffic based on configured rules.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Firewalls enforce traffic rules between hosts or networks.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q32]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>An IDS is usually designed to detect and alert, not block traffic by default.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Intrusion detection systems generally monitor and alert.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q33]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>An IPS is commonly deployed inline to block malicious traffic.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Intrusion prevention systems can actively block detected threats.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q34]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A WAF protects web applications from common HTTP-based attacks.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Web application firewalls help defend against attacks such as SQL injection and XSS.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q35]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A DMZ is used to expose public-facing systems while separating them from the internal network.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A demilitarized zone adds a security boundary for public services.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q36]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A VLAN physically separates networks using separate buildings only.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A VLAN logically separates network segments.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q37]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A VPN creates an encrypted tunnel over an untrusted network.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>VPNs protect remote or site-to-site communications through encryption.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q38]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>IaaS provides complete hosted applications managed entirely by the provider.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>SaaS provides complete hosted applications; IaaS provides virtualized infrastructure.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q39]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>SaaS provides a complete application delivered by a service provider.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Software as a Service provides hosted applications.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q40]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A CASB can help enforce security policies for cloud application usage.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Cloud access security brokers provide cloud visibility and policy enforcement.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q41]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A SIEM collects and correlates security logs from multiple sources.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>SIEM systems centralize, correlate, and analyze security event data.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q42]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>EDR tools monitor endpoints and can support investigation and response.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Endpoint detection and response focuses on endpoint security telemetry and response.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q43]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>DLP tools help prevent unauthorized disclosure or movement of sensitive data.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Data loss prevention monitors and controls sensitive data movement.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q44]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Incident containment is intended to limit the spread or impact of a security incident.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Containment isolates affected systems, accounts, or network areas.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q45]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>The lessons learned phase occurs before any incident response preparation is performed.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Lessons learned occurs after incident resolution; preparation occurs before incidents.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q46]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Chain of custody documents who handled evidence and when.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Chain of custody preserves evidence integrity and accountability.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q47]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>RTO defines the maximum acceptable amount of data loss measured in time.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>RPO defines acceptable data loss; RTO defines restoration time.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q48]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>RPO defines the maximum acceptable amount of data loss measured in time.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Recovery point objective describes acceptable data loss in time.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q49]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A full backup copies all selected data each time it runs.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A full backup includes all selected data.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Security+ SY0-701 True-False Q50]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Testing backups is unnecessary if backup jobs report successful completion.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Backups should be tested to verify they can actually be restored.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+</quiz>

@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 6 - Mitigating Security Threats]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Q01 Attack Surface Reduction]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the primary purpose of system hardening?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To reduce the system attack surface by removing unnecessary exposure points</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Hardening focuses on reducing opportunities for attackers by minimizing exposed services, software, and accounts.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To guarantee that no security breaches can ever occur</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Mitigation reduces risk; it does not eliminate risk entirely.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To add as many security applications as possible to the system</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. More software can increase complexity and attack surface.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To maximize usability by enabling all default features</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Default installations usually prioritize usability, not minimal exposure.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q02 Default Installations]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why do default operating system installations often create more security exposure?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>They typically enable extra features and services for usability and compatibility</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Vendors often enable features by default to improve ease of use, which can increase attack surface.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They automatically disable all network listening services</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Default systems often include services that may listen on network ports.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They remove all third-party software during setup</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Default images may include unnecessary software rather than remove it.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They require administrators to manually install all core functions</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Default installs usually include many ready-to-use components.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q03 Removing Unnecessary Software]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which practice best supports reducing vulnerabilities related to unnecessary software?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Remove unused applications and operating system features, and reimage systems when possible</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Removing unnecessary software and using clean installs lowers the number of potential vulnerabilities.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Leave preinstalled vendor software in place to preserve convenience</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Preinstalled software may add unnecessary risk.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Install duplicate tools so there is always a backup version</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. More software generally means more exposure.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Disable patching on unused applications instead of uninstalling them</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Unused applications should usually be removed rather than ignored.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q04 Background Services]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why should unnecessary services be disabled on a system?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Because services may continuously run and listen on ports that attackers can target</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Unneeded services can increase exposure to remote exploitation.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because services prevent users from logging in locally</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The main concern is exposure, not basic local logon.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because services automatically encrypt all traffic by default</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Running services do not inherently improve security this way.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because disabling services removes the need for security monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Monitoring remains necessary even on hardened systems.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q05 Management Interfaces]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which statement best explains why management interfaces require special protection?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>They are high-value targets because they provide administrative control over systems</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Administrative interfaces can provide powerful access if compromised.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They are low-risk because only internal users know they exist</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Internal knowledge does not make them safe.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They should be accessible to all employees to support productivity</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Least privilege should restrict management access.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They replace the need for policy-based access control</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Policy-based access control helps secure them.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q06 Account Hardening]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which account management action is part of operating system hardening?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Disable unused accounts and limit the number of administrator-level accounts</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Reducing privileged and unused accounts lowers risk.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Create multiple shared admin accounts for easier support</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Shared privileged accounts increase accountability and security problems.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Keep all default accounts unchanged for compatibility</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Default administrative accounts should be controlled and often renamed.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Allow dormant accounts to remain enabled in case they are needed later</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Unused accounts should not remain active.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q07 Patch Management Basics]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why are unpatched systems considered predictable targets?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Attackers often exploit known vulnerabilities that patches were designed to fix</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Publicly known flaws are common targets when patches are not applied.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Unpatched systems automatically block hostile traffic</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Lack of patching usually increases risk rather than reducing it.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Patches mainly improve aesthetics and interface design</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Patches address defects, vulnerabilities, and stability issues.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Hot fixes replace the need for all future updates</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Hot fixes address specific urgent issues, not all future maintenance.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q08 Patch Deployment Strategy]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the recommended sequence for patch deployment?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Test on non-production systems, deploy to a limited production group, monitor, then deploy organization-wide</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. This staged approach reduces the risk of widespread disruption.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Deploy immediately to all production systems, then test later</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Testing should occur before full deployment.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Wait until a breach occurs before applying updates</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Patch management is preventive, not purely reactive.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Apply patches only to systems with visible user interfaces</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Servers, appliances, and infrastructure devices also require patching.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q09 Boot Security]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which measure best strengthens boot security?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Require authentication at startup and protect firmware settings with a password</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Startup authentication and firmware protection reduce compromise from physical access.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Enable automatic logon to speed recovery after restart</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Automatic logon weakens security.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Store passwords in plain text for emergency access</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. This would create a severe security issue.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Disable all password policies to avoid lockouts</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Strong password policies are part of boot and account protection.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q10 Network Device Hardening]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which action is part of hardening routers and switches?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Change default administrative credentials and secure management interfaces with encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Network devices are specialized computers and need the same secure management practices.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Leave firmware unchanged because updates may expose device settings</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Firmware should be updated to address bugs and vulnerabilities.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Allow anonymous administration from any internal subnet</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Management access should be limited by role and scope.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Disable encryption on management sessions to reduce latency</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Management traffic should be protected.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q11 Unused Switch Ports]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why should unused switch ports be disabled?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To prevent unauthorized physical connections and reduce the internal attack surface</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Unused active ports can allow rogue devices onto the network.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To increase available bandwidth for remote users only</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The main reason is security, not bandwidth optimization.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To eliminate the need for network segmentation</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Disabling ports supports segmentation; it does not replace it.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To ensure all endpoints use wireless instead of wired networking</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. This is not the purpose of disabling unused switch ports.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q12 Port Security and MAC Limiting]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the main purpose of port security with MAC limiting?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To restrict which devices can connect to a port and shut the port down on violations</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Binding MAC addresses and limiting device count helps block rogue systems.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To replace all authentication servers with local switch passwords</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Port security does not replace centralized authentication systems.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To encrypt all application traffic at the switch port</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. MAC limiting is about controlling access, not encrypting traffic.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To assign IP addresses to only trusted printers</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is not the core function of MAC limiting.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q13 802.1X Authentication]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>How does 802.1X improve network security?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It requires authentication before granting network access at the connection point</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. 802.1X enforces identity before a device gains network access.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It automatically patches a host before it joins the network</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. 802.1X controls access; it does not itself patch systems.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It disables all wireless connections on the network</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. 802.1X is not a blanket wireless shutdown technology.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It allows unrestricted guest access after local logon</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The purpose is controlled access, not unrestricted access.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q14 Rogue Machine Detection]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which activity is most appropriate when a rogue machine is detected on the network?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Disable suspicious ports and investigate anomalies immediately</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Rapid containment and investigation are key when unknown devices appear.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Ignore it unless end users report performance issues</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Unknown devices can cause serious internal harm even before symptoms appear.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Automatically trust the device if it is on a wired port</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Wired access does not guarantee legitimacy.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Move the device to the management VLAN for better observation</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That could increase risk rather than contain it.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q15 Security Baseline Definition]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is a security baseline?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>A standard approved secure configuration that defines the minimum acceptable security state</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Baselines document required configurations and support consistent security.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A one-time vulnerability scan report for a single server</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. A baseline is broader and defines expected configuration state.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A list of optional tools users may install for convenience</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Baselines set approved minimum standards, not optional conveniences.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A backup image used only after a major outage</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes recovery media, not a security baseline.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q16 Baseline Components]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which of the following is a typical component of a security baseline?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Required services, protocols, firewall rules, and patch level requirements</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Baselines commonly define these approved configuration elements.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Personal user preferences for desktop themes and shortcuts</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Personal convenience settings are not baseline security controls.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Only the organization’s acceptable use policy</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Policy supports the baseline, but the baseline includes specific technical requirements.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A list of cloud vendors the organization may consider in the future</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is unrelated to baseline configuration content.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q17 Continuous Security Monitoring]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which statement best describes continuous security monitoring?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It is an ongoing process that includes scans, patch compliance checks, anti-malware, and log review</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Monitoring is continuous and helps maintain security posture over time.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It is only necessary immediately after a system is first installed</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Security is not a one-time event.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It replaces the need for security baselines</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Monitoring and baselines work together.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It focuses only on firewall hardware failures</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Monitoring covers a much wider set of issues.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q18 Remediation Value]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why is remediation essential after detecting security weaknesses?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Because monitoring without correcting problems provides little security value</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Findings must be fixed, baselines restored, and systems retested.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because remediation eliminates the need for future monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Monitoring must continue even after corrections are made.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because remediation mainly improves application performance rather than security</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Remediation is primarily about reducing risk and restoring secure state.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because remediation only matters for failed password policies</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Many kinds of weaknesses require remediation.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q19 Application Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why are applications considered high-risk from a security perspective?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>They process sensitive data and can introduce vulnerabilities through poor coding and input handling</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Even secure systems can be bypassed through insecure applications.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They cannot affect systems once the operating system is hardened</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Applications can undermine secure systems if they are poorly designed.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They are low-risk as long as users trust the interface design</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Interface appearance does not ensure security.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They only become risky when deployed on mobile devices</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Application risk exists across platforms.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q20 SDLC Security]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>At what point in the software development life cycle should security be addressed?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>In every phase, including requirements, design, implementation, testing, deployment, and maintenance</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Security should be integrated throughout the SDLC.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Only during final testing before deployment</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Security added only at the end is weaker and less effective.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Only after customers discover vulnerabilities in production</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is reactive and too late.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Only during maintenance after the application is retired</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Security belongs throughout the application’s life cycle.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q21 Agile Versus Waterfall]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which development model better supports revisiting earlier phases and incorporating ongoing security feedback?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Agile, because it is iterative and flexible</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Agile supports repeated review and adjustment, which fits security testing well.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Waterfall, because it prevents changes once a phase is complete</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That rigidity can make security feedback harder to incorporate.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Neither model, because security testing is separate from development</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Security should be integrated with development practices.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Only ad hoc development without a formal model</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Unstructured development does not inherently improve security.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q22 Secure DevOps]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which practice aligns with secure DevOps principles?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Automating security testing and using infrastructure as code with hardened baseline environments</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Secure DevOps embeds security into continuous workflows and environments.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Delaying all security testing until after a major release</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Secure DevOps emphasizes continuous integration of security.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Allowing developers to bypass all controls in production</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Secure DevOps does not remove safeguards.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Relying only on manual reviews and eliminating automation</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Automation is a core principle.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q23 Server-Side Validation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why must input validation occur on the server side even if client-side validation is used?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Because client-side validation can be bypassed, while server-side validation is authoritative</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Client-side checks help usability, but the server must enforce trust boundaries.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because client-side validation is always more secure than server-side validation</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Client-side validation alone is not trustworthy.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because server-side validation improves screen layout consistency</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The main issue is security, not appearance.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because using both methods disables encryption requirements</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Validation does not replace encryption.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q24 Stored Procedures]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>How do stored procedures improve application security?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>They centralize database logic and help reduce SQL injection risk through controlled, parameterized access</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Stored procedures can limit direct injection opportunities when used properly.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They eliminate the need for all input validation</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Input validation remains necessary.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They make encryption unnecessary for database traffic</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Encryption and secure logic serve different purposes.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They only improve visual formatting of query results</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Their value is in logic control, maintainability, and security.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q25 Code Signing]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the main security benefit of code signing?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It helps verify the origin and integrity of executable code</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Code signing helps detect unauthorized modification and builds trust in software origin.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It automatically removes malware from infected files</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Code signing does not disinfect malware.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It prevents all software bugs during compilation</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Code signing does not guarantee bug-free code.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It replaces the need for secure patch management</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Signed code still requires maintenance and updates.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q26 Web Server Hardening]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which practice is specifically associated with web server hardening?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Place public-facing web servers in a DMZ and encrypt web traffic with TLS</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Public exposure increases risk, so isolation and encryption are important.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Enable all extensions to improve compatibility with unknown applications</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Unused extensions should be disabled.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Permit anonymous administrative access from the internet</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Administrative access must be tightly controlled.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Disable all authentication to simplify customer access</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Authentication should be required when appropriate.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q27 DNS Server Hardening]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why should DNS zone transfers be limited to trusted hosts?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Because zone data can reveal internal structure that would help an attacker</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. DNS information can expose valuable details about the environment.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because DNS servers cannot function if any zone transfer is allowed</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Zone transfers may be necessary, but should be restricted.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because limiting transfers automatically encrypts all DNS traffic</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Restricting transfers does not itself encrypt DNS.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because public DNS servers should never be monitored</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. DNS logs should be monitored for anomalies.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q28 Embedded and IoT Risks]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which factor commonly increases the risk posed by embedded and IoT devices?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>They often lack strong patch management and may use default credentials</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Weak patching and default credentials significantly increase IoT risk.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They always use the latest operating systems and centralized management</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Many embedded devices are difficult to manage and patch.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They are isolated from networks by design and cannot expose interfaces</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Many IoT devices do expose management interfaces.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They usually eliminate the need for physical security controls</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Physical security still matters, especially in operational environments.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q29 Misconfiguration Risks]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which of the following is an example of a preventable security misconfiguration?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Leaving default credentials unchanged and using overly permissive firewall rules</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. Misconfigurations like these are leading causes of breaches.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Applying approved baseline settings consistently</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a protective measure, not a misconfiguration.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Requiring authentication for administrative access</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a security best practice.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Monitoring logs for anomaly detection</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Monitoring helps detect problems rather than causing them.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q30 Misconfigured Firewall Case Study]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In the case study where a firewall rule allowed broad internal access to a sensitive database, what security principle was most clearly violated?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Least privilege, because access was broader than necessary</p>]]></text>
+<feedback format="html"><text><![CDATA[Correct. The rule exposed sensitive data too widely and undermined segmentation.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Nonrepudiation, because users were forced to sign in</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The scenario focuses on excessive access, not proof of action authorship.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Availability, because the firewall blocked all database traffic</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The issue was overexposure, not lack of access.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Usability, because the system was too difficult for insiders to use</p>]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The problem was overly broad internal access, not usability barriers.]]></text></feedback>
+</answer>
+</question>
+</quiz>

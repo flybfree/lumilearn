@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 2 - Introduction to Security]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q1 - CIA Triad]]></text></name>
+<questiontext format="html"><text><![CDATA[Which set represents the fundamental goals of information security (CIA)?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Confidentiality, Integrity, Availability]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Confidentiality, Identification, Authorization]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Clustering, Integrity, Auditing]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Confidentiality, Inspection, Accountability]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q2 - Confidentiality definition]]></text></name>
+<questiontext format="html"><text><![CDATA[Confidentiality is best described as:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Ensuring only authorized persons can access and read information]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ensuring data is always available when requested]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ensuring data cannot be denied by the sender]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ensuring data is never modified by any process]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q3 - Permissions and confidentiality]]></text></name>
+<questiontext format="html"><text><![CDATA[Setting file and folder permissions primarily helps maintain which security goal?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Confidentiality]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Availability]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Nonrepudiation]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Fault tolerance]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q4 - ACL meaning]]></text></name>
+<questiontext format="html"><text><![CDATA[When a network administrator sets permissions on files and folders to control who can access them, this is commonly described as building a(n):]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Access control list (ACL)]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Disaster recovery plan (DRP)]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Intrusion detection signature]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Baseline configuration report]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q5 - Encryption in transit purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[Why is encryption commonly used for data in transit?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It prevents intercepted traffic from being read by unauthorized parties]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It guarantees that data is backed up automatically]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It ensures the sender cannot deny sending the message]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It replaces the need for authentication]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q6 - Encryption at rest benefit]]></text></name>
+<questiontext format="html"><text><![CDATA[What is a key benefit of encrypting data in storage (at rest)?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Data remains unreadable even if an attacker bypasses permissions]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It guarantees servers will fail over during outages]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It prevents all forms of malware from executing]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It ensures hash values always match]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q7 - Steganography definition]]></text></name>
+<questiontext format="html"><text><![CDATA[Steganography is best defined as:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Hiding information inside another file, such as embedding text in an image]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Scrambling data with a reversible algorithm using a key]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Generating a fixed-length digest to verify data has not changed]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Recording system events to track user actions]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q8 - Integrity definition]]></text></name>
+<questiontext format="html"><text><![CDATA[Data integrity primarily ensures that:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Data has not been altered in transit or in storage]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only managers can access sensitive files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Systems stay online during hardware failures]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Users can be held responsible for all actions]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q9 - Hashing purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[Hashing is commonly used to support which goal of information security?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Integrity]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Availability]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Confidentiality]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Rotation of duties]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q10 - Hash verification process]]></text></name>
+<questiontext format="html"><text><![CDATA[In a typical integrity check using hashes, the receiver verifies integrity by:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Recomputing the hash on the received data and comparing it to the sent hash value]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting the data again with the receiver's private key]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Checking file permissions on the sender’s system]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Reading audit logs to confirm delivery]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q11 - Download integrity check]]></text></name>
+<questiontext format="html"><text><![CDATA[A software vendor publishes the hash value of a downloadable installer. This most directly helps users verify:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The installer was not altered during download]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The installer will always be available]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The installer is encrypted at rest]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The installer was authored by a specific executive]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q12 - Nonrepudiation definition]]></text></name>
+<questiontext format="html"><text><![CDATA[Nonrepudiation refers to ensuring that:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[A person cannot dispute sending a message or performing an action]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Data is encrypted so it cannot be read]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Services are always online]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only one thread can access data at a time]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q13 - Availability definition]]></text></name>
+<questiontext format="html"><text><![CDATA[Availability is the concept of:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Ensuring information or services are accessible when needed]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ensuring information is hidden inside images]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ensuring only authorized users can read files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ensuring all users have administrative access]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q14 - RAID purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[RAID (Redundant Array of Independent Disks) primarily helps support availability by:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Providing data redundancy so data remains accessible if a drive fails]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ensuring only approved websites can be visited]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Providing proof of message origin using private keys]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Hiding sensitive text within images]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q15 - Clustering description]]></text></name>
+<questiontext format="html"><text><![CDATA[In a high-availability cluster with an active node and a passive node, if the active node fails, the passive node typically:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Takes over the workload to keep services available]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Deletes the service to prevent further errors]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypts the remaining traffic automatically]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Generates a digital certificate for all users]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q16 - Accountability definition]]></text></name>
+<questiontext format="html"><text><![CDATA[Accountability in information security is best achieved by:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Logging and auditing actions so they can be traced to specific users]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting all files in storage]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Using RAID on all servers]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Issuing smartcards to all executives only]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q17 - Identification step]]></text></name>
+<questiontext format="html"><text><![CDATA[In the sequence identify → authenticate → authorize, which best represents identification?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Providing a username]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Receiving folder permissions]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Scanning a file for malware]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Comparing two hash values]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q18 - Authentication step]]></text></name>
+<questiontext format="html"><text><![CDATA[Authentication is best described as:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Verifying a user’s identity (for example, validating username and password)]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Granting access to specific files and folders]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting traffic between two systems]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Rotating employees through job roles]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q19 - Authorization example]]></text></name>
+<questiontext format="html"><text><![CDATA[Which of the following is an example of authorization?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Granting the Accounting group Modify permission on a folder]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Typing a username at a logon prompt]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Validating a password against an authentication database]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Generating a hash value for a download]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q20 - Smartcard basics]]></text></name>
+<questiontext format="html"><text><![CDATA[Which statement best describes how a smartcard can be used for identification and authentication?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The card identifies the user, and a PIN is used to authenticate]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The card encrypts files at rest without any user interaction]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The card generates hash values to ensure integrity]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The card replaces the need for authorization settings]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q21 - Token behavior]]></text></name>
+<questiontext format="html"><text><![CDATA[A common security token used for authentication typically:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Displays a changing random number every 30–60 seconds]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Stores all company passwords permanently]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Prevents any need for usernames]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Acts as a firewall for outbound web traffic]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q22 - Biometrics examples]]></text></name>
+<questiontext format="html"><text><![CDATA[Which option is an example of biometric authentication?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Fingerprint scan]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Username]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Group membership permission]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Router ACL entry]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q23 - Physical security]]></text></name>
+<questiontext format="html"><text><![CDATA[Physical security primarily focuses on:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Controlling physical access to organizational assets (for example, locked server rooms)]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting data as it travels between systems]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Securing only operating systems, not applications]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Blocking malicious packets using IDS signatures]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q24 - Communication security]]></text></name>
+<questiontext format="html"><text><![CDATA[Communication security is primarily concerned with:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Protecting data in transit, typically by encrypting communications]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Placing servers behind locked doors]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Assigning job roles to different employees]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Determining data classification labels]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q25 - Least privilege]]></text></name>
+<questiontext format="html"><text><![CDATA[The principle of least privilege means:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Give users only the minimum permissions needed to perform their tasks]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Rotate every employee through every role each week]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ensure every critical task is performed by one trusted person]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Use multiple vendors for the same security product]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q26 - Separation of duties]]></text></name>
+<questiontext format="html"><text><![CDATA[Separation of duties is best described as:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Breaking critical tasks into different steps performed by different employees]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ensuring only IT can access accounting data]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Allowing one administrator full access for efficiency]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Using encryption instead of permissions]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q27 - Collusion]]></text></name>
+<questiontext format="html"><text><![CDATA[In security terminology, collusion refers to:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Multiple people conspiring together to commit a fraudulent act]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A single employee rotating into a new role temporarily]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting files so they cannot be read]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Two servers sharing load in a cluster]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q28 - Rotation of duties]]></text></name>
+<questiontext format="html"><text><![CDATA[Which statement best describes a benefit of rotation of duties?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It can help detect misuse and reduces reliance on one person for a role]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It guarantees confidentiality of all communications]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It eliminates the need for backups]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It prevents all vulnerabilities from existing]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q29 - Due care vs due diligence]]></text></name>
+<questiontext format="html"><text><![CDATA[Which pairing correctly matches the concepts?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Due diligence = identifying risk; Due care = implementing appropriate controls]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Due diligence = encrypting traffic; Due care = hashing downloads]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Due diligence = rotating duties; Due care = collusion prevention]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Due diligence = permissions; Due care = steganography]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ch2 Q30 - Roles: Owner vs Custodian]]></text></name>
+<questiontext format="html"><text><![CDATA[Which statement correctly describes the difference between the data owner and the custodian (steward)?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The owner determines value and required controls; the custodian implements those controls]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The owner configures backups and firewalls; the custodian approves budgets]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The owner reviews proxy logs; the custodian sets data classification labels]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The owner is always an external auditor; the custodian is always a CEO]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+</quiz>

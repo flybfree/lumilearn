@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/2026-Cengage/Mod_08_Infrastructure_Threats_and_Security_Monitoring]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[A threat actor decides to engage in a type of attack that involves placing ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A threat actor decides to engage in a type of attack that involves placing themself between two devices that have frequent communication. From the threat actor's perspective, what is an advantage of this type to attack?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >This is a passive attack that leaves no evidence of tampering.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is an on-path attack wherein a threat actor can assume a position between two communicating users or devices. An advantage is that it can occur without the two targets knowing that an attacker is present.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A high traffic link will provide more opportunities for success.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is an on-path attack wherein a threat actor can assume a position between two communicating users or devices. An advantage is that it can occur without the two targets knowing that an attacker is present.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Upon detection the attacker can quickly hide their tracks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is an on-path attack wherein a threat actor can assume a position between two communicating users or devices. An advantage is that it can occur without the two targets knowing that an attacker is present.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The two devices are not aware an attacker is present.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is an on-path attack wherein a threat actor can assume a position between two communicating users or devices. An advantage is that it can occur without the two targets knowing that an attacker is present.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An attacker successfully intercepts traffic from a client and then sends a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker successfully intercepts traffic from a client and then sends a fake digital certificate to the intended target. What is the attacker possibly trying to achieve? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Intercept traffic.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a man-in-the-middle (MITM) attack, the attacker assumes a position in the communication channel between two devices. To decrypt encrypted transmissions the attacker could send a fake digital certificate to the target's computer associated with a compromised application to trick the computer into verifying the authenticity of the application. The attacker can then access data entered by the victim.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Decrypt the traffic.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a man-in-the-middle (MITM) attack, the attacker assumes a position in the communication channel between two devices. To decrypt encrypted transmissions the attacker could send a fake digital certificate to the target's computer associated with a compromised application to trick the computer into verifying the authenticity of the application. The attacker can then access data entered by the victim.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Perform a MITM attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a man-in-the-middle (MITM) attack, the attacker assumes a position in the communication channel between two devices. To decrypt encrypted transmissions the attacker could send a fake digital certificate to the target's computer associated with a compromised application to trick the computer into verifying the authenticity of the application. The attacker can then access data entered by the victim.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Poison DNS entries to redirect traffic.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a man-in-the-middle (MITM) attack, the attacker assumes a position in the communication channel between two devices. To decrypt encrypted transmissions the attacker could send a fake digital certificate to the target's computer associated with a compromised application to trick the computer into verifying the authenticity of the application. The attacker can then access data entered by the victim.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following are true statements regarding session IDs? Select three.]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following are true statements regarding session IDs? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They can be used for a specific type of replay attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A specific type of replay attack is a session replay attack. This involves intercepting and then using a session ID to impersonate a user. A session ID is a unique number that a web server assigns a specific user for the duration of that user's visit (session). Session IDs are usually at least 128 bits in length and hashed using a secure hash function like SHA-256.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They can be intercepted and used to impersonate a user.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A specific type of replay attack is a session replay attack. This involves intercepting and then using a session ID to impersonate a user. A session ID is a unique number that a web server assigns a specific user for the duration of that user's visit (session). Session IDs are usually at least 128 bits in length and hashed using a secure hash function like SHA-256.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are typically hashed using a secure hashing algorithm.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A specific type of replay attack is a session replay attack. This involves intercepting and then using a session ID to impersonate a user. A session ID is a unique number that a web server assigns a specific user for the duration of that user's visit (session). Session IDs are usually at least 128 bits in length and hashed using a secure hash function like SHA-256.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are typically encrypted with an asymmetrical encryption algorithm.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A specific type of replay attack is a session replay attack. This involves intercepting and then using a session ID to impersonate a user. A session ID is a unique number that a web server assigns a specific user for the duration of that user's visit (session). Session IDs are usually at least 128 bits in length and hashed using a secure hash function like SHA-256.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are appended to a client's IP addresses to uniquely identify a session.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A specific type of replay attack is a session replay attack. This involves intercepting and then using a session ID to impersonate a user. A session ID is a unique number that a web server assigns a specific user for the duration of that user's visit (session). Session IDs are usually at least 128 bits in length and hashed using a secure hash function like SHA-256.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Darius withdraws money from his online retirement account every month. A few ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Darius withdraws money from his online retirement account every month. A few months ago, he started using a different app on his desktop computer to access the internet. He recently noticed his account balance is being reduced by $50 every week. He runs a scan on his computer to check for viruses but finds nothing malicious. What type of attack may have compromised his system?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MITB</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A man-in-the-browser (MITB) attack usually begins with a Trojan infecting the computer and installing an extension into the browser configuration so that when the browser is launched, the extension is activated. MITB software resides exclusively within the web browser, making it difficult for standard anti-malware software to detect it.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MITM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A man-in-the-browser (MITB) attack usually begins with a Trojan infecting the computer and installing an extension into the browser configuration so that when the browser is launched, the extension is activated. MITB software resides exclusively within the web browser, making it difficult for standard anti-malware software to detect it.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Session replay</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A man-in-the-browser (MITB) attack usually begins with a Trojan infecting the computer and installing an extension into the browser configuration so that when the browser is launched, the extension is activated. MITB software resides exclusively within the web browser, making it difficult for standard anti-malware software to detect it.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Domain redirection</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A man-in-the-browser (MITB) attack usually begins with a Trojan infecting the computer and installing an extension into the browser configuration so that when the browser is launched, the extension is activated. MITB software resides exclusively within the web browser, making it difficult for standard anti-malware software to detect it.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Two online companies sell similar products and are competing for increased ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Two online companies sell similar products and are competing for increased market share. One of the companies is less honorable so they hire an attacker who launches an attack to make the other company appear less trustworthy and thus a less favorable option from which to buy. What type of attack did the malicious actor most likely launch?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DDoS attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A competitor could hire an attacker to use a Domain Name System (DNS) attack to cause a competitor's domain to earn a low domain reputation score, thus impacting sales. This is known as a domain reputation attack.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DNS replay attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A competitor could hire an attacker to use a Domain Name System (DNS) attack to cause a competitor's domain to earn a low domain reputation score, thus impacting sales. This is known as a domain reputation attack.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DNS reflection attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A competitor could hire an attacker to use a Domain Name System (DNS) attack to cause a competitor's domain to earn a low domain reputation score, thus impacting sales. This is known as a domain reputation attack.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Domain reputation attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A competitor could hire an attacker to use a Domain Name System (DNS) attack to cause a competitor's domain to earn a low domain reputation score, thus impacting sales. This is known as a domain reputation attack.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You are unable to access google.com from your computer, so you check the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You are unable to access google.com from your computer, so you check the local host file. You notice it has an entry that reads (without quotes) "127.0.0.1 www.google.com". How can you best remedy the situation?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Change the address to Google's IP address.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When a user enters a symbolic name, TCP/IP first checks the local host file to determine if there is an entry. If there is an entry, the corresponding Internet Protocol (IP) address is returned; if no entry exists, the external DNS system is queried. DNS poisoning modifies a local host file on a device to point to a different domain. In this scenario, it is best to simply remove the entry.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Remove the entry from the file.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When a user enters a symbolic name, TCP/IP first checks the local host file to determine if there is an entry. If there is an entry, the corresponding Internet Protocol (IP) address is returned; if no entry exists, the external DNS system is queried. DNS poisoning modifies a local host file on a device to point to a different domain. In this scenario, it is best to simply remove the entry.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Remove www from the domain name.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When a user enters a symbolic name, TCP/IP first checks the local host file to determine if there is an entry. If there is an entry, the corresponding Internet Protocol (IP) address is returned; if no entry exists, the external DNS system is queried. DNS poisoning modifies a local host file on a device to point to a different domain. In this scenario, it is best to simply remove the entry.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Add a new entry with Google's IP address.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When a user enters a symbolic name, TCP/IP first checks the local host file to determine if there is an entry. If there is an entry, the corresponding Internet Protocol (IP) address is returned; if no entry exists, the external DNS system is queried. DNS poisoning modifies a local host file on a device to point to a different domain. In this scenario, it is best to simply remove the entry.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An attacker tries to break into a DNS server to redirect traffic to his ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker tries to break into a DNS server to redirect traffic to his website. After multiple unsuccessful attempts, the attacker decides to take a more basic approach and starts by sending a request to a valid DNS server to resolve the name of his website. How can the attacker's goal of redirecting traffic be thwarted?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Install anti-DNS hijacking software on all DNS servers under the organization's control.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">DNS hijacking is intended to infect an external DNS server with IP addresses that point to malicious sites. If the DNS server does not correctly validate DNS responses to ensure that they are from an authoritative source, it will store the fraudulent entries locally and will serve them to users and spread them to other DNS servers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure all DNS zone transfers use a tunnel to encrypt traffic between DNS servers.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">DNS hijacking is intended to infect an external DNS server with IP addresses that point to malicious sites. If the DNS server does not correctly validate DNS responses to ensure that they are from an authoritative source, it will store the fraudulent entries locally and will serve them to users and spread them to other DNS servers.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Validate DNS responses to ensure they are from an authoritative source.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">DNS hijacking is intended to infect an external DNS server with IP addresses that point to malicious sites. If the DNS server does not correctly validate DNS responses to ensure that they are from an authoritative source, it will store the fraudulent entries locally and will serve them to users and spread them to other DNS servers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Enable DNS Guard on all internet-facing interfaces on the DNS server.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">DNS hijacking is intended to infect an external DNS server with IP addresses that point to malicious sites. If the DNS server does not correctly validate DNS responses to ensure that they are from an authoritative source, it will store the fraudulent entries locally and will serve them to users and spread them to other DNS servers.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A threat actor launches an attack to restrict access to a particular website....]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A threat actor launches an attack to restrict access to a particular website. The attack targets NTP to realize a significant increase in traffic compared to the amount of traffic originally sent. Which of the following best describes the type of attack the threat actor is engaging in? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DDoS attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers use amplified attacks as a distributed denial of service (DDoS) attack. The most common amplified attacks are reflection attacks. One reflection amplification target is the Network Time Protocol (NTP). By manipulating NTP, it can generate a 206-fold increase in throughput.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Augmentation attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers use amplified attacks as a distributed denial of service (DDoS) attack. The most common amplified attacks are reflection attacks. One reflection amplification target is the Network Time Protocol (NTP). By manipulating NTP, it can generate a 206-fold increase in throughput.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >NTP multiplier attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers use amplified attacks as a distributed denial of service (DDoS) attack. The most common amplified attacks are reflection attacks. One reflection amplification target is the Network Time Protocol (NTP). By manipulating NTP, it can generate a 206-fold increase in throughput.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Amplification attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers use amplified attacks as a distributed denial of service (DDoS) attack. The most common amplified attacks are reflection attacks. One reflection amplification target is the Network Time Protocol (NTP). By manipulating NTP, it can generate a 206-fold increase in throughput.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Reflection attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers use amplified attacks as a distributed denial of service (DDoS) attack. The most common amplified attacks are reflection attacks. One reflection amplification target is the Network Time Protocol (NTP). By manipulating NTP, it can generate a 206-fold increase in throughput.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following actions will help mitigate the effects of malicious ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following actions will help mitigate the effects of malicious code attacks?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Only download vetted Bash libraries to minimize potential exploits when they are invoked.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Macros continue to be a key attack vector. Microsoft has reported that 98 percent of all Office-targeted threats are a result of macro-based malware. It has warned users that Office macros, particularly in Excel, are still used to compromise Windows systems.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure Python programs are compiled in a controlled environment to prevent malware injections.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Macros continue to be a key attack vector. Microsoft has reported that 98 percent of all Office-targeted threats are a result of macro-based malware. It has warned users that Office macros, particularly in Excel, are still used to compromise Windows systems.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Disable support for macros across the Microsoft Office suite because they are a key attack vector.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Macros continue to be a key attack vector. Microsoft has reported that 98 percent of all Office-targeted threats are a result of macro-based malware. It has warned users that Office macros, particularly in Excel, are still used to compromise Windows systems.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Consider using PowerShell to invoke VBA apps because it uses a trusted framework.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Macros continue to be a key attack vector. Microsoft has reported that 98 percent of all Office-targeted threats are a result of macro-based malware. It has warned users that Office macros, particularly in Excel, are still used to compromise Windows systems.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A threat actor manages to spoof the MAC address in the cache of a computer ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A threat actor manages to spoof the MAC address in the cache of a computer with the goal of redirecting traffic. What type of attack is the threat actor launching?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAC flooding</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat actors take advantage of a media access control (MAC) address stored in a software Address Resolution Protocol (ARP) cache to change the data so that an IP address points to a different device to redirect traffic. This attack is known as ARP poisoning and uses spoofing (impersonating the identity of another entity).</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ARP poisoning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat actors take advantage of a media access control (MAC) address stored in a software Address Resolution Protocol (ARP) cache to change the data so that an IP address points to a different device to redirect traffic. This attack is known as ARP poisoning and uses spoofing (impersonating the identity of another entity).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAC cloning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat actors take advantage of a media access control (MAC) address stored in a software Address Resolution Protocol (ARP) cache to change the data so that an IP address points to a different device to redirect traffic. This attack is known as ARP poisoning and uses spoofing (impersonating the identity of another entity).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAC cache attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat actors take advantage of a media access control (MAC) address stored in a software Address Resolution Protocol (ARP) cache to change the data so that an IP address points to a different device to redirect traffic. This attack is known as ARP poisoning and uses spoofing (impersonating the identity of another entity).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >CAM spoofing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat actors take advantage of a media access control (MAC) address stored in a software Address Resolution Protocol (ARP) cache to change the data so that an IP address points to a different device to redirect traffic. This attack is known as ARP poisoning and uses spoofing (impersonating the identity of another entity).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A MAC cloning attack is most likely to affect what type of device and how?]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A MAC cloning attack is most likely to affect what type of device and how?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A switch with the purpose of redirecting traffic.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a MAC cloning attack, a threat actor discovers a valid MAC address of a device connected to a switch. They then spoof that MAC address on their device and send a packet onto the network. The switch changes its MAC address table to reflect this new association of that MAC address with the port to which the attacker's device is connected. All packets intended for the target's device will now be sent to the attacker's device.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A server with the purpose of redirecting traffic to other networks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a MAC cloning attack, a threat actor discovers a valid MAC address of a device connected to a switch. They then spoof that MAC address on their device and send a packet onto the network. The switch changes its MAC address table to reflect this new association of that MAC address with the port to which the attacker's device is connected. All packets intended for the target's device will now be sent to the attacker's device.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A router with the purpose of redirecting traffic away from the default gateway.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a MAC cloning attack, a threat actor discovers a valid MAC address of a device connected to a switch. They then spoof that MAC address on their device and send a packet onto the network. The switch changes its MAC address table to reflect this new association of that MAC address with the port to which the attacker's device is connected. All packets intended for the target's device will now be sent to the attacker's device.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Entries in the content addressable memory with the purpose of flooding traffic.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a MAC cloning attack, a threat actor discovers a valid MAC address of a device connected to a switch. They then spoof that MAC address on their device and send a packet onto the network. The switch changes its MAC address table to reflect this new association of that MAC address with the port to which the attacker's device is connected. All packets intended for the target's device will now be sent to the attacker's device.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Users suddenly start complaining that the network is very slow. Upon ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Users suddenly start complaining that the network is very slow. Upon investigation, the network administrator determines some of the switches are in a failure mode that is causing them to broadcast frames to all ports. What conclusion is the network administrator most likely to draw in terms of the root cause?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is the result of a MAC flooding attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a MAC flooding attack, a threat actor will overflow the switch with Ethernet packets that have been spoofed so that every packet contains a different source MAC address. This can quickly consume all the memory in the switch for the MAC address table. Once the MAC address table is full, the switch will enter the fail-open mode and broadcast in-coming frames out of all other ports.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is the result of a MAC cloning attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a MAC flooding attack, a threat actor will overflow the switch with Ethernet packets that have been spoofed so that every packet contains a different source MAC address. This can quickly consume all the memory in the switch for the MAC address table. Once the MAC address table is full, the switch will enter the fail-open mode and broadcast in-coming frames out of all other ports.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is the result of an ARP poisoning attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a MAC flooding attack, a threat actor will overflow the switch with Ethernet packets that have been spoofed so that every packet contains a different source MAC address. This can quickly consume all the memory in the switch for the MAC address table. Once the MAC address table is full, the switch will enter the fail-open mode and broadcast in-coming frames out of all other ports.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is the result of a DDoS attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a MAC flooding attack, a threat actor will overflow the switch with Ethernet packets that have been spoofed so that every packet contains a different source MAC address. This can quickly consume all the memory in the switch for the MAC address table. Once the MAC address table is full, the switch will enter the fail-open mode and broadcast in-coming frames out of all other ports.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[In a credential relay attack, which of the following best describes how the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a credential relay attack, which of the following best describes how the credentials are compromised? Select two?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Attackers try to intercept username and password information in plaintext format.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers intercept digests of user passwords as they are being transmitted and then relay the clients' credentials to impersonate the user. Most credential relay attacks involve a threat actor setting up their own device (a "man-in-the-middle") and trick a user on their device to attempt to authenticate to the attacker's bogus device.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Attackers try to intercept digests of user passwords as they are being transmitted.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers intercept digests of user passwords as they are being transmitted and then relay the clients' credentials to impersonate the user. Most credential relay attacks involve a threat actor setting up their own device (a "man-in-the-middle") and trick a user on their device to attempt to authenticate to the attacker's bogus device.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Attackers try to intercept username and password information in cleartext format.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers intercept digests of user passwords as they are being transmitted and then relay the clients' credentials to impersonate the user. Most credential relay attacks involve a threat actor setting up their own device (a "man-in-the-middle") and trick a user on their device to attempt to authenticate to the attacker's bogus device.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Attackers use their own device to set up a MITM attack to intercept credentials.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers intercept digests of user passwords as they are being transmitted and then relay the clients' credentials to impersonate the user. Most credential relay attacks involve a threat actor setting up their own device (a "man-in-the-middle") and trick a user on their device to attempt to authenticate to the attacker's bogus device.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Attackers intercept digests of passwords to crack them using a high-outcome attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers intercept digests of user passwords as they are being transmitted and then relay the clients' credentials to impersonate the user. Most credential relay attacks involve a threat actor setting up their own device (a "man-in-the-middle") and trick a user on their device to attempt to authenticate to the attacker's bogus device.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company has adopted anomaly-based monitoring and establishes a secure ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company has adopted anomaly-based monitoring and establishes a secure baseline. If the company does not maintain baselines on a timely basis, what is a potential consequence?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Too many false positives</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">With anomaly-based monitoring, whenever there is a significant deviation from the baseline, an alarm is raised. Since normal behavior can change easily, it is critical for baselines, after they have been created, to be distributed and updated on a timely basis to prevent false positives.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Too many false negatives</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">With anomaly-based monitoring, whenever there is a significant deviation from the baseline, an alarm is raised. Since normal behavior can change easily, it is critical for baselines, after they have been created, to be distributed and updated on a timely basis to prevent false positives.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Too many true positives</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">With anomaly-based monitoring, whenever there is a significant deviation from the baseline, an alarm is raised. Since normal behavior can change easily, it is critical for baselines, after they have been created, to be distributed and updated on a timely basis to prevent false positives.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Too many true negatives</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">With anomaly-based monitoring, whenever there is a significant deviation from the baseline, an alarm is raised. Since normal behavior can change easily, it is critical for baselines, after they have been created, to be distributed and updated on a timely basis to prevent false positives.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following represents a disadvantage of signature-based monitoring?]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following represents a disadvantage of signature-based monitoring?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It can take up to two weeks to generate a trustworthy baseline.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Signature-based monitoring requires access to an updated database of signatures along with a means to actively compare and match current behavior against a collection of signatures. One of the weaknesses of signature-based monitoring is that the signature databases must be constantly updated.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It generates more alerts than the other types of monitoring methodologies.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Signature-based monitoring requires access to an updated database of signatures along with a means to actively compare and match current behavior against a collection of signatures. One of the weaknesses of signature-based monitoring is that the signature databases must be constantly updated.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The corresponding database must be constantly updated.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Signature-based monitoring requires access to an updated database of signatures along with a means to actively compare and match current behavior against a collection of signatures. One of the weaknesses of signature-based monitoring is that the signature databases must be constantly updated.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is effective at monitoring network traffic and activity but not transactions.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Signature-based monitoring requires access to an updated database of signatures along with a means to actively compare and match current behavior against a collection of signatures. One of the weaknesses of signature-based monitoring is that the signature databases must be constantly updated.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Kola is asked to implement a monitoring system that uses the normal processes...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Kola is asked to implement a monitoring system that uses the normal processes and actions as the standard. It should continuously analyze processes and programs and alert the user if it detects an anomaly. What type of monitoring methodology should Kola implement?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Normalization monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Rather than using statistics or signatures as the standard by which comparisons are made, behavior-based monitoring uses the normal processes and actions as the standard. Behavior-based monitoring continuously analyzes the behavior of processes and programs on a system and alerts the user if it detects any abnormal actions, at which point the user can decide whether to allow or block the activity.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Behavioral monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Rather than using statistics or signatures as the standard by which comparisons are made, behavior-based monitoring uses the normal processes and actions as the standard. Behavior-based monitoring continuously analyzes the behavior of processes and programs on a system and alerts the user if it detects any abnormal actions, at which point the user can decide whether to allow or block the activity.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Active detection monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Rather than using statistics or signatures as the standard by which comparisons are made, behavior-based monitoring uses the normal processes and actions as the standard. Behavior-based monitoring continuously analyzes the behavior of processes and programs on a system and alerts the user if it detects any abnormal actions, at which point the user can decide whether to allow or block the activity.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Heuristic monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Rather than using statistics or signatures as the standard by which comparisons are made, behavior-based monitoring uses the normal processes and actions as the standard. Behavior-based monitoring continuously analyzes the behavior of processes and programs on a system and alerts the user if it detects any abnormal actions, at which point the user can decide whether to allow or block the activity.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Signature-based monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Rather than using statistics or signatures as the standard by which comparisons are made, behavior-based monitoring uses the normal processes and actions as the standard. Behavior-based monitoring continuously analyzes the behavior of processes and programs on a system and alerts the user if it detects any abnormal actions, at which point the user can decide whether to allow or block the activity.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Anomaly monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Rather than using statistics or signatures as the standard by which comparisons are made, behavior-based monitoring uses the normal processes and actions as the standard. Behavior-based monitoring continuously analyzes the behavior of processes and programs on a system and alerts the user if it detects any abnormal actions, at which point the user can decide whether to allow or block the activity.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security professional is performing penetration testing that includes a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security professional is performing penetration testing that includes a variety of port scans. The security professional knows that unless network monitoring is temporarily disabled, it will unconditionally generate an alert, which for the time being is not the desired effect. What monitoring methodology should the security professional temporarily disable?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Heuristic monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Heuristic monitoring is founded on experience-based techniques. Heuristic monitoring uses an algorithm to determine if a threat exists. It could trap an application that attempts to scan ports that the other monitoring methods might not catch. It will trigger an alert if an application tries to scan multiple ports.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Behavioral monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Heuristic monitoring is founded on experience-based techniques. Heuristic monitoring uses an algorithm to determine if a threat exists. It could trap an application that attempts to scan ports that the other monitoring methods might not catch. It will trigger an alert if an application tries to scan multiple ports.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Normalization monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Heuristic monitoring is founded on experience-based techniques. Heuristic monitoring uses an algorithm to determine if a threat exists. It could trap an application that attempts to scan ports that the other monitoring methods might not catch. It will trigger an alert if an application tries to scan multiple ports.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Active detection monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Heuristic monitoring is founded on experience-based techniques. Heuristic monitoring uses an algorithm to determine if a threat exists. It could trap an application that attempts to scan ports that the other monitoring methods might not catch. It will trigger an alert if an application tries to scan multiple ports.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Signature-based monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Heuristic monitoring is founded on experience-based techniques. Heuristic monitoring uses an algorithm to determine if a threat exists. It could trap an application that attempts to scan ports that the other monitoring methods might not catch. It will trigger an alert if an application tries to scan multiple ports.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Heuristic monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Heuristic monitoring is founded on experience-based techniques. Heuristic monitoring uses an algorithm to determine if a threat exists. It could trap an application that attempts to scan ports that the other monitoring methods might not catch. It will trigger an alert if an application tries to scan multiple ports.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Anomaly monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Heuristic monitoring is founded on experience-based techniques. Heuristic monitoring uses an algorithm to determine if a threat exists. It could trap an application that attempts to scan ports that the other monitoring methods might not catch. It will trigger an alert if an application tries to scan multiple ports.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following accurately describes the activities that fall under ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following accurately describes the activities that fall under security monitoring? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Isolating compromised systems.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the activities that make up security monitoring and alerting include, among others, quarantine (isolating compromised systems), reporting (generating documentation on monitoring results), and archiving (retaining historical documents and records of monitoring).</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Generating relevant documentation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the activities that make up security monitoring and alerting include, among others, quarantine (isolating compromised systems), reporting (generating documentation on monitoring results), and archiving (retaining historical documents and records of monitoring).</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Retaining relevant historical documents and records.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the activities that make up security monitoring and alerting include, among others, quarantine (isolating compromised systems), reporting (generating documentation on monitoring results), and archiving (retaining historical documents and records of monitoring).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Updating the signature databases used for monitoring.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the activities that make up security monitoring and alerting include, among others, quarantine (isolating compromised systems), reporting (generating documentation on monitoring results), and archiving (retaining historical documents and records of monitoring).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensuring SPF authentication methods have been enabled.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the activities that make up security monitoring and alerting include, among others, quarantine (isolating compromised systems), reporting (generating documentation on monitoring results), and archiving (retaining historical documents and records of monitoring).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Sendy is troubleshooting a new DHCP server she recently installed. Which of ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sendy is troubleshooting a new DHCP server she recently installed. Which of the following monitoring tools is she most likely to use?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SNMP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the common uses of packet capture and analysis involve solving Dynamic Host Configuration Protocol (DHCP) issues such as examining DHCP client broadcasts, viewing DHCP offers with addresses and options, observing client requests for an address, and seeing the server's acknowledgment of the request.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Netflow</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the common uses of packet capture and analysis involve solving Dynamic Host Configuration Protocol (DHCP) issues such as examining DHCP client broadcasts, viewing DHCP offers with addresses and options, observing client requests for an address, and seeing the server's acknowledgment of the request.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Packet capture</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the common uses of packet capture and analysis involve solving Dynamic Host Configuration Protocol (DHCP) issues such as examining DHCP client broadcasts, viewing DHCP offers with addresses and options, observing client requests for an address, and seeing the server's acknowledgment of the request.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DCHP replay</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the common uses of packet capture and analysis involve solving Dynamic Host Configuration Protocol (DHCP) issues such as examining DHCP client broadcasts, viewing DHCP offers with addresses and options, observing client requests for an address, and seeing the server's acknowledgment of the request.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[In the process of monitoring traffic, a security team has seen a significant ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In the process of monitoring traffic, a security team has seen a significant increase in network traffic flowing outside of the network perimeter. They also noticed a particular software monitoring agent has been disabled. What should they use to prevent the threat actor from interfering with the data collection effort?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SOAR</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat actors often attempt to disable separate software monitoring agents that are installed on each network device to hide evidence of data exfiltration. However, by using network traffic analysis (flow analysis), the network data can be collected passively without the need of monitoring agents so that threat actors cannot interfere with the data collection.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SNMP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat actors often attempt to disable separate software monitoring agents that are installed on each network device to hide evidence of data exfiltration. However, by using network traffic analysis (flow analysis), the network data can be collected passively without the need of monitoring agents so that threat actors cannot interfere with the data collection.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Flow analysis</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat actors often attempt to disable separate software monitoring agents that are installed on each network device to hide evidence of data exfiltration. However, by using network traffic analysis (flow analysis), the network data can be collected passively without the need of monitoring agents so that threat actors cannot interfere with the data collection.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SCAP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat actors often attempt to disable separate software monitoring agents that are installed on each network device to hide evidence of data exfiltration. However, by using network traffic analysis (flow analysis), the network data can be collected passively without the need of monitoring agents so that threat actors cannot interfere with the data collection.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security consulting firm is recommending you implement a system that will ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security consulting firm is recommending you implement a system that will help protect critical data within your organization. It will require you to create rules to determine what data should be examined, as well as specific items within the data such as Social Security and credit card numbers. What type of system should you implement?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DLP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Data loss prevention (DLP) begins with an administrator creating DLP rules based on the data (what is to be examined) and the policy (what to check for). DLPs can be configured to look for specific data (such as Social Security and credit card numbers), lines of computer software source code, words in a sequence (to prevent a report from leaving the network), maximum file sizes, and file types.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SCAP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Data loss prevention (DLP) begins with an administrator creating DLP rules based on the data (what is to be examined) and the policy (what to check for). DLPs can be configured to look for specific data (such as Social Security and credit card numbers), lines of computer software source code, words in a sequence (to prevent a report from leaving the network), maximum file sizes, and file types.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SIEM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Data loss prevention (DLP) begins with an administrator creating DLP rules based on the data (what is to be examined) and the policy (what to check for). DLPs can be configured to look for specific data (such as Social Security and credit card numbers), lines of computer software source code, words in a sequence (to prevent a report from leaving the network), maximum file sizes, and file types.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SOAR</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Data loss prevention (DLP) begins with an administrator creating DLP rules based on the data (what is to be examined) and the policy (what to check for). DLPs can be configured to look for specific data (such as Social Security and credit card numbers), lines of computer software source code, words in a sequence (to prevent a report from leaving the network), maximum file sizes, and file types.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Amara is responsible for monitoring events from a wide variety of devices ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Amara is responsible for monitoring events from a wide variety of devices connected to the network including copiers and printers. When a new piece of networking equipment is added to the network and successfully deployed (processing and/or forwarding traffic), she uses a specific protocol to remotely query the device for information. If the device she is trying to contact does not respond, what can she do to troubleshoot the problem?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Verify the device she is trying to query has network connectivity, using, for example, ping.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Simple Network Management Protocol (SNMP) can be found on devices such as switches, routers, wireless access points, printers, copiers, fax machines, and even uninterruptible power supplies. Usually, a manager queries an agent for information by sending an SNMP-supported request. If the SNMP agent is not installed, even if the device has network connectivity, it will not be able to respond to SNMP queries. Since the device was successfully deployed, one can conclude it has network connectivity.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure the SNMP agent is installed and running on the device she is trying to query.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Simple Network Management Protocol (SNMP) can be found on devices such as switches, routers, wireless access points, printers, copiers, fax machines, and even uninterruptible power supplies. Usually, a manager queries an agent for information by sending an SNMP-supported request. If the SNMP agent is not installed, even if the device has network connectivity, it will not be able to respond to SNMP queries. Since the device was successfully deployed, one can conclude it has network connectivity.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Reinstall SCAP on the device from which she is trying to query and verify it is up and running.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Simple Network Management Protocol (SNMP) can be found on devices such as switches, routers, wireless access points, printers, copiers, fax machines, and even uninterruptible power supplies. Usually, a manager queries an agent for information by sending an SNMP-supported request. If the SNMP agent is not installed, even if the device has network connectivity, it will not be able to respond to SNMP queries. Since the device was successfully deployed, one can conclude it has network connectivity.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure the SPF agent is installed and running on the device from which the queries are issued.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Simple Network Management Protocol (SNMP) can be found on devices such as switches, routers, wireless access points, printers, copiers, fax machines, and even uninterruptible power supplies. Usually, a manager queries an agent for information by sending an SNMP-supported request. If the SNMP agent is not installed, even if the device has network connectivity, it will not be able to respond to SNMP queries. Since the device was successfully deployed, one can conclude it has network connectivity.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Your company has adopted a series of community-accepted security standards ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Your company has adopted a series of community-accepted security standards that are hosted in open-source online repositories. Which of the following is the company most likely to use to check their systems for vulnerabilities and misconfigurations?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SCAP-compliant applications</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security Content Automation Protocols (SCAP) can help automate vulnerability management and determine whether the enterprise is compliant with required policies. SCAP is a collection of community-accepted security standards, hosted in open-source, online repositories. SCAP-compliant applications use these standards to check systems for vulnerabilities and misconfigurations.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >OSPM-verified applications</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security Content Automation Protocols (SCAP) can help automate vulnerability management and determine whether the enterprise is compliant with required policies. SCAP is a collection of community-accepted security standards, hosted in open-source, online repositories. SCAP-compliant applications use these standards to check systems for vulnerabilities and misconfigurations.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SEG-approved applications</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security Content Automation Protocols (SCAP) can help automate vulnerability management and determine whether the enterprise is compliant with required policies. SCAP is a collection of community-accepted security standards, hosted in open-source, online repositories. SCAP-compliant applications use these standards to check systems for vulnerabilities and misconfigurations.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MALW-validated applications</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security Content Automation Protocols (SCAP) can help automate vulnerability management and determine whether the enterprise is compliant with required policies. SCAP is a collection of community-accepted security standards, hosted in open-source, online repositories. SCAP-compliant applications use these standards to check systems for vulnerabilities and misconfigurations.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A rogue employee had been coordinating via email with an outside threat actor...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A rogue employee had been coordinating via email with an outside threat actor to compromise an internal system containing sensitive information. Fortunately, the company has a system in place that allowed them to identify the individual and their intentions and released the individual before they were able to launch the attack. What type of system does the company have in place?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >GIMP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A Security Information and Event Management (SIEM) product can perform user behavior analysis. When a user's account suddenly acts in an unusual fashion, such as a lateral movement between assets, a SIEM can generate an alert for further investigation. SIEMs can also perform sentiment analysis. Sentiment analysis is the process of computationally identifying and categorizing opinions, usually expressed in response to textual data, to determine the writer's attitude toward a particular topic. This type of information can be valuable in determining their goals and actions and has even been used as a predictive power to alert against future attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >UIMP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A Security Information and Event Management (SIEM) product can perform user behavior analysis. When a user's account suddenly acts in an unusual fashion, such as a lateral movement between assets, a SIEM can generate an alert for further investigation. SIEMs can also perform sentiment analysis. Sentiment analysis is the process of computationally identifying and categorizing opinions, usually expressed in response to textual data, to determine the writer's attitude toward a particular topic. This type of information can be valuable in determining their goals and actions and has even been used as a predictive power to alert against future attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DMARC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A Security Information and Event Management (SIEM) product can perform user behavior analysis. When a user's account suddenly acts in an unusual fashion, such as a lateral movement between assets, a SIEM can generate an alert for further investigation. SIEMs can also perform sentiment analysis. Sentiment analysis is the process of computationally identifying and categorizing opinions, usually expressed in response to textual data, to determine the writer's attitude toward a particular topic. This type of information can be valuable in determining their goals and actions and has even been used as a predictive power to alert against future attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SIEM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A Security Information and Event Management (SIEM) product can perform user behavior analysis. When a user's account suddenly acts in an unusual fashion, such as a lateral movement between assets, a SIEM can generate an alert for further investigation. SIEMs can also perform sentiment analysis. Sentiment analysis is the process of computationally identifying and categorizing opinions, usually expressed in response to textual data, to determine the writer's attitude toward a particular topic. This type of information can be valuable in determining their goals and actions and has even been used as a predictive power to alert against future attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EMXaminer</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A Security Information and Event Management (SIEM) product can perform user behavior analysis. When a user's account suddenly acts in an unusual fashion, such as a lateral movement between assets, a SIEM can generate an alert for further investigation. SIEMs can also perform sentiment analysis. Sentiment analysis is the process of computationally identifying and categorizing opinions, usually expressed in response to textual data, to determine the writer's attitude toward a particular topic. This type of information can be valuable in determining their goals and actions and has even been used as a predictive power to alert against future attacks.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An internal user installs malware on an internal system they want to target. ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An internal user installs malware on an internal system they want to target. However, the security product that is deployed in the organization was able to automatically initiate a response by placing the system into quarantine and generating an alert. Which of the following systems is capable of this type of response?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SOAR</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security orchestration, automation, and response (SOAR) product is designed to help security teams manage and respond to the very high number of security warnings and alarms. In addition, it can combine comprehensive data gathering and analytics to automate incident response (it allows a security team to automate incident responses).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SEIM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security orchestration, automation, and response (SOAR) product is designed to help security teams manage and respond to the very high number of security warnings and alarms. In addition, it can combine comprehensive data gathering and analytics to automate incident response (it allows a security team to automate incident responses).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SCAP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security orchestration, automation, and response (SOAR) product is designed to help security teams manage and respond to the very high number of security warnings and alarms. In addition, it can combine comprehensive data gathering and analytics to automate incident response (it allows a security team to automate incident responses).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Syslog</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security orchestration, automation, and response (SOAR) product is designed to help security teams manage and respond to the very high number of security warnings and alarms. In addition, it can combine comprehensive data gathering and analytics to automate incident response (it allows a security team to automate incident responses).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Zikomo's company uses Outlook in employee offices as part of their email ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Zikomo's company uses Outlook in employee offices as part of their email framework. The email header in one of the messages Zikomo received contains an analysis of the email with an indicator of SAP. What does this mean?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The spam aware profiler is enabled.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In addition to other information, email headers also contain an analysis of the email by the Mail Transfer Agent (MTA). For the safe attachments category, Microsoft Office 365 uses SAP as the analysis abbreviation.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The email contains spam or phishing characteristics.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In addition to other information, email headers also contain an analysis of the email by the Mail Transfer Agent (MTA). For the safe attachments category, Microsoft Office 365 uses SAP as the analysis abbreviation.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The attachment is safe.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In addition to other information, email headers also contain an analysis of the email by the Mail Transfer Agent (MTA). For the safe attachments category, Microsoft Office 365 uses SAP as the analysis abbreviation.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The attachment is suspicious.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In addition to other information, email headers also contain an analysis of the email by the Mail Transfer Agent (MTA). For the safe attachments category, Microsoft Office 365 uses SAP as the analysis abbreviation.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The email is suspicious, so the anti-malware profiler flagged it as such.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In addition to other information, email headers also contain an analysis of the email by the Mail Transfer Agent (MTA). For the safe attachments category, Microsoft Office 365 uses SAP as the analysis abbreviation.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A threat actor is successfully sending email messages using a forged domain ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A threat actor is successfully sending email messages using a forged domain to a large variety of recipients. What can the domain owner do to help mitigate the problem?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a strong hashing algorithm on the email headers.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sender Policy Framework (SPF) is an email authentication method that identifies the MTA email servers that have been authorized to send email for a domain. If a domain does not use SPF, then receiving MTA email servers cannot verify that messages appearing to be from a domain are from that domain. The administrative owner of a domain can set a TXT record in its DNS that states what servers are allowed to send mail on behalf of that domain.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Enable SPF on the MUAs of their employees.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sender Policy Framework (SPF) is an email authentication method that identifies the MTA email servers that have been authorized to send email for a domain. If a domain does not use SPF, then receiving MTA email servers cannot verify that messages appearing to be from a domain are from that domain. The administrative owner of a domain can set a TXT record in its DNS that states what servers are allowed to send mail on behalf of that domain.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a spam filter in its email system.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sender Policy Framework (SPF) is an email authentication method that identifies the MTA email servers that have been authorized to send email for a domain. If a domain does not use SPF, then receiving MTA email servers cannot verify that messages appearing to be from a domain are from that domain. The administrative owner of a domain can set a TXT record in its DNS that states what servers are allowed to send mail on behalf of that domain.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use DKIM to generate private keys.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sender Policy Framework (SPF) is an email authentication method that identifies the MTA email servers that have been authorized to send email for a domain. If a domain does not use SPF, then receiving MTA email servers cannot verify that messages appearing to be from a domain are from that domain. The administrative owner of a domain can set a TXT record in its DNS that states what servers are allowed to send mail on behalf of that domain.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Set a TXT record in its DNS.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sender Policy Framework (SPF) is an email authentication method that identifies the MTA email servers that have been authorized to send email for a domain. If a domain does not use SPF, then receiving MTA email servers cannot verify that messages appearing to be from a domain are from that domain. The administrative owner of a domain can set a TXT record in its DNS that states what servers are allowed to send mail on behalf of that domain.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company has decided to use the benefits of an asymmetric algorithm and a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company has decided to use the benefits of an asymmetric algorithm and a hashing algorithm to help validate the contents of the entire email message body, among other elements of the message. What type of authentication technique is the company using?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SEG</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Domain Keys Identified Mail (DKIM) is an authentication technique that validates the content of the email message itself. The administrative owner of the sending domain can generate an asymmetric public/private key pair and store the public key in a TXT record on the domain's DNS. Mail servers on the outer boundary of the domain's infrastructure then use the private DKIM key to generate a digital signature (which is an encrypted digest created with a hash algorithm) of the entire message body, including all headers accumulated by the different MTAs.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DKIM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Domain Keys Identified Mail (DKIM) is an authentication technique that validates the content of the email message itself. The administrative owner of the sending domain can generate an asymmetric public/private key pair and store the public key in a TXT record on the domain's DNS. Mail servers on the outer boundary of the domain's infrastructure then use the private DKIM key to generate a digital signature (which is an encrypted digest created with a hash algorithm) of the entire message body, including all headers accumulated by the different MTAs.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DMARC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Domain Keys Identified Mail (DKIM) is an authentication technique that validates the content of the email message itself. The administrative owner of the sending domain can generate an asymmetric public/private key pair and store the public key in a TXT record on the domain's DNS. Mail servers on the outer boundary of the domain's infrastructure then use the private DKIM key to generate a digital signature (which is an encrypted digest created with a hash algorithm) of the entire message body, including all headers accumulated by the different MTAs.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EMAUTH</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Domain Keys Identified Mail (DKIM) is an authentication technique that validates the content of the email message itself. The administrative owner of the sending domain can generate an asymmetric public/private key pair and store the public key in a TXT record on the domain's DNS. Mail servers on the outer boundary of the domain's infrastructure then use the private DKIM key to generate a digital signature (which is an encrypted digest created with a hash algorithm) of the entire message body, including all headers accumulated by the different MTAs.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following represents a benefit of using DMARC? Select two.]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following represents a benefit of using DMARC? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It can extend SPF and DKIM.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Domain-based Message Authentication, Reporting, and Conformance (DMARC) extends SPF and DKIM. It allows the administrative owner of a domain to publish a policy in their DNS records to specify which mechanism (DKIM, SPF, or both) is used when sending email from that domain. It also indicates how to check the From: field that is presented to end-users and a reporting mechanism for actions performed under those policies.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It acts as a proxy for the organization's email server.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Domain-based Message Authentication, Reporting, and Conformance (DMARC) extends SPF and DKIM. It allows the administrative owner of a domain to publish a policy in their DNS records to specify which mechanism (DKIM, SPF, or both) is used when sending email from that domain. It also indicates how to check the From: field that is presented to end-users and a reporting mechanism for actions performed under those policies.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It allows the administrator to configure a secure end-to-end email tunnel.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Domain-based Message Authentication, Reporting, and Conformance (DMARC) extends SPF and DKIM. It allows the administrative owner of a domain to publish a policy in their DNS records to specify which mechanism (DKIM, SPF, or both) is used when sending email from that domain. It also indicates how to check the From: field that is presented to end-users and a reporting mechanism for actions performed under those policies.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It allows the administrator to specify more than one mechanism when sending emails.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Domain-based Message Authentication, Reporting, and Conformance (DMARC) extends SPF and DKIM. It allows the administrative owner of a domain to publish a policy in their DNS records to specify which mechanism (DKIM, SPF, or both) is used when sending email from that domain. It also indicates how to check the From: field that is presented to end-users and a reporting mechanism for actions performed under those policies.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An administrator configures a DNS MX record to point to a server with ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An administrator configures a DNS MX record to point to a server with proxy-like characteristics. Which of the following best describes what the administrator is trying to accomplish?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Making provision for a secondary email server in case the primary email server fails.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A secure email gateway (SEG) acts as a proxy for the organization's email server. Any email sent to the organization will be redirected to the SEG, which can then filter and inspect the email for malicious content. Malicious email is deleted while approved email is forwarded to the corporate email server for delivery to the intended recipient. Configuring an SEG involves setting up its DNS MX record to point to the SEG.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Redirect traffic to a SEG to ensure DMARC policies are enforced.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A secure email gateway (SEG) acts as a proxy for the organization's email server. Any email sent to the organization will be redirected to the SEG, which can then filter and inspect the email for malicious content. Malicious email is deleted while approved email is forwarded to the corporate email server for delivery to the intended recipient. Configuring an SEG involves setting up its DNS MX record to point to the SEG.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Redirect traffic to a SEG to inspect email for malicious content.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A secure email gateway (SEG) acts as a proxy for the organization's email server. Any email sent to the organization will be redirected to the SEG, which can then filter and inspect the email for malicious content. Malicious email is deleted while approved email is forwarded to the corporate email server for delivery to the intended recipient. Configuring an SEG involves setting up its DNS MX record to point to the SEG.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Configure a SEG to segway email traffic to a redundant server for load balancing purposes.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A secure email gateway (SEG) acts as a proxy for the organization's email server. Any email sent to the organization will be redirected to the SEG, which can then filter and inspect the email for malicious content. Malicious email is deleted while approved email is forwarded to the corporate email server for delivery to the intended recipient. Configuring an SEG involves setting up its DNS MX record to point to the SEG.</div>]]></text></feedback>
+</answer>
+</question>
+</quiz>

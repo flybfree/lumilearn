@@ -1,0 +1,1014 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 5 -System Security Threats]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Physical Access Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[Why is physical access to a system considered a major security risk?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It can bypass many logical security controls]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It automatically encrypts system files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It prevents malware execution]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It improves system monitoring]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Dumpster Diving]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the main objective of dumpster diving?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Retrieving sensitive information from discarded materials]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Scanning networks for vulnerabilities]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting confidential documents]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Installing malicious software remotely]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Clean Desk Policy]]></text></name>
+<questiontext format="html"><text><![CDATA[Which practice is part of a clean desk policy?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Shredding sensitive documents before disposal]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Saving documents to public folders]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Leaving reports on desks overnight]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Sharing login credentials]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Physical Deterrent]]></text></name>
+<questiontext format="html"><text><![CDATA[Which measure is commonly used as a physical deterrent against device theft?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Lockdown cables]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Password complexity rules]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall filtering]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Email spam filtering]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Remote Wipe]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the primary benefit of remote wipe capability?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Erasing data from a lost or stolen device]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Increasing device battery life]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Improving wireless signal strength]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Preventing operating system updates]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Electrostatic Discharge]]></text></name>
+<questiontext format="html"><text><![CDATA[Electrostatic discharge (ESD) primarily threatens which aspect of computer systems?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Hardware components]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Network bandwidth]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[User authentication]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall rules]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Insider Sabotage]]></text></name>
+<questiontext format="html"><text><![CDATA[Which action best represents insider sabotage?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Intentionally deleting organizational data]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Installing system updates]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting backups]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Configuring firewall rules]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Recovery Planning]]></text></name>
+<questiontext format="html"><text><![CDATA[Which element is essential for effective recovery planning?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Maintaining reliable backups]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Increasing screen brightness]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Removing antivirus software]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Deleting system logs]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Definition of Malware]]></text></name>
+<questiontext format="html"><text><![CDATA[What is malware?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Software designed to damage or disrupt systems]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Software used only for operating system updates]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Programs used to compress files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Applications designed to increase performance]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Privilege Escalation]]></text></name>
+<questiontext format="html"><text><![CDATA[What occurs during vertical privilege escalation?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[A user gains administrative privileges]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A system is powered down]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Data is automatically backed up]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A firewall rule is disabled]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Virus Behavior]]></text></name>
+<questiontext format="html"><text><![CDATA[Which characteristic defines a computer virus?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It requires user action to execute]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It spreads only through hardware failures]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It only infects network routers]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It cannot affect files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Boot Sector Virus]]></text></name>
+<questiontext format="html"><text><![CDATA[What does a boot sector virus primarily target?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The system startup process]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Email attachments]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Network switches]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Antivirus signatures]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Macro Virus]]></text></name>
+<questiontext format="html"><text><![CDATA[Macro viruses commonly infect which type of files?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Office documents containing macros]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[BIOS firmware]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Graphics drivers]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Router configuration files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Logic Bomb]]></text></name>
+<questiontext format="html"><text><![CDATA[What triggers a logic bomb?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[A specific condition or event]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Automatic system patching]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall configuration]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[File compression]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Worm]]></text></name>
+<questiontext format="html"><text><![CDATA[What distinguishes a worm from a traditional virus?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It spreads without user interaction]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It only infects mobile devices]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It requires antivirus software]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It cannot spread across networks]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Trojan]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the defining characteristic of a Trojan?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It disguises itself as legitimate software]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It infects boot sectors]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It only spreads through USB drives]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It deletes all system files immediately]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Remote Access Trojan]]></text></name>
+<questiontext format="html"><text><![CDATA[What capability does a Remote Access Trojan provide?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Remote control of the infected system]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Automatic disk defragmentation]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Hardware encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Network firewall configuration]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Spyware]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the primary purpose of spyware?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Monitoring and collecting user activity]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Improving system performance]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Compressing files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Defragmenting hard drives]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Spam Bots]]></text></name>
+<questiontext format="html"><text><![CDATA[What role do spambots typically perform?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Harvesting email addresses for spam campaigns]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting user data]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Installing operating systems]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Monitoring CPU temperature]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Rootkits]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the main goal of a rootkit?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Maintaining hidden privileged access]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Backing up system files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Improving hardware performance]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Compressing operating system logs]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Botnets]]></text></name>
+<questiontext format="html"><text><![CDATA[What is a botnet?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[A network of compromised systems controlled remotely]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A secure backup network]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A private wireless network]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A hardware monitoring system]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Keyloggers]]></text></name>
+<questiontext format="html"><text><![CDATA[What information do keyloggers primarily capture?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Keystrokes entered by the user]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Network bandwidth statistics]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[System update history]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Hard drive temperature]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ransomware]]></text></name>
+<questiontext format="html"><text><![CDATA[How does ransomware typically affect a system?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It encrypts files and demands payment]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It deletes all operating systems]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It upgrades antivirus software]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It blocks internet access permanently]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Polymorphic Malware]]></text></name>
+<questiontext format="html"><text><![CDATA[Why is polymorphic malware difficult to detect?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It changes its code signature frequently]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It disables hardware permanently]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It requires no network access]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It only runs on mobile devices]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Antivirus Updates]]></text></name>
+<questiontext format="html"><text><![CDATA[Why must antivirus definitions be updated regularly?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To detect newly discovered malware]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To increase CPU speed]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To delete operating system files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To change user passwords]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Monitoring System Activity]]></text></name>
+<questiontext format="html"><text><![CDATA[Which activity may indicate malware infection?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Unexpected processes running on the system]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Normal operating system updates]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Routine user logins]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Scheduled backups]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[BIOS Security]]></text></name>
+<questiontext format="html"><text><![CDATA[Why should booting from external devices be restricted?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To prevent bypassing the installed operating system security]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To increase monitor resolution]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To improve network speed]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To reduce battery consumption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[USB Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[What security risk is associated with USB drives?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[They can introduce malware or enable data theft]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They automatically encrypt all data]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They disable system passwords]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They improve network monitoring]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Bluetooth Attack]]></text></name>
+<questiontext format="html"><text><![CDATA[What is bluesnarfing?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Unauthorized copying of data from a Bluetooth device]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Sending advertisements via Bluetooth]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting Bluetooth traffic]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Boosting wireless signals]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Defense in Depth]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the goal of a defense in depth strategy?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Using multiple layers of security controls]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Relying only on antivirus software]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Disabling all user accounts]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Allowing unrestricted device access]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Physical Access Bypasses Controls]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Physical access to a system can bypass many logical security controls.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Dumpster Diving Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Dumpster diving refers to retrieving sensitive information from discarded materials.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Clean Desk Policy Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A clean desk policy helps reduce the risk of exposing sensitive documents.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Visible Equipment and Theft]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Visible equipment left unattended can increase the risk of theft.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Remote Wipe Function]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Remote wipe can help protect confidentiality when a device is lost or stolen.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Worst Case Mobile Assumption]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Mobile device security should be designed with the assumption that the device may be lost or stolen.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[ESD Is Malicious]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Electrostatic discharge is always a malicious attack performed by an insider.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Insider Threat Access]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Disgruntled insiders may be especially dangerous because they often already have legitimate access.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Backups and Recovery]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Maintaining backups is an important part of recovery planning.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Malware Definition]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Malware is software designed to harm systems or data.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Vertical Privilege Escalation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Vertical privilege escalation involves gaining higher-level permissions, such as administrative rights.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Virus Activation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A traditional virus typically requires user action to activate.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Boot Sector Virus Timing]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A boot sector virus executes before the operating system fully loads.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Macro Virus Spread]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Macro viruses are often spread through document attachments.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Logic Bomb Trigger]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A logic bomb is malicious code triggered by a specific event or condition.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Worm User Interaction]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A worm can spread without direct user interaction.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Trojan Disguise]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A Trojan is malware disguised as legitimate software.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[RAT Capability]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A Remote Access Trojan can provide an attacker with remote control of an infected system.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Spyware Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Spyware is designed to monitor user activity and may collect personal information.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Rootkit Detection]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Rootkits are designed to evade detection while maintaining privileged access.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Ransomware Recovery]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A strong backup strategy is important for recovering from ransomware.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Polymorphic Malware]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Polymorphic malware changes its code signature to make detection harder.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[External Boot Restriction]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Restricting boot devices can help reduce the risk of offline attacks.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[USB Port Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Unused USB ports may be disabled to reduce malware introduction and data theft risk.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[Defense in Depth Meaning]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Defense in depth means relying on multiple layers of physical, logical, monitoring, and recovery controls.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+</quiz>

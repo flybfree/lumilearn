@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 14 - Physical Security]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Physical Security Foundation]]></text></name>
+<questiontext format="html"><text><![CDATA[Why is physical security considered foundational to cybersecurity?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Physical access can bypass technical controls]]></text>
+<feedback format="html"><text><![CDATA[Correct. Physical access can render logical controls ineffective.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It improves network speed]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It replaces firewalls]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It eliminates malware]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Live Boot Attack]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the primary goal of a live boot attack?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Reset administrator credentials]]></text>
+<feedback format="html"><text><![CDATA[Correct. Attackers boot from external media to reset passwords.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Install antivirus]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypt files]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Monitor traffic]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Server Protection]]></text></name>
+<questiontext format="html"><text><![CDATA[Which control helps prevent unauthorized boot access?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Disable boot from external devices]]></text>
+<feedback format="html"><text><![CDATA[Correct. This prevents boot-based attacks.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Install antivirus]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Enable Wi-Fi]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Increase RAM]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Location Selection]]></text></name>
+<questiontext format="html"><text><![CDATA[Which factor is most important when selecting a secure business location?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Crime rates]]></text>
+<feedback format="html"><text><![CDATA[Correct. Crime rate directly affects risk.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Interior design]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Furniture quality]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Paint color]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Lighting Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[What is a key benefit of proper lighting?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Deters crime]]></text>
+<feedback format="html"><text><![CDATA[Correct. Lighting discourages intruders.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Reduces bandwidth]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypts data]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Speeds up systems]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Wall Construction]]></text></name>
+<questiontext format="html"><text><![CDATA[Why should walls extend to the true ceiling?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Prevent unauthorized entry via ceilings]]></text>
+<feedback format="html"><text><![CDATA[Correct. Drop ceilings can be exploited.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Improve airflow]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Reduce cost]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Enhance lighting]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Motion Sensors]]></text></name>
+<questiontext format="html"><text><![CDATA[Which sensor detects beam interruption?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Photoelectric sensor]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Pressure mat]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Closed circuit]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Thermal sensor]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Perimeter Fencing]]></text></name>
+<questiontext format="html"><text><![CDATA[What fence height deters determined attackers?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[8 feet with barbed wire]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[3 feet]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[4 feet]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[5 feet]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Fail Safe]]></text></name>
+<questiontext format="html"><text><![CDATA[What happens in a fail-safe system?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Unlocks during power failure]]></text>
+<feedback format="html"><text><![CDATA[Correct. Prioritizes life safety.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Locks permanently]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Deletes logs]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Shuts down servers]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Mantrap Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the main purpose of a mantrap?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Prevent tailgating]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Increase airflow]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Speed entry]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Reduce lighting]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Air Gap]]></text></name>
+<questiontext format="html"><text><![CDATA[What is an air gap?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[No physical network connection]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Wireless network]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypted cable]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[VPN tunnel]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Video Surveillance]]></text></name>
+<questiontext format="html"><text><![CDATA[What is a primary benefit of CCTV?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Deterrence and evidence collection]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Faster internet]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall replacement]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encryption]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[HVAC Temperature]]></text></name>
+<questiontext format="html"><text><![CDATA[Recommended server room temperature is:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[70–74°F]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[50–60°F]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[80–90°F]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[100°F+]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Humidity Levels]]></text></name>
+<questiontext format="html"><text><![CDATA[Recommended humidity range is:]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[40–60%]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[10–20%]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[70–90%]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[0–10%]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Hot Aisle]]></text></name>
+<questiontext format="html"><text><![CDATA[What forms the hot aisle?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Backs of server racks]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Fronts of racks]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ceiling vents]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Floors]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[EMI]]></text></name>
+<questiontext format="html"><text><![CDATA[What does EMI affect?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Equipment performance]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[User passwords]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Fire alarms]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Lighting only]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Faraday Cage]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the purpose of a Faraday cage?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Block electromagnetic signals]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Cool servers]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Store backups]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Detect motion]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Fire Class C]]></text></name>
+<questiontext format="html"><text><![CDATA[Which fire class involves electrical equipment?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Class C]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Class A]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Class B]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Class D]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Fire Suppression]]></text></name>
+<questiontext format="html"><text><![CDATA[What is used for Class C fires?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[CO2 or FM-200]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Water]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Foam only]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Sand]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Sprinkler Type]]></text></name>
+<questiontext format="html"><text><![CDATA[Best sprinkler system for data centers?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Pre-action system]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Wet pipe]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Dry pipe]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Manual only]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Access Logging]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the main purpose of physical access logs?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Track entry and exit for investigations]]></text>
+<feedback format="html"><text><![CDATA[Correct. Logs help reconstruct events during incidents.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Increase door strength]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Reduce lighting costs]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Improve HVAC performance]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Default Deny]]></text></name>
+<questiontext format="html"><text><![CDATA[What does a default deny access list mean?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Only explicitly authorized individuals are allowed]]></text>
+<feedback format="html"><text><![CDATA[Correct. Everyone else is denied by default.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Everyone is allowed access]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Access is random]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only managers are denied]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security Guards Role]]></text></name>
+<questiontext format="html"><text><![CDATA[Which task is typically performed by security guards?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Verify employee identification]]></text>
+<feedback format="html"><text><![CDATA[Correct. Guards help enforce access control policies.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Install operating systems]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Write encryption algorithms]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Manage databases]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Badge Policy]]></text></name>
+<questiontext format="html"><text><![CDATA[Why should employees visibly display ID badges?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To deter social engineering]]></text>
+<feedback format="html"><text><![CDATA[Correct. Visible badges help identify unauthorized individuals.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To increase system speed]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To encrypt data]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To reduce noise]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Key Fobs]]></text></name>
+<questiontext format="html"><text><![CDATA[What is an advantage of key fobs?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[They can be disabled if lost]]></text>
+<feedback format="html"><text><![CDATA[Correct. This reduces risk from lost devices.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They never fail]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They replace passwords entirely]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They increase humidity control]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Proximity Readers]]></text></name>
+<questiontext format="html"><text><![CDATA[What is a system sensing proximity reader?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Detects tokens automatically when nearby]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Requires password typing]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Uses fingerprint only]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Operates only online]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Environmental Monitoring]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the purpose of environmental monitoring systems?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Provide early warning of hazardous conditions]]></text>
+<feedback format="html"><text><![CDATA[Correct. Early alerts prevent failures.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Increase processing power]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypt communications]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Control user permissions]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Shielding Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[Why is shielding used in physical security?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Reduce signal leakage]]></text>
+<feedback format="html"><text><![CDATA[Correct. Prevents interception of emissions.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Improve lighting]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Increase airflow]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Store data]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Emergency Planning]]></text></name>
+<questiontext format="html"><text><![CDATA[What is a key part of safety planning?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Regular emergency drills]]></text>
+<feedback format="html"><text><![CDATA[Correct. Drills ensure preparedness.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Increasing bandwidth]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Updating antivirus]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Installing software]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Defense in Depth]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the purpose of defense in depth in physical security?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>false</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Multiple layers compensate for failures]]></text>
+<feedback format="html"><text><![CDATA[Correct. Layered controls improve overall security.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Reduce costs]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Eliminate all risks]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Replace monitoring systems]]></text>
+<feedback format="html"><text><![CDATA[Incorrect.]]></text></feedback>
+</answer>
+</question>
+</quiz>

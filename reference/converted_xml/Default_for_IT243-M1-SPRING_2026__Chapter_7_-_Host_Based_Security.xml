@@ -1,0 +1,944 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 7 - Host Based Security]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Q1 Host Firewall Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the primary function of a host-based firewall?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Control inbound and outbound traffic on an individual system]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Monitor physical access to servers]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypt files on disk]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Manage user authentication]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q2 Importance of Host Firewalls]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why are host firewalls important?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[They protect devices on untrusted networks]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They replace antivirus software]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They eliminate need for updates]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They prevent all insider threats]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q3 Default Deny Model]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does a default deny firewall model do?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Blocks all traffic unless explicitly allowed]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Allows all traffic by default]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only blocks outbound traffic]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only allows web traffic]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q4 Firewall Configuration]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which is a configuration best practice for firewalls?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Open only required service ports]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Allow all inbound connections]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Disable all monitoring]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Use identical rules everywhere]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q5 HIDS Monitoring]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does HIDS monitor?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[System-level activity on a host]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only network traffic]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Cloud provider logs]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Physical access]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q6 HIDS Advantage]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What advantage does HIDS have over network IDS?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Can inspect decrypted data locally]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Faster network throughput]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[No installation required]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Replaces firewalls]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q7 Spyware Definition]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which malware type monitors user activity?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Spyware]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Virus]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Worm]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q8 Patch Management Goal]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the goal of patch management?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Fix known vulnerabilities]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Improve hardware speed]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Delete old files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Block all malware]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q9 Unpatched Systems]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why are unpatched systems targeted?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[They have known vulnerabilities]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They are faster]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They are offline]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They use encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q10 Centralized Patch Management]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is a benefit of centralized patch management?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Controlled testing and deployment]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Removes need for updates]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Eliminates malware]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Prevents user errors completely]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q11 Antivirus Feature]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which is a core antivirus feature?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Real-time file monitoring]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Physical locks]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall routing]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Cloud scaling]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q12 Defense in Depth]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does defense in depth mean for malware protection?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Using multiple layers of protection]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Using one strong antivirus]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Blocking internet access]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting only files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q13 Risky User Behavior]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which user behavior creates malware risk?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Opening unknown email attachments]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Using encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Updating software]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Reporting suspicious activity]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q14 Physical Access Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why is physical security important for hardware?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Physical access can lead to total compromise]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Physical access reduces malware risk]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Physical access only affects printers]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Physical access has no effect on confidentiality]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q15 Mobile Device Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which is a common mobile device security risk?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Loss or theft of the device]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Too little storage capacity]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Using approved security policies]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Lack of wireless connectivity]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q16 Mobile Security Control]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which control helps secure mobile devices?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Remote wipe capability]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Disabling all passwords]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Allowing unrestricted apps]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Turning off encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q17 MDM Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the main purpose of mobile device management (MDM)?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Enforce security policies on mobile devices centrally]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Provide internet service to mobile users]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Replace full device encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Physically secure laptops with cable locks]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q18 BYOD Definition]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which deployment model allows employees to use personal devices for work?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[BYOD]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[COPE]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[CYOD]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Corporate owned fully managed]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q19 BYOD Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is a major risk associated with BYOD?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Data ownership ambiguity]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Complete organizational control]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[No privacy concerns]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Guaranteed incident response access]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q20 Data Protection]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which control best protects the confidentiality of sensitive data if a device is stolen?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Permissions alone]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall rules only]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Screen brightness reduction]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q21 TPM Function]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the role of a Trusted Platform Module (TPM)?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Store cryptographic keys securely in hardware]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Filter spam email messages]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Patch virtual machines automatically]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Replace host-based firewalls]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q22 Secure Disposal]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which practice is an example of secure data disposal?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Secure wiping with overwrite tools]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Moving files to a recycle bin]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Renaming sensitive files]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Compressing old archives]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q23 Virtualization Definition]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is virtualization?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Running multiple virtual machines on one host system]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting all network traffic]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Blocking malicious websites]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Separating development and production networks]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q24 Hypervisor Role]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does a hypervisor do?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Manages guest virtual machines]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Shreds magnetic media]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Filters phishing emails]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Acts as a hardware security module]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q25 Type I Hypervisor]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which hypervisor type runs directly on hardware?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Type I]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Type II]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Hosted cloud]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Application-based]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q26 VM Sprawl]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is VM sprawl?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Uncontrolled growth of virtual machines that reduces visibility]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A hypervisor failure caused by overheating]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The encryption of every guest operating system]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A requirement that all VMs share one password]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q27 Cloud Service Model Control]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which cloud service model generally gives the customer the most responsibility and control?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[IaaS]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[SaaS]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Community cloud]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Hybrid cloud]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q28 Cloud Security Concern]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which is a key cloud security concern?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Multi-tenant isolation]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Too little resource elasticity]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Guaranteed customer ownership of all hardware]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Elimination of legal compliance requirements]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q29 Shared Responsibility]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does the shared responsibility model mean in cloud security?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Security duties are divided between the provider and the customer]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The provider is responsible for every security task]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The customer is responsible for physical data center security only]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Security responsibilities apply only in private clouds]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q30 Environment Separation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why should development and production environments be separated?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To reduce the risk of accidental exposure and improve security control]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To eliminate the need for testing]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To make patching unnecessary]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To ensure all users have administrator access]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF1 Host Firewall Scope]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A host-based firewall is software installed on an individual system to control inbound and outbound traffic.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF2 Perimeter Firewall Replacement]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Host-based firewalls completely replace the need for perimeter firewalls.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF3 Default Deny Meaning]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A default deny firewall model blocks traffic unless it has been explicitly allowed.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF4 Open All Ports Practice]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A recommended firewall practice is to leave all service ports open to avoid disrupting business operations.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF5 HIDS Local Visibility]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>HIDS can detect suspicious local behavior on a host system.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF6 Network IDS Encrypted Traffic]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Network IDS can always inspect encrypted traffic as completely as HIDS can inspect local decrypted activity.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF7 Spyware Function]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Spyware is designed to monitor user activity.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF8 Patch Management Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Patch management helps address software vulnerabilities by applying vendor updates.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF9 Unpatched Systems Safety]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Unpatched systems are generally less attractive to attackers because their weaknesses are unknown.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF10 Antivirus Features]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Real-time file monitoring and automatic definition updates are core antivirus features.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF11 User Risk Behavior]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Opening unknown email attachments can increase malware risk.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF12 Physical Access Impact]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Physical access to a system can often lead to total compromise.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF13 Mobile Device Control]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Remote wipe capability is a useful security control for mobile devices.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF14 MDM Capability]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Mobile device management can be used to enforce password policies centrally.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF15 BYOD Ownership]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>BYOD eliminates concerns about data ownership and privacy because the devices are personally owned.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF16 Encryption Protection]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Encryption helps protect the confidentiality of data if a device is stolen.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF17 TPM Role]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A Trusted Platform Module is used to store cryptographic keys securely in hardware.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF18 Hypervisor Type]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Type I hypervisors run directly on hardware.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF19 VM Patching]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Each virtual machine should be patched separately because each VM has its own attack surface.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF20 Shared Responsibility]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In cloud computing, the shared responsibility model means security duties are divided between the provider and the customer.</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+</quiz>

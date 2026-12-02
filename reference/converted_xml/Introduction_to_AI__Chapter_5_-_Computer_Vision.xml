@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Introduction to AI/Chapter 5 - Computer Vision]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Q01 Computer Vision Definition]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is Computer Vision (CV)?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>A field of AI that trains computers to interpret and understand visual information</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A database technology used to store only text</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A method for compressing audio signals</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A programming language for robotics</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q02 Primary Goal of CV]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the fundamental goal of computer vision?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To automate tasks that the human visual system can perform</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To convert every image into text only</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To eliminate the need for cameras</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To replace all machine learning models with rule-based systems</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q03 Image Classification]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does an image classification model primarily determine?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>The main subject or class of an image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The exact outline of every object</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The GPS location where the image was taken</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The brightness of each individual pixel only</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q04 Object Detection]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What additional task does object detection perform beyond classification?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It identifies what objects are present and where they are located</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It labels every pixel in the image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It changes RGB images into grayscale</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It removes all background objects</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q05 Semantic Segmentation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is semantic segmentation?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Labeling every pixel according to the class it belongs to</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Drawing only one bounding box around the entire image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Assigning one label to the whole image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Reducing an image to a single number</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q06 Instance Segmentation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>How does instance segmentation differ from semantic segmentation?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It distinguishes individual objects even when they belong to the same class</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It works only with grayscale images</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It ignores object boundaries</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It can only identify one object per image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q07 Viewpoint Variation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does viewpoint variation mean in computer vision?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>An object can look very different when viewed from different angles</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The same image is stored in multiple folders</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The image contains multiple color channels</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The model sees only black-and-white pixels</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q08 Occlusion]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is occlusion?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>When part of an object is hidden by another object</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>When an image is resized</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>When a filter moves across an image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>When pixel values are normalized</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q09 Pixel]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the most basic unit of a digital image?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Pixel</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Token</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Kernel</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Neuron</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q10 Grayscale Pixel Range]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In a typical grayscale image, what numerical range is commonly used for pixel intensity?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>0 to 255</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>0 to 10</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>-100 to 100</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>1 to 1,000</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q11 RGB Channels]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which three channels are used in an RGB image?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Red, Green, and Blue</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Red, Gray, and Black</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Random, Gradient, and Binary</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Radius, Gamma, and Brightness</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q12 Image Tensor]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>How is a color image commonly represented in deep learning?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>As a 3D tensor with height, width, and channels</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>As a single Boolean value</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>As a 1D text string only</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>As a list of file names</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q13 Resizing]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why are images commonly resized before being fed into a neural network?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To provide a consistent input size for the model</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To eliminate all color information</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To convert every image into a vector database</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To remove the need for training</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q14 Normalization]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the purpose of image normalization?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To scale pixel values into a smaller, more manageable numerical range</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To add more objects to the image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To draw bounding boxes</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To increase image file size</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q15 Data Augmentation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is data augmentation?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Creating modified versions of existing images to generate additional training examples</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Deleting difficult images from the training set</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Converting every image to the same filename</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Replacing images with manually written rules</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q16 Purpose of Data Augmentation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is a major benefit of data augmentation?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It helps reduce overfitting and teaches the model invariance</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It guarantees perfect classification accuracy</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It removes the need for preprocessing</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It prevents the use of neural networks</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q17 CNN]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the main advantage of Convolutional Neural Networks (CNNs) in computer vision?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>They can automatically learn visual features such as edges, shapes, and textures</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They require humans to manually code every visual feature</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They process only text sequences</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They do not use mathematical operations</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q18 Kernel]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In a CNN, what is a kernel or filter?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>A small matrix of weights that slides across the image to detect patterns</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A storage device for image files</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A label assigned to the entire image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A type of segmentation mask</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q19 Feature Map]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is a feature map?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>The output grid produced when a filter detects patterns across an image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A list of image filenames</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The original unprocessed photograph</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A human-written description of an image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q20 ReLU in CNNs]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does the ReLU activation function do after convolution?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It replaces negative values with zero and introduces non-linearity</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It converts every positive value to zero</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It enlarges the image resolution</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It labels every pixel with a class</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q21 Max Pooling]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does max pooling do?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It keeps the largest value in a small region while reducing spatial size</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It averages all images in the dataset</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It increases the number of pixels</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It converts the image into text</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q22 Fully Connected Layer]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the role of the fully connected layer at the end of a typical CNN?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>To use extracted high-level features to make the final prediction</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To resize the image</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To create RGB channels</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>To perform data augmentation</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q23 CNN Limitation]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is a major limitation of traditional CNNs described in Chapter 5?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Their strong local focus can make global relationships harder to capture</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They cannot process pixels</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They do not use filters</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>They require no training data</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q24 Vision Transformer]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>How does a Vision Transformer (ViT) process an image?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It divides the image into patches and uses self-attention across those patches</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It processes only one pixel and ignores the rest</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It relies only on handwritten edge rules</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It stores each pixel in a relational database</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q25 YOLO and SAM]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which statement correctly compares YOLO and SAM?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>YOLO is designed for fast object detection, while SAM is designed for object segmentation</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>YOLO performs tokenization, while SAM performs text generation</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>YOLO is a pooling method, while SAM is an activation function</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>YOLO and SAM are both image file formats</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect.</p>]]></text></feedback>
+</answer>
+</question>
+</quiz>

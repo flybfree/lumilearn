@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+
+  <question type="truefalse">
+    <name><text>TF01 - Hub forwards to all ports</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A network hub receives a signal on one port and forwards it out all other ports.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Hubs are layer-1 devices and repeat signals to all ports, which wastes bandwidth and increases exposure of traffic.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF02 - Hub is a layer-2 device</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A network hub is a layer-2 device that filters traffic by MAC address.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Hubs are layer-1 devices and do not filter by MAC address.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0"><text>true</text></answer>
+    <answer fraction="100"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF03 - Switch filters by MAC</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A network switch filters traffic using layer-2 (MAC) addresses.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Switches are primarily layer-2 devices and forward frames based on destination MAC address.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF04 - Switch sends frames to all ports by default</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A switch always sends every frame to all ports, just like a hub.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Switches typically forward frames only to the destination port, based on the MAC address table.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0"><text>true</text></answer>
+    <answer fraction="100"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF05 - MAC address table tracks ports</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A switch uses its MAC address table to track which MAC addresses are reachable on which ports.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The MAC address table maps MAC addresses to switch ports for efficient forwarding.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF06 - Port mirroring copies traffic to monitoring port</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Port mirroring allows an administrator to copy traffic from other ports to a single monitoring port.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Port mirroring (port monitoring) duplicates traffic to a designated monitoring port for analysis.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF07 - Port security restricts devices by MAC</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Port security can restrict which devices can connect to a switch port by specifying allowed MAC addresses.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Port security binds a port to one or more allowed MAC addresses and can shut down the port on violations.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF08 - Disabling unused ports is a best practice</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Disabling unused switch ports is a security best practice.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Unused ports should be disabled to reduce the chance of unauthorized access.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF09 - Switch ports reduce collisions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>On a switch, each port typically represents its own collision domain.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Each switch port is a separate collision domain, which reduces collisions compared to a hub.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF10 - VLANs create communication boundaries</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>By default, systems in one VLAN cannot communicate with systems in another VLAN without routing.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>VLANs segment a switch into multiple logical networks; inter-VLAN traffic requires a router/layer-3 device.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF11 - Router is layer 3</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A router is a layer-3 device responsible for sending data from one network to another.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Routers use routing tables and layer-3 addressing to forward packets between networks.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF12 - Routers forward broadcasts by default</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Routers typically forward broadcast traffic between networks by default.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Routers create broadcast domain boundaries; broadcast traffic generally does not pass through routers.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0"><text>true</text></answer>
+    <answer fraction="100"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF13 - Load balancer improves performance</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A load balancer can improve performance by splitting client requests across multiple servers.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Load balancing distributes workload among multiple nodes, increasing throughput and availability.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF14 - DNS round-robin verifies server health</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>DNS round-robin load balancing typically verifies that each server is up before returning its IP address.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>A key drawback is that DNS round-robin usually does not check whether the target server is functioning.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0"><text>true</text></answer>
+    <answer fraction="100"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF15 - Proxy makes requests on behalf of user</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A proxy server can make Internet requests on behalf of a user and commonly filters and logs web activity.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Proxies often require user authentication and provide filtering and logging of outbound web access.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF16 - Coax uses shielding against interference</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Coaxial cable includes shielding (braid/foil) that helps protect against electromagnetic interference.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Coax has a copper core and multiple insulation/shielding layers for improved interference resistance.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF17 - Thinnet maximum length</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Thinnet (RG-58) coaxial cable has a maximum length of about 185 meters.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The notes state thinnet supports up to 185 m per segment.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF18 - Thicknet maximum length</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Thicknet (RG-8) coaxial cable has a maximum length of about 500 meters.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The notes state thicknet supports up to 500 m per segment.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF19 - UTP maximum length</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>UTP cable has a typical maximum segment length of 100 meters.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The notes specify 100 m as the maximum distance for UTP.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF20 - RJ-45 has eight contacts</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An RJ-45 connector used for Ethernet cabling contains eight contacts.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>RJ-45 is used with UTP Ethernet and has 8 contacts; RJ-11 phone connectors typically have 4.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF21 - Straight-through used for similar devices</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A straight-through Ethernet cable is typically used to connect similar devices such as PC-to-PC.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The notes describe using crossover cables for similar devices (e.g., PC-to-PC), and straight-through for dissimilar devices (e.g., PC-to-switch).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0"><text>true</text></answer>
+    <answer fraction="100"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF22 - Crossover swaps 1/2 with 3/6</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A crossover cable can be made by swapping wires 1 and 2 with wires 3 and 6 at one end.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>This swap crosses transmit and receive pairs so similar devices can communicate directly.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF23 - STP has additional shielding/insulation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Shielded twisted-pair (STP) cable includes additional insulation/shielding compared to UTP to help maintain signal quality.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>STP is similar to UTP but adds shielding to reduce interference and improve signal quality.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF24 - Fiber uses light pulses</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Fiber-optic cabling carries data as modulated pulses of light rather than an electrical signal.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Unlike copper media, fiber uses light, making it immune to many forms of electrical interference.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF25 - IPv4 is 128-bit</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>IPv4 uses a 128-bit addressing scheme.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>IPv4 is 32-bit; IPv6 is 128-bit.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="0"><text>true</text></answer>
+    <answer fraction="100"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF26 - Default gateway needed for off-network traffic</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>To communicate with systems on other networks (such as the Internet), a host typically needs a default gateway configured.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The default gateway is the router IP address used to reach destinations outside the local subnet.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF27 - Loopback address 127.0.0.1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The IPv4 loopback address commonly used to test the local TCP/IP stack is 127.0.0.1.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Addresses starting with 127 are reserved for loopback; 127.0.0.1 is commonly used for localhost testing.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF28 - TCP provides reliable delivery</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>TCP is connection-oriented and provides reliable delivery by using sequence and acknowledgment numbers.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>TCP establishes a session (three-way handshake) and can retransmit lost/corrupt data.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF29 - UDP is connectionless</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>UDP is a connectionless protocol that does not guarantee delivery of packets.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>UDP provides best-effort delivery without session setup, acknowledgments, or retransmissions.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+  <question type="truefalse">
+    <name><text>TF30 - ICMP echo request type 8</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In ICMPv4, an echo request (used by ping) is ICMP type 8, and an echo reply is ICMP type 0.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The notes emphasize ICMP type 8 for echo request and type 0 for echo reply.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100"><text>true</text></answer>
+    <answer fraction="0"><text>false</text></answer>
+  </question>
+
+</quiz>
+

@@ -1,0 +1,718 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/2026-Cengage/Mod_06_Mobile_and_Embedded_Device_Security]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Why has there been a heightened interest by threat actors toward attacking ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Why has there been a heightened interest by threat actors toward attacking mobile devices?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They have limited OTA capabilities.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The increasing reliance of businesses on mobile devices means that employees must have access to sensitive data. This has heightened the interest of threat actors toward mobile devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They have access to sensitive data.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The increasing reliance of businesses on mobile devices means that employees must have access to sensitive data. This has heightened the interest of threat actors toward mobile devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They use wireless technology.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The increasing reliance of businesses on mobile devices means that employees must have access to sensitive data. This has heightened the interest of threat actors toward mobile devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are easy to steal.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The increasing reliance of businesses on mobile devices means that employees must have access to sensitive data. This has heightened the interest of threat actors toward mobile devices.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A parent, who is a small business owner, takes their child on a business trip...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A parent, who is a small business owner, takes their child on a business trip. The child uses the parent's phone during the flight. Unfortunately, the child leaves the phone on the plane, but the parent realizes it after it is too late to retrieve it. What kind of security could have prevented this type of vulnerability?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Screen lock</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The greatest asset of a mobile device is also one of its greatest vulnerabilities - its portability. Locations outside of the enterprise's protected physical perimeter of walls, security guards, and locked doors expose mobile devices to the risk of theft or being lost. Thus, unless properly protected, any data on a stolen or lost device could be retrieved by a thief. Of greater concern is that the device itself can serve as an entry point to viewing corporate data or infiltrating the corporate data network.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Remote wipe</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The greatest asset of a mobile device is also one of its greatest vulnerabilities - its portability. Locations outside of the enterprise's protected physical perimeter of walls, security guards, and locked doors expose mobile devices to the risk of theft or being lost. Thus, unless properly protected, any data on a stolen or lost device could be retrieved by a thief. Of greater concern is that the device itself can serve as an entry point to viewing corporate data or infiltrating the corporate data network.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Physical security</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The greatest asset of a mobile device is also one of its greatest vulnerabilities - its portability. Locations outside of the enterprise's protected physical perimeter of walls, security guards, and locked doors expose mobile devices to the risk of theft or being lost. Thus, unless properly protected, any data on a stolen or lost device could be retrieved by a thief. Of greater concern is that the device itself can serve as an entry point to viewing corporate data or infiltrating the corporate data network.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Location tracking</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The greatest asset of a mobile device is also one of its greatest vulnerabilities - its portability. Locations outside of the enterprise's protected physical perimeter of walls, security guards, and locked doors expose mobile devices to the risk of theft or being lost. Thus, unless properly protected, any data on a stolen or lost device could be retrieved by a thief. Of greater concern is that the device itself can serve as an entry point to viewing corporate data or infiltrating the corporate data network.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A small company decides to adopt the COPE enterprise deployment model and ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A small company decides to adopt the COPE enterprise deployment model and supplies Android devices to its employees. Due to a significant downturn in the economy, they have not upgraded the devices in five years. What should the company do to limit the risk relative to the mobile devices?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use the CYOD enterprise deployment model instead.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Limited updates is a vulnerability to which older mobile devices may be susceptible. Due to the high cost of some mobile devices, more users are keeping their devices for longer periods of time. This can result in a mobile device being used that is no longer receiving over-the-air (OTA) security updates and thus has become vulnerable. Replacing devices with newer models will relax this restriction.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure devices are not used for personal activities.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Limited updates is a vulnerability to which older mobile devices may be susceptible. Due to the high cost of some mobile devices, more users are keeping their devices for longer periods of time. This can result in a mobile device being used that is no longer receiving over-the-air (OTA) security updates and thus has become vulnerable. Replacing devices with newer models will relax this restriction.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure OTA updates are being applied.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Limited updates is a vulnerability to which older mobile devices may be susceptible. Due to the high cost of some mobile devices, more users are keeping their devices for longer periods of time. This can result in a mobile device being used that is no longer receiving over-the-air (OTA) security updates and thus has become vulnerable. Replacing devices with newer models will relax this restriction.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Replace the devices with newer models.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Limited updates is a vulnerability to which older mobile devices may be susceptible. Due to the high cost of some mobile devices, more users are keeping their devices for longer periods of time. This can result in a mobile device being used that is no longer receiving over-the-air (OTA) security updates and thus has become vulnerable. Replacing devices with newer models will relax this restriction.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An elderly person withdraws money from an ATM at a bus terminal. They are ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An elderly person withdraws money from an ATM at a bus terminal. They are speaking on their cell phone and overlook retrieving the bank card from the card reader. A malicious actor is watching and steals the card. Unfortunately, the card has a small piece of tape with the PIN. The attacker waits a couple of hours after the elderly person has boarded a bus and goes to the ATM to withdraw money. Even though the elderly person has not yet realized their card is missing, the attacker is unsuccessful. Which of the following most likely thwarted the attacker's intent?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Geolocation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Geolocation can identify the location of an individual. It can also be used to reduce bank card fraud. When a user makes a transaction at a specific location, the bank can immediately check the location of the user's authorized cell phone. If the cell phone and the bank card are in the same place, then that can be one item of several to validate the legitimacy of the purchase; however, if the cell phone is in a distant location, the transaction may be rejected.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Face recognition</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Geolocation can identify the location of an individual. It can also be used to reduce bank card fraud. When a user makes a transaction at a specific location, the bank can immediately check the location of the user's authorized cell phone. If the cell phone and the bank card are in the same place, then that can be one item of several to validate the legitimacy of the purchase; however, if the cell phone is in a distant location, the transaction may be rejected.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The PIN was incorrect</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Geolocation can identify the location of an individual. It can also be used to reduce bank card fraud. When a user makes a transaction at a specific location, the bank can immediately check the location of the user's authorized cell phone. If the cell phone and the bank card are in the same place, then that can be one item of several to validate the legitimacy of the purchase; however, if the cell phone is in a distant location, the transaction may be rejected.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >An incorrect quick-response OTP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Geolocation can identify the location of an individual. It can also be used to reduce bank card fraud. When a user makes a transaction at a specific location, the bank can immediately check the location of the user's authorized cell phone. If the cell phone and the bank card are in the same place, then that can be one item of several to validate the legitimacy of the purchase; however, if the cell phone is in a distant location, the transaction may be rejected.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Excel is watching a game with friends in a public forum. He is an avid fan ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Excel is watching a game with friends in a public forum. He is an avid fan and enjoys debating how his favorite player happens to be the best player in the league. Shortly after the game he receives a message on his mobile device with a link purporting to be advertising T-shirts and other merchandise with his favorite player. What may have caused this to happen?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Malware on his phone turned on the geotracking app.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unauthorized recording occurs when the video camera and/or microphone on mobile devices have been compromised. By infecting a device with malware, a threat actor can secretly spy on an unsuspecting victim and record conversations or videos.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Malware on his phone was engaged in unauthorized recording.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unauthorized recording occurs when the video camera and/or microphone on mobile devices have been compromised. By infecting a device with malware, a threat actor can secretly spy on an unsuspecting victim and record conversations or videos.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Someone in the public forum who knows Excel is a threat actor.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unauthorized recording occurs when the video camera and/or microphone on mobile devices have been compromised. By infecting a device with malware, a threat actor can secretly spy on an unsuspecting victim and record conversations or videos.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The Bluetooth-enabled television heard his conversation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unauthorized recording occurs when the video camera and/or microphone on mobile devices have been compromised. By infecting a device with malware, a threat actor can secretly spy on an unsuspecting victim and record conversations or videos.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An individual places a new USB cable near one of the charging stations at a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An individual places a new USB cable near one of the charging stations at a busy airport. They wait from a nearby distance hoping someone will use the cable. What is the intent of the individual?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To send malicious commands to the device.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is a connection vulnerability called juice jacking by some publications. The USB cable could be embedded with a Wi-Fi controller that can receive commands from a nearby device to send malicious commands to the connected mobile device. The device will recognize the cable as a human interface device (like a mouse or keyboard), giving the attacker enough permissions to exploit the system. Other variations of juice jacking include compromising the USB charging ports in public areas and USB cables capable of installing malware to enable remote access capabilities.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To be able to use someone else's internet connection.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is a connection vulnerability called juice jacking by some publications. The USB cable could be embedded with a Wi-Fi controller that can receive commands from a nearby device to send malicious commands to the connected mobile device. The device will recognize the cable as a human interface device (like a mouse or keyboard), giving the attacker enough permissions to exploit the system. Other variations of juice jacking include compromising the USB charging ports in public areas and USB cables capable of installing malware to enable remote access capabilities.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To use the cable as a tracking device.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is a connection vulnerability called juice jacking by some publications. The USB cable could be embedded with a Wi-Fi controller that can receive commands from a nearby device to send malicious commands to the connected mobile device. The device will recognize the cable as a human interface device (like a mouse or keyboard), giving the attacker enough permissions to exploit the system. Other variations of juice jacking include compromising the USB charging ports in public areas and USB cables capable of installing malware to enable remote access capabilities.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To use the cable as an antenna to intercept traffic.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">This is a connection vulnerability called juice jacking by some publications. The USB cable could be embedded with a Wi-Fi controller that can receive commands from a nearby device to send malicious commands to the connected mobile device. The device will recognize the cable as a human interface device (like a mouse or keyboard), giving the attacker enough permissions to exploit the system. Other variations of juice jacking include compromising the USB charging ports in public areas and USB cables capable of installing malware to enable remote access capabilities.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Jailbreaking an Apple iOS device or rooting on Android devices opens ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jailbreaking an Apple iOS device or rooting on Android devices opens opportunities that allow the user to download and install apps from a larger pool of available sources. What are the risks, if any, associated with this type of activity?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Apps downloaded from unofficial sites will void the warranty and risk not receiving OS updates.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jailbreaking and rooting give access to the underlying OS and file system of the mobile device with full permissions, essentially bypassing all security protections. Often this is done to download apps from an unofficial and unapproved third-party (sideloading). Because these apps have not been vetted, they often contain malware that cannot be trapped by the smartphone's security protections.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It gives the user too much access and they may accidentally corrupt the OS.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jailbreaking and rooting give access to the underlying OS and file system of the mobile device with full permissions, essentially bypassing all security protections. Often this is done to download apps from an unofficial and unapproved third-party (sideloading). Because these apps have not been vetted, they often contain malware that cannot be trapped by the smartphone's security protections.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >There are no significant risks due to the built-in security protections.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jailbreaking and rooting give access to the underlying OS and file system of the mobile device with full permissions, essentially bypassing all security protections. Often this is done to download apps from an unofficial and unapproved third-party (sideloading). Because these apps have not been vetted, they often contain malware that cannot be trapped by the smartphone's security protections.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Downloaded apps may contain malware that bypass the phone's security.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jailbreaking and rooting give access to the underlying OS and file system of the mobile device with full permissions, essentially bypassing all security protections. Often this is done to download apps from an unofficial and unapproved third-party (sideloading). Because these apps have not been vetted, they often contain malware that cannot be trapped by the smartphone's security protections.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A commuter sees a flyer on a train with a QR code advertising high interest ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A commuter sees a flyer on a train with a QR code advertising high interest rates at an online bank. The commuter scans the code, but the website indicates the promotion has ended. Within a few days the commuter's phone starts sending messages to everyone in the contacts with a malicious link. How could this have been prevented?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Do not scan QR codes from unfamiliar sources.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can create an advertisement listing a reputable website, such as a bank, but include a quick-response (QR) code that contains a malicious URL. Once the user scans the QR code using their mobile device's camera, the code directs the web browser on their mobile device to the attacker's imposter website or to a site that downloads malware. To prevent this from occurring, do not scan QR codes from unfamiliar sources.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure the antivirus software installed on the phone is up to date.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can create an advertisement listing a reputable website, such as a bank, but include a quick-response (QR) code that contains a malicious URL. Once the user scans the QR code using their mobile device's camera, the code directs the web browser on their mobile device to the attacker's imposter website or to a site that downloads malware. To prevent this from occurring, do not scan QR codes from unfamiliar sources.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Open a browser in private mode before scanning the QR code.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can create an advertisement listing a reputable website, such as a bank, but include a quick-response (QR) code that contains a malicious URL. Once the user scans the QR code using their mobile device's camera, the code directs the web browser on their mobile device to the attacker's imposter website or to a site that downloads malware. To prevent this from occurring, do not scan QR codes from unfamiliar sources.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Download and install a secure browser before scanning the QR code.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can create an advertisement listing a reputable website, such as a bank, but include a quick-response (QR) code that contains a malicious URL. Once the user scans the QR code using their mobile device's camera, the code directs the web browser on their mobile device to the attacker's imposter website or to a site that downloads malware. To prevent this from occurring, do not scan QR codes from unfamiliar sources.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Guang buys a mobile device at an Apple store. He wants to harden the device ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Guang buys a mobile device at an Apple store. He wants to harden the device using two strong methods of authentication. Which of the following would you advise Guang to use? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Password</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Although passwords are the most secure option, most users opt not to configure their device with a password. This is primarily due to the time needed to enter the password and the difficulty of entering a complex password on small devices. Swipe patterns can be detected by threat actors who watch a user draw the pattern or observe any lingering smear on the screen. The Smart Lock feature is available on Android devices, but Guang has an Apple device. Four-digit PINs are weak. Thus, that leaves facial recognition as the other authentication method you can advise Guang to use.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Swipe pattern</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Although passwords are the most secure option, most users opt not to configure their device with a password. This is primarily due to the time needed to enter the password and the difficulty of entering a complex password on small devices. Swipe patterns can be detected by threat actors who watch a user draw the pattern or observe any lingering smear on the screen. The Smart Lock feature is available on Android devices, but Guang has an Apple device. Four-digit PINs are weak. Thus, that leaves facial recognition as the other authentication method you can advise Guang to use.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Facial recognition</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Although passwords are the most secure option, most users opt not to configure their device with a password. This is primarily due to the time needed to enter the password and the difficulty of entering a complex password on small devices. Swipe patterns can be detected by threat actors who watch a user draw the pattern or observe any lingering smear on the screen. The Smart Lock feature is available on Android devices, but Guang has an Apple device. Four-digit PINs are weak. Thus, that leaves facial recognition as the other authentication method you can advise Guang to use.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use the Smart Lock feature</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Although passwords are the most secure option, most users opt not to configure their device with a password. This is primarily due to the time needed to enter the password and the difficulty of entering a complex password on small devices. Swipe patterns can be detected by threat actors who watch a user draw the pattern or observe any lingering smear on the screen. The Smart Lock feature is available on Android devices, but Guang has an Apple device. Four-digit PINs are weak. Thus, that leaves facial recognition as the other authentication method you can advise Guang to use.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A PIN with at least four digits</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Although passwords are the most secure option, most users opt not to configure their device with a password. This is primarily due to the time needed to enter the password and the difficulty of entering a complex password on small devices. Swipe patterns can be detected by threat actors who watch a user draw the pattern or observe any lingering smear on the screen. The Smart Lock feature is available on Android devices, but Guang has an Apple device. Four-digit PINs are weak. Thus, that leaves facial recognition as the other authentication method you can advise Guang to use.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company uses the COPE enterprise deployment model. Every six months they ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company uses the COPE enterprise deployment model. Every six months they delete outdated sales data from the mobile devices. However, sometimes users submit a help desk ticket to restore personal data that was accidentally deleted. How could this problem be prevented?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use the CYOD enterprise deployment model.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An option on mobile devices that contain both personal and corporate data is segmentation, which is separating business apps and data from personal apps and data. This can be done by using containerization in which business and personal containers are created and managed. In addition to other benefits, it allows companies to delete business data without touching personal data.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a sandbox to separate corporate and personal data.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An option on mobile devices that contain both personal and corporate data is segmentation, which is separating business apps and data from personal apps and data. This can be done by using containerization in which business and personal containers are created and managed. In addition to other benefits, it allows companies to delete business data without touching personal data.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use containerization.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An option on mobile devices that contain both personal and corporate data is segmentation, which is separating business apps and data from personal apps and data. This can be done by using containerization in which business and personal containers are created and managed. In addition to other benefits, it allows companies to delete business data without touching personal data.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a folder for corporate data and another for personal data.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An option on mobile devices that contain both personal and corporate data is segmentation, which is separating business apps and data from personal apps and data. This can be done by using containerization in which business and personal containers are created and managed. In addition to other benefits, it allows companies to delete business data without touching personal data.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following are features typically available when enabling loss or...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following are features typically available when enabling loss or theft services on a mobile device? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ability to use a very-low-power GPS tracking mode even after the battery dies.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If a lost or stolen device cannot be located, a remote wipe can be performed. This will erase sensitive data stored on the mobile device. The mobile device can also be remotely locked, and a custom message can be sent that is displayed on the login screen.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ability to remotely erase sensitive data stored on the device.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If a lost or stolen device cannot be located, a remote wipe can be performed. This will erase sensitive data stored on the mobile device. The mobile device can also be remotely locked, and a custom message can be sent that is displayed on the login screen.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ability to remotely change the password.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If a lost or stolen device cannot be located, a remote wipe can be performed. This will erase sensitive data stored on the mobile device. The mobile device can also be remotely locked, and a custom message can be sent that is displayed on the login screen.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ability to remotely spy on the thief.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If a lost or stolen device cannot be located, a remote wipe can be performed. This will erase sensitive data stored on the mobile device. The mobile device can also be remotely locked, and a custom message can be sent that is displayed on the login screen.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ability to remotely lock the device.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If a lost or stolen device cannot be located, a remote wipe can be performed. This will erase sensitive data stored on the mobile device. The mobile device can also be remotely locked, and a custom message can be sent that is displayed on the login screen.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Abeni is responsible for managing mobile devices where she works. She needs ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Abeni is responsible for managing mobile devices where she works. She needs the ability to restrict jailbroken and rooted devices. In addition, she wants the ability to approve or quarantine new mobile devices. What tool should she deploy?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MMD</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile device management (MDM) tools allow a device to be managed remotely by an organization. Capabilities include restricting devices that have been tampered with and either approving or quarantining devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MMA</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile device management (MDM) tools allow a device to be managed remotely by an organization. Capabilities include restricting devices that have been tampered with and either approving or quarantining devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MMC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile device management (MDM) tools allow a device to be managed remotely by an organization. Capabilities include restricting devices that have been tampered with and either approving or quarantining devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MDM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile device management (MDM) tools allow a device to be managed remotely by an organization. Capabilities include restricting devices that have been tampered with and either approving or quarantining devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile device management (MDM) tools allow a device to be managed remotely by an organization. Capabilities include restricting devices that have been tampered with and either approving or quarantining devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MCM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile device management (MDM) tools allow a device to be managed remotely by an organization. Capabilities include restricting devices that have been tampered with and either approving or quarantining devices.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Anita is visiting a client when she discovers an app that was internally ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Anita is visiting a client when she discovers an app that was internally developed is missing from her mobile device. She contacts the home office, and they install the app remotely. What tool most likely provided this capability?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RAI</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile application management (MAM) covers application management, which comprises the tools and services responsible for distributing and controlling access to apps. These apps can be internally developed or commercially available apps.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RAM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile application management (MAM) covers application management, which comprises the tools and services responsible for distributing and controlling access to apps. These apps can be internally developed or commercially available apps.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MMA</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile application management (MAM) covers application management, which comprises the tools and services responsible for distributing and controlling access to apps. These apps can be internally developed or commercially available apps.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile application management (MAM) covers application management, which comprises the tools and services responsible for distributing and controlling access to apps. These apps can be internally developed or commercially available apps.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAI</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile application management (MAM) covers application management, which comprises the tools and services responsible for distributing and controlling access to apps. These apps can be internally developed or commercially available apps.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RAD</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile application management (MAM) covers application management, which comprises the tools and services responsible for distributing and controlling access to apps. These apps can be internally developed or commercially available apps.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A firm is developing a new generation of a complex app for mobile devices. ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A firm is developing a new generation of a complex app for mobile devices. They expect the digital user's guide to contain at least 300 pages. It will be created in a collaborative effort authored by six individuals who work remotely. What tool can they use to help them keep track of editing history and version control regarding the user's guide?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MHC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile content management (MCM) is used to support the creation and subsequent editing and modification of digital content by multiple employees. It can include tracking editing history, version control (recording changes and "rolling back" to a previous version, if necessary), indexing, and searching.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MVC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile content management (MCM) is used to support the creation and subsequent editing and modification of digital content by multiple employees. It can include tracking editing history, version control (recording changes and "rolling back" to a previous version, if necessary), indexing, and searching.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile content management (MCM) is used to support the creation and subsequent editing and modification of digital content by multiple employees. It can include tracking editing history, version control (recording changes and "rolling back" to a previous version, if necessary), indexing, and searching.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MCC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile content management (MCM) is used to support the creation and subsequent editing and modification of digital content by multiple employees. It can include tracking editing history, version control (recording changes and "rolling back" to a previous version, if necessary), indexing, and searching.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >GIT</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile content management (MCM) is used to support the creation and subsequent editing and modification of digital content by multiple employees. It can include tracking editing history, version control (recording changes and "rolling back" to a previous version, if necessary), indexing, and searching.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MCM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mobile content management (MCM) is used to support the creation and subsequent editing and modification of digital content by multiple employees. It can include tracking editing history, version control (recording changes and "rolling back" to a previous version, if necessary), indexing, and searching.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following represents capabilities that UEM provides? Select all ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following represents capabilities that UEM provides? Select all that apply.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="20" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Install applications remotely.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unified Endpoint Management (UEM) is a group or class of software tools for mobile devices as well as computer devices. It provides capabilities for managing and securing mobile devices, applications, and content. The capabilities include all the items represented in the answers.</div>]]></text></feedback>
+</answer>
+<answer fraction="20" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Enforce encryption settings.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unified Endpoint Management (UEM) is a group or class of software tools for mobile devices as well as computer devices. It provides capabilities for managing and securing mobile devices, applications, and content. The capabilities include all the items represented in the answers.</div>]]></text></feedback>
+</answer>
+<answer fraction="20" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Push notification services.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unified Endpoint Management (UEM) is a group or class of software tools for mobile devices as well as computer devices. It provides capabilities for managing and securing mobile devices, applications, and content. The capabilities include all the items represented in the answers.</div>]]></text></feedback>
+</answer>
+<answer fraction="20" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Record changes to digital documents.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unified Endpoint Management (UEM) is a group or class of software tools for mobile devices as well as computer devices. It provides capabilities for managing and securing mobile devices, applications, and content. The capabilities include all the items represented in the answers.</div>]]></text></feedback>
+</answer>
+<answer fraction="20" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Apply default device settings.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unified Endpoint Management (UEM) is a group or class of software tools for mobile devices as well as computer devices. It provides capabilities for managing and securing mobile devices, applications, and content. The capabilities include all the items represented in the answers.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[For security reasons, an app has the restriction that it can only be used ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For security reasons, an app has the restriction that it can only be used within a one-kilometer radius of a secure facility. What is being used to enforce this restriction?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Appguard</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Geofencing can be enforced using a mobile device management tool. Geofencing is using the device's GPS to define geographical boundaries where an app can be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Appfencing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Geofencing can be enforced using a mobile device management tool. Geofencing is using the device's GPS to define geographical boundaries where an app can be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Geofencing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Geofencing can be enforced using a mobile device management tool. Geofencing is using the device's GPS to define geographical boundaries where an app can be used.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Geoguard</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Geofencing can be enforced using a mobile device management tool. Geofencing is using the device's GPS to define geographical boundaries where an app can be used.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following best describes characteristics of embedded systems? ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following best describes characteristics of embedded systems? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are designed for a specific function.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all computing systems are desktop or mobile devices designed for direct human input. An embedded system is computer hardware and software contained within a larger system that is designed for a specific function.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are contained within a larger system.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all computing systems are desktop or mobile devices designed for direct human input. An embedded system is computer hardware and software contained within a larger system that is designed for a specific function.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They have specialized ports used for direct human input.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all computing systems are desktop or mobile devices designed for direct human input. An embedded system is computer hardware and software contained within a larger system that is designed for a specific function.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are fully functional computers integrated into a single chip.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all computing systems are desktop or mobile devices designed for direct human input. An embedded system is computer hardware and software contained within a larger system that is designed for a specific function.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Due to their size and degree of difficulty to access, they are easier to secure.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all computing systems are desktop or mobile devices designed for direct human input. An embedded system is computer hardware and software contained within a larger system that is designed for a specific function.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Identify the differences or similarities between the Raspberry Pi and the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Identify the differences or similarities between the Raspberry Pi and the Arduino. Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Both have strong built-in native security features.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Integrated circuits (ICs) on the Raspberry Pi and Arduino cannot be user-programmed. The Raspberry Pi has a 64-bit microprocessor and can function as a complete computer. Thus, it has more computing power than the Arduino, which has an 8-bit microcontroller and is designed as a controller for other devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ICs on the Raspberry Pi and Arduino are not user programmable.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Integrated circuits (ICs) on the Raspberry Pi and Arduino cannot be user-programmed. The Raspberry Pi has a 64-bit microprocessor and can function as a complete computer. Thus, it has more computing power than the Arduino, which has an 8-bit microcontroller and is designed as a controller for other devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The Raspberry Pi has more processing power than the Arduino.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Integrated circuits (ICs) on the Raspberry Pi and Arduino cannot be user-programmed. The Raspberry Pi has a 64-bit microprocessor and can function as a complete computer. Thus, it has more computing power than the Arduino, which has an 8-bit microcontroller and is designed as a controller for other devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The Raspberry Pi has an FPGA, and the Arduino has an SoC.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Integrated circuits (ICs) on the Raspberry Pi and Arduino cannot be user-programmed. The Raspberry Pi has a 64-bit microprocessor and can function as a complete computer. Thus, it has more computing power than the Arduino, which has an 8-bit microcontroller and is designed as a controller for other devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The Arduino is designed as a controller for other devices.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Integrated circuits (ICs) on the Raspberry Pi and Arduino cannot be user-programmed. The Raspberry Pi has a 64-bit microprocessor and can function as a complete computer. Thus, it has more computing power than the Arduino, which has an 8-bit microcontroller and is designed as a controller for other devices.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements best describe why it is beneficial to use a...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements best describe why it is beneficial to use a RTOS in a SoC?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A RTOS can handle very large amounts of data very quickly.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An SoC (system on a chip) often uses a real-time operating system (RTOS) that is a specifically designed OS for a SoC in an embedded or specialized system. Embedded systems receive very large amounts of data very quickly. A RTOS is tuned to accommodate very high volumes of data that must be immediately processed for critical decision making.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A RTOS is tuned to endure extreme environmental conditions.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An SoC (system on a chip) often uses a real-time operating system (RTOS) that is a specifically designed OS for a SoC in an embedded or specialized system. Embedded systems receive very large amounts of data very quickly. A RTOS is tuned to accommodate very high volumes of data that must be immediately processed for critical decision making.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It has many configurable security features that are embedded.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An SoC (system on a chip) often uses a real-time operating system (RTOS) that is a specifically designed OS for a SoC in an embedded or specialized system. Embedded systems receive very large amounts of data very quickly. A RTOS is tuned to accommodate very high volumes of data that must be immediately processed for critical decision making.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It orchestrates communication between IC chips very efficiently.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An SoC (system on a chip) often uses a real-time operating system (RTOS) that is a specifically designed OS for a SoC in an embedded or specialized system. Embedded systems receive very large amounts of data very quickly. A RTOS is tuned to accommodate very high volumes of data that must be immediately processed for critical decision making.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Horacio is on a space team developing a RTOS for a mission-critical device ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Horacio is on a space team developing a RTOS for a mission-critical device that may be exposed to radiation. Which of the following best describes ways in which the team can improve the functionality and security of the RTOS? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Embed antivirus capabilities.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Radiation hardening of a RTOS to mitigate the effects of certain rays in outer space can include fault detection, isolation and recovery mechanisms based on memory hardening, OS self-inspection, and hardware monitoring.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Implement OS self-inspection.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Radiation hardening of a RTOS to mitigate the effects of certain rays in outer space can include fault detection, isolation and recovery mechanisms based on memory hardening, OS self-inspection, and hardware monitoring.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Implement hardware monitoring.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Radiation hardening of a RTOS to mitigate the effects of certain rays in outer space can include fault detection, isolation and recovery mechanisms based on memory hardening, OS self-inspection, and hardware monitoring.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Create a complex and encrypted password that is burned in.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Radiation hardening of a RTOS to mitigate the effects of certain rays in outer space can include fault detection, isolation and recovery mechanisms based on memory hardening, OS self-inspection, and hardware monitoring.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You work at a very large water treatment facility. Which of the following ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You work at a very large water treatment facility. Which of the following best describes systems you should secure and harden to help minimize any potential downtime? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Embedded systems</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Industrial control systems (ICSs) collect, monitor, and process real-time data so that machines can directly control devices such as valves, pumps, and motors without the need for human intervention. Multiple ICSs are managed by a larger supervisory control and data acquisition (SCADA) system. SCADA systems help maintain efficiency and provide information on issues to help reduce downtime.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IoT systems</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Industrial control systems (ICSs) collect, monitor, and process real-time data so that machines can directly control devices such as valves, pumps, and motors without the need for human intervention. Multiple ICSs are managed by a larger supervisory control and data acquisition (SCADA) system. SCADA systems help maintain efficiency and provide information on issues to help reduce downtime.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SCADA systems</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Industrial control systems (ICSs) collect, monitor, and process real-time data so that machines can directly control devices such as valves, pumps, and motors without the need for human intervention. Multiple ICSs are managed by a larger supervisory control and data acquisition (SCADA) system. SCADA systems help maintain efficiency and provide information on issues to help reduce downtime.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Control and response systems</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Industrial control systems (ICSs) collect, monitor, and process real-time data so that machines can directly control devices such as valves, pumps, and motors without the need for human intervention. Multiple ICSs are managed by a larger supervisory control and data acquisition (SCADA) system. SCADA systems help maintain efficiency and provide information on issues to help reduce downtime.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ICS systems</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Industrial control systems (ICSs) collect, monitor, and process real-time data so that machines can directly control devices such as valves, pumps, and motors without the need for human intervention. Multiple ICSs are managed by a larger supervisory control and data acquisition (SCADA) system. SCADA systems help maintain efficiency and provide information on issues to help reduce downtime.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements are true relative to security constraints ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements are true relative to security constraints and cryptography regarding embedded systems and specialized devices? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A cryptographic algorithm should have low latency.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The amount of time that occurs between when a byte is input into a cryptographic algorithm and the time the output is obtained should be small (low latency). One way to decrease latency is to make the cryptographic algorithm run faster-though this increases power consumption, which is either not available to low-power devices or would slow down the normal operations of the device.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Decreasing latency in a cryptographic algorithm makes it run faster.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The amount of time that occurs between when a byte is input into a cryptographic algorithm and the time the output is obtained should be small (low latency). One way to decrease latency is to make the cryptographic algorithm run faster-though this increases power consumption, which is either not available to low-power devices or would slow down the normal operations of the device.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is better to apply complex and comprehensive security measures to small devices.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The amount of time that occurs between when a byte is input into a cryptographic algorithm and the time the output is obtained should be small (low latency). One way to decrease latency is to make the cryptographic algorithm run faster-though this increases power consumption, which is either not available to low-power devices or would slow down the normal operations of the device.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Decreasing latency in a cryptographic algorithm speeds up normal operations of low-power devices.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The amount of time that occurs between when a byte is input into a cryptographic algorithm and the time the output is obtained should be small (low latency). One way to decrease latency is to make the cryptographic algorithm run faster-though this increases power consumption, which is either not available to low-power devices or would slow down the normal operations of the device.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which statement best describes why devices and systems that are optimized to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which statement best describes why devices and systems that are optimized to draw very low levels of power lack the ability to perform strong security measures?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The batteries do not supply enough energy.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Running complex cryptography algorithms increases security but requires a lot of energy. If they were implemented in devices designed to operate at low energy levels, their battery would run out too quickly.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To preserve battery life.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Running complex cryptography algorithms increases security but requires a lot of energy. If they were implemented in devices designed to operate at low energy levels, their battery would run out too quickly.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The device would heat up too quickly.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Running complex cryptography algorithms increases security but requires a lot of energy. If they were implemented in devices designed to operate at low energy levels, their battery would run out too quickly.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The battery would heat up too much.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Running complex cryptography algorithms increases security but requires a lot of energy. If they were implemented in devices designed to operate at low energy levels, their battery would run out too quickly.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements represents steps that can be taken to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements represents steps that can be taken to harden SCADA systems? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Disconnect unnecessary connections to the SCADA network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Steps can be taken to harden SCADA and ICSs include identifying all connections to SCADA networks and disconnecting the connections that are unnecessary.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Make sure proprietary protocols used to protect the network are secure.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Steps can be taken to harden SCADA and ICSs include identifying all connections to SCADA networks and disconnecting the connections that are unnecessary.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Do not use security features provided by devices because they are typically weak.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Steps can be taken to harden SCADA and ICSs include identifying all connections to SCADA networks and disconnecting the connections that are unnecessary.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Identify all connections to SCADA networks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Steps can be taken to harden SCADA and ICSs include identifying all connections to SCADA networks and disconnecting the connections that are unnecessary.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A threat actor uses an unpatched application to launch a specific executable ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A threat actor uses an unpatched application to launch a specific executable file that has a vulnerability. The attacker uses the vulnerability in the executable as a means to make changes to the Microsoft Windows registry keys. What type of attack is the threat actor engaging in? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Two-tier vulnerability attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A process spawning control uses a vulnerable application to spawn executable files on the system. System tampering uses the vulnerability in an application to modify sensitive areas of the OS such as the Microsoft Windows registry keys. To mitigate these vulnerabilities, take away the process spawning ability from the application and do not allow applications to modify certain areas of the OS.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Executable startup attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A process spawning control uses a vulnerable application to spawn executable files on the system. System tampering uses the vulnerability in an application to modify sensitive areas of the OS such as the Microsoft Windows registry keys. To mitigate these vulnerabilities, take away the process spawning ability from the application and do not allow applications to modify certain areas of the OS.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Executable file attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A process spawning control uses a vulnerable application to spawn executable files on the system. System tampering uses the vulnerability in an application to modify sensitive areas of the OS such as the Microsoft Windows registry keys. To mitigate these vulnerabilities, take away the process spawning ability from the application and do not allow applications to modify certain areas of the OS.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >System tampering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A process spawning control uses a vulnerable application to spawn executable files on the system. System tampering uses the vulnerability in an application to modify sensitive areas of the OS such as the Microsoft Windows registry keys. To mitigate these vulnerabilities, take away the process spawning ability from the application and do not allow applications to modify certain areas of the OS.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Process spawning control</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A process spawning control uses a vulnerable application to spawn executable files on the system. System tampering uses the vulnerability in an application to modify sensitive areas of the OS such as the Microsoft Windows registry keys. To mitigate these vulnerabilities, take away the process spawning ability from the application and do not allow applications to modify certain areas of the OS.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A senior software engineer starts working at a small company that wants to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A senior software engineer starts working at a small company that wants to incorporate secure coding practices. Quality assurance currently begins after the application has been tested but before production. The engineer sees an opportunity and recommends adopting a method that breaks down the project into smaller biweekly development "bursts" that include testing. Which of the following statements are true? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The engineer prefers using the agile model.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The engineer is suggesting an agile model, which takes an incremental approach. Developers might start with a simplistic project design and begin to work on small modules. The work on these modules is done in short (weekly or monthly) bursts. At the end of each cycle, the project's priorities are evaluated as tests are being run. The waterfall model used by the company is a sequential design process where quality assurance occurs after the application has been tested and before going to production.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The engineer is suggesting the iterative model.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The engineer is suggesting an agile model, which takes an incremental approach. Developers might start with a simplistic project design and begin to work on small modules. The work on these modules is done in short (weekly or monthly) bursts. At the end of each cycle, the project's priorities are evaluated as tests are being run. The waterfall model used by the company is a sequential design process where quality assurance occurs after the application has been tested and before going to production.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The engineer is advocating for the waterfall model.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The engineer is suggesting an agile model, which takes an incremental approach. Developers might start with a simplistic project design and begin to work on small modules. The work on these modules is done in short (weekly or monthly) bursts. At the end of each cycle, the project's priorities are evaluated as tests are being run. The waterfall model used by the company is a sequential design process where quality assurance occurs after the application has been tested and before going to production.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The company is currently using the waterfall model.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The engineer is suggesting an agile model, which takes an incremental approach. Developers might start with a simplistic project design and begin to work on small modules. The work on these modules is done in short (weekly or monthly) bursts. At the end of each cycle, the project's priorities are evaluated as tests are being run. The waterfall model used by the company is a sequential design process where quality assurance occurs after the application has been tested and before going to production.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The model suggested by the engineer uses a system that has sequential characteristics.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The engineer is suggesting an agile model, which takes an incremental approach. Developers might start with a simplistic project design and begin to work on small modules. The work on these modules is done in short (weekly or monthly) bursts. At the end of each cycle, the project's priorities are evaluated as tests are being run. The waterfall model used by the company is a sequential design process where quality assurance occurs after the application has been tested and before going to production.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You are hired as a consultant to create a SecDevOps program at a software ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You are hired as a consultant to create a SecDevOps program at a software development firm. Which of the following are you most likely to implement? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dedicate human resources (a team of individuals) to monitor the process.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The linchpin of SecDevOps is automation. This automation enables monitoring, validation, integration, delivery, and deployment in a continuous fashion. Since SecDevOps is based on the agile method, it involves continuous modifications throughout the process. To manage the changes, use version control software that allows changes to be automatically recorded and, if necessary, "rolled back" to a previous version.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure repetitive tasks that are not necessarily easy to automate are well documented.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The linchpin of SecDevOps is automation. This automation enables monitoring, validation, integration, delivery, and deployment in a continuous fashion. Since SecDevOps is based on the agile method, it involves continuous modifications throughout the process. To manage the changes, use version control software that allows changes to be automatically recorded and, if necessary, "rolled back" to a previous version.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Employ automation wherever possible.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The linchpin of SecDevOps is automation. This automation enables monitoring, validation, integration, delivery, and deployment in a continuous fashion. Since SecDevOps is based on the agile method, it involves continuous modifications throughout the process. To manage the changes, use version control software that allows changes to be automatically recorded and, if necessary, "rolled back" to a previous version.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure modifications to immutable systems use the agile model.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The linchpin of SecDevOps is automation. This automation enables monitoring, validation, integration, delivery, and deployment in a continuous fashion. Since SecDevOps is based on the agile method, it involves continuous modifications throughout the process. To manage the changes, use version control software that allows changes to be automatically recorded and, if necessary, "rolled back" to a previous version.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a hybrid model that employs elements of both the waterfall and agile model.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The linchpin of SecDevOps is automation. This automation enables monitoring, validation, integration, delivery, and deployment in a continuous fashion. Since SecDevOps is based on the agile method, it involves continuous modifications throughout the process. To manage the changes, use version control software that allows changes to be automatically recorded and, if necessary, "rolled back" to a previous version.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Embrace continuous modifications through the process with provision to roll back as needed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The linchpin of SecDevOps is automation. This automation enables monitoring, validation, integration, delivery, and deployment in a continuous fashion. Since SecDevOps is based on the agile method, it involves continuous modifications throughout the process. To manage the changes, use version control software that allows changes to be automatically recorded and, if necessary, "rolled back" to a previous version.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Kaven, an app developer, works for an organization that requires the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Kaven, an app developer, works for an organization that requires the implementation of dead code. Why would the organization have such a policy? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To provide an unnecessary attack vector for attackers.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Dead code is a section of an application that executes but performs no meaningful function. It provides an unnecessary attack vector for attackers. This is one of several coding techniques used to create secure applications and limit data exposure or disclosing sensitive data to attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because it is one of the secure coding techniques the organization uses.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Dead code is a section of an application that executes but performs no meaningful function. It provides an unnecessary attack vector for attackers. This is one of several coding techniques used to create secure applications and limit data exposure or disclosing sensitive data to attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because the dead code serves as a placeholder for secure third-party libraries.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Dead code is a section of an application that executes but performs no meaningful function. It provides an unnecessary attack vector for attackers. This is one of several coding techniques used to create secure applications and limit data exposure or disclosing sensitive data to attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To further obfuscate or camouflage the code, making it difficult for attackers to understand.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Dead code is a section of an application that executes but performs no meaningful function. It provides an unnecessary attack vector for attackers. This is one of several coding techniques used to create secure applications and limit data exposure or disclosing sensitive data to attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To store the digital signature in a concealed location that is only accessible by the organization.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Dead code is a section of an application that executes but performs no meaningful function. It provides an unnecessary attack vector for attackers. This is one of several coding techniques used to create secure applications and limit data exposure or disclosing sensitive data to attackers.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[At a software development company, team Alpha is responsible for static code ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">At a software development company, team Alpha is responsible for static code analysis while team Beta is responsible for dynamic code analysis. Which of the following statements accurately describes the differences or similarities relative to how the teams conduct their analysis? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dynamic code analysis uses an automated process before the code is compiled.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a manual peer review, software engineers and developers team up to examine each line of source code looking for vulnerabilities. Security testing should also be performed after the source code is compiled (dynamic code analysis or runtime verification) and when all components are integrated and running.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Static code analysis is performed on executable files while they are not running.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a manual peer review, software engineers and developers team up to examine each line of source code looking for vulnerabilities. Security testing should also be performed after the source code is compiled (dynamic code analysis or runtime verification) and when all components are integrated and running.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Static code analysis may include actively examining each line of code visually.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a manual peer review, software engineers and developers team up to examine each line of source code looking for vulnerabilities. Security testing should also be performed after the source code is compiled (dynamic code analysis or runtime verification) and when all components are integrated and running.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dynamic code analysis is performed while the code is running.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a manual peer review, software engineers and developers team up to examine each line of source code looking for vulnerabilities. Security testing should also be performed after the source code is compiled (dynamic code analysis or runtime verification) and when all components are integrated and running.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[As part of your software test engineering role at a corporation, you need to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">As part of your software test engineering role at a corporation, you need to set up a system that generates random input to trigger events such as exceptions, memory corruption, and other security breaches. Which of the following will you deploy? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Fuzzing process</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the most common dynamic code analysis tools use a process called fuzzing. Fuzzing provides random input to a program in an attempt to trigger exceptions, such as memory corruption, program crashes, or security breaches. An advantage of fuzzing is that it produces a record of what input triggered the exception so it can be reproduced to track down the problem within the code.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Static code analysis</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the most common dynamic code analysis tools use a process called fuzzing. Fuzzing provides random input to a program in an attempt to trigger exceptions, such as memory corruption, program crashes, or security breaches. An advantage of fuzzing is that it produces a record of what input triggered the exception so it can be reproduced to track down the problem within the code.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dynamic code analysis</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the most common dynamic code analysis tools use a process called fuzzing. Fuzzing provides random input to a program in an attempt to trigger exceptions, such as memory corruption, program crashes, or security breaches. An advantage of fuzzing is that it produces a record of what input triggered the exception so it can be reproduced to track down the problem within the code.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Random input tester</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the most common dynamic code analysis tools use a process called fuzzing. Fuzzing provides random input to a program in an attempt to trigger exceptions, such as memory corruption, program crashes, or security breaches. An advantage of fuzzing is that it produces a record of what input triggered the exception so it can be reproduced to track down the problem within the code.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Deterministic test engine</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the most common dynamic code analysis tools use a process called fuzzing. Fuzzing provides random input to a program in an attempt to trigger exceptions, such as memory corruption, program crashes, or security breaches. An advantage of fuzzing is that it produces a record of what input triggered the exception so it can be reproduced to track down the problem within the code.</div>]]></text></feedback>
+</answer>
+</question>
+</quiz>

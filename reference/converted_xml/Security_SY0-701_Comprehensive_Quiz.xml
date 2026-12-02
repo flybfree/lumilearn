@@ -1,0 +1,1104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Security+ SY0-701 Comprehensive Quiz]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q01 - Which security principle ensures that data is not alter]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which security principle ensures that data is not altered without authorization?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Integrity ensures that information remains accurate, complete, and protected from unauthorized modification.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Confidentiality</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Integrity</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Availability</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Non-repudiation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q02 - A security analyst verifies that a user can access only]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A security analyst verifies that a user can access only the files required for their job. Which concept is being applied?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Least privilege limits users and processes to only the access needed to perform required tasks.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Least privilege</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Data masking</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Hashing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Federation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q03 - Which part of the CIA triad is most directly affected b]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which part of the CIA triad is most directly affected by a ransomware attack that encrypts business files?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Ransomware commonly prevents legitimate users from accessing data, directly impacting availability.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Confidentiality</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Availability</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Non-repudiation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Authentication</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q04 - Which security control type is a fence around a data ce]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which security control type is a fence around a data center?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A fence is a physical control because it protects assets through a physical barrier.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Technical</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Managerial</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Physical</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Compensating</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q05 - Which of the following best describes zero trust]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which of the following best describes zero trust?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Zero trust assumes no implicit trust and requires continuous verification of users, devices, and access requests.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Trust internal users by default</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Never trust, always verify</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Encrypt only external traffic</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Use one firewall between networks</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q06 - Which authentication factor is represented by a fingerp]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which authentication factor is represented by a fingerprint scan?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Biometrics such as fingerprints are something you are.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Something you know</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Something you have</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Something you are</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Somewhere you are</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q07 - A user logs in with a password and a one-time code from]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A user logs in with a password and a one-time code from an authenticator app. What security approach is this?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>MFA uses two or more different factor categories to verify identity.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Single sign-on</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Multifactor authentication</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Federated identity</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Passwordless authentication</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q08 - Which cryptographic process is primarily used to verify]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which cryptographic process is primarily used to verify file integrity?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Hashing produces a fixed-length digest that can be compared to detect changes.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Hashing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Tokenization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Symmetric encryption</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Steganography</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q09 - Which security concept prevents a sender from credibly]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which security concept prevents a sender from credibly denying that they sent a digitally signed message?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Digital signatures can support non-repudiation by proving origin and integrity.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Confidentiality</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Obfuscation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Non-repudiation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Availability</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q10 - Which term describes replacing sensitive data with a no]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which term describes replacing sensitive data with a non-sensitive substitute value?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Tokenization replaces sensitive values with tokens that have no useful meaning outside the tokenization system.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Hashing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Tokenization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Salting</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Federation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q11 - An attacker sends a convincing email that appears to co]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>An attacker sends a convincing email that appears to come from the help desk and asks users to reset their password using a fake link. What is this attack?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Phishing uses deceptive electronic messages to trick users into revealing information or taking unsafe actions.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Vishing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Phishing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Tailgating</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Shoulder surfing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q12 - Which malware type encrypts files and demands payment f]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which malware type encrypts files and demands payment for a decryption key?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Ransomware denies access to data or systems and demands payment.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Spyware</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Ransomware</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Rootkit</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Worm</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q13 - A program appears useful but secretly installs a backdo]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A program appears useful but secretly installs a backdoor. What type of malware is this?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A Trojan disguises itself as legitimate or useful software while performing malicious actions.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Trojan</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Worm</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Logic bomb</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Fileless malware</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q14 - Which vulnerability is most commonly associated with in]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which vulnerability is most commonly associated with inserting malicious SQL commands into application input fields?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>SQL injection occurs when untrusted input is interpreted as part of a database query.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Cross-site scripting</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>SQL injection</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Directory traversal</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Buffer overflow</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q15 - Which attack attempts to make a service unavailable by]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which attack attempts to make a service unavailable by overwhelming it with traffic from many compromised systems?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A distributed denial-of-service attack uses multiple systems to flood or exhaust a target service.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>On-path attack</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>DDoS attack</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Privilege escalation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Credential stuffing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q16 - Which attack uses previously leaked username and passwo]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which attack uses previously leaked username and password pairs against other websites?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Credential stuffing relies on reused credentials exposed in prior breaches.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Password spraying</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Credential stuffing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Pass-the-hash</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Brute force</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q17 - An attacker tries one common password against many diff]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>An attacker tries one common password against many different user accounts. What is this called?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Password spraying uses a small number of common passwords across many accounts to avoid lockouts.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Password spraying</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Credential stuffing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Rainbow table attack</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Replay attack</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q18 - Which vulnerability occurs when an application includes]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which vulnerability occurs when an application includes untrusted scripts that execute in a victim&#x27;s browser?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Cross-site scripting allows malicious scripts to run in the context of a user&#x27;s browser session.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>SQL injection</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Cross-site scripting</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Race condition</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>LDAP injection</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q19 - Which mitigation best reduces the risk of a lost laptop]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which mitigation best reduces the risk of a lost laptop exposing sensitive files?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Full-disk encryption protects data at rest if a device is lost or stolen.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Full-disk encryption</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Port security</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>MAC filtering</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Network segmentation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q20 - Which control helps prevent unauthorized devices from c]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which control helps prevent unauthorized devices from connecting to switch ports?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Switch port security can restrict access by MAC address or limit the number of devices on a port.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>NAT</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Port security</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DNSSEC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Load balancing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q21 - A company applies security updates to close known softw]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A company applies security updates to close known software flaws. What process is this?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Patching updates software to fix vulnerabilities, bugs, or security weaknesses.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Patching</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Tokenization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Federation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Sandboxing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q22 - Which vulnerability type is caused by using default adm]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which vulnerability type is caused by using default administrator passwords on network devices?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Default credentials are a common misconfiguration and should be changed during hardening.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Weak configuration</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Buffer overflow</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Zero-day</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Race condition</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q23 - Which type of threat actor is most likely to be motivat]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which type of threat actor is most likely to be motivated by political or social causes?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Hacktivists are commonly motivated by ideological, political, or social objectives.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Script kiddie</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Hacktivist</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Insider threat</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Competitor</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q24 - Which technique hides malware activity by modifying low]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which technique hides malware activity by modifying low-level operating system functions?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Rootkits are designed to hide malicious activity and maintain privileged access.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Rootkit</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Botnet</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Worm</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Adware</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q25 - Which social engineering attack involves following an a]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which social engineering attack involves following an authorized person into a restricted area?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Tailgating occurs when an attacker physically follows an authorized person into a secure area.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Pretexting</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Tailgating</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Pharming</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Smishing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q26 - Which network zone is designed to host public-facing se]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which network zone is designed to host public-facing services while limiting direct access to the internal network?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A DMZ hosts externally accessible systems while adding separation from the internal network.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>VLAN</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>DMZ</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>SAN</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>VPN</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q27 - Which technology separates a physical network into mult]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which technology separates a physical network into multiple logical broadcast domains?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>VLANs logically segment networks at Layer 2.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>VLAN</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NAT</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>RAID</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DHCP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q28 - Which cloud service model provides the customer with vi]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which cloud service model provides the customer with virtual machines, storage, and networking while the provider manages the underlying hardware?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Infrastructure as a Service provides virtualized infrastructure while the provider maintains the physical infrastructure.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>SaaS</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>PaaS</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>IaaS</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DaaS</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q29 - Which cloud deployment model uses resources dedicated t]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which cloud deployment model uses resources dedicated to one organization only?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A private cloud is used by a single organization.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Public cloud</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Private cloud</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Community cloud</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Hybrid cloud</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q30 - Which control is best suited to protect east-west traff]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which control is best suited to protect east-west traffic between internal workloads?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Microsegmentation creates granular security boundaries between workloads and internal services.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Microsegmentation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Geofencing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Screened subnet</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Data masking</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q31 - Which technology allows secure remote access over an un]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which technology allows secure remote access over an untrusted network by creating an encrypted tunnel?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A VPN provides an encrypted tunnel for secure remote connectivity.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>VPN</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>HSM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>IDS</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q32 - Which security technology is designed to store and prot]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which security technology is designed to store and protect cryptographic keys in tamper-resistant hardware?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A hardware security module is designed for secure generation, storage, and use of cryptographic keys.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>TPM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>HSM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>SIEM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>CASB</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q33 - Which secure design principle reduces risk by disabling]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which secure design principle reduces risk by disabling unnecessary services and removing unused software?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>System hardening reduces attack surface by removing or disabling unnecessary components.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Hardening</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Federation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Replication</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Load balancing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q34 - Which access control model assigns permissions based on]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which access control model assigns permissions based on a user&#x27;s job function?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Role-based access control assigns permissions to roles associated with job functions.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>DAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>MAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>RBAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>ABAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q35 - Which access control model evaluates attributes such as]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which access control model evaluates attributes such as user, device, location, and time?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Attribute-based access control makes decisions using attributes and policies.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>RBAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>ABAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>MAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q36 - Which tool aggregates logs from many systems and correl]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which tool aggregates logs from many systems and correlates events to identify possible security incidents?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A SIEM collects, normalizes, correlates, and analyzes security event data.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>SIEM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DLP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>MDM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q37 - During incident response, which phase involves determin]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>During incident response, which phase involves determining what happened, what systems were affected, and how the attack occurred?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Detection and analysis focuses on identifying, validating, and understanding the incident.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Preparation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Detection and analysis</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Containment</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Lessons learned</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q38 - Which incident response action is intended to limit the]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which incident response action is intended to limit the spread or impact of an active compromise?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Containment isolates affected systems or accounts to reduce further damage.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Containment</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Preparation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Recovery</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Reporting</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q39 - Which log entry is most likely to indicate a brute-forc]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which log entry is most likely to indicate a brute-force login attempt?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Repeated failed login attempts can indicate brute-force activity.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>One successful login followed by a file download</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Many failed logins for the same account in a short period</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A scheduled backup completing successfully</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A user changing their display name</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q40 - Which security solution is primarily designed to detect]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which security solution is primarily designed to detect and respond to threats on individual workstations and servers?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Endpoint detection and response tools monitor endpoints for suspicious activity and support investigation and response.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>EDR</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DNSSEC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NTP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NAT</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q41 - Which technology can prevent sensitive information from]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which technology can prevent sensitive information from being emailed outside the organization?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Data loss prevention tools monitor and restrict sensitive data movement.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>DLP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DHCP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>SNMP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NTP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q42 - Which backup strategy includes a complete copy of all s]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which backup strategy includes a complete copy of all selected data each time it runs?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A full backup copies all selected data every time it is performed.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Incremental backup</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Differential backup</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Full backup</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Snapshot-only backup</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q43 - Which metric defines the maximum acceptable amount of d]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which metric defines the maximum acceptable amount of data loss measured in time?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Recovery point objective defines how much data loss, measured in time, is acceptable.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>MTTR</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>MTBF</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>RTO</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>RPO</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q44 - Which metric defines the maximum acceptable time to res]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which metric defines the maximum acceptable time to restore a service after an outage?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Recovery time objective defines the target time for restoring service.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>RTO</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>RPO</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>MTBF</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>SLA</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q45 - Which action should be performed before collecting fore]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which action should be performed before collecting forensic evidence from a compromised system?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Forensic handling requires documentation and chain of custody to preserve evidence integrity.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Document the scene and establish chain of custody</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Delete suspicious files</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Reinstall the operating system</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Change all timestamps</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q46 - Which document defines acceptable use of company system]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which document defines acceptable use of company systems and networks?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>An acceptable use policy defines permitted and prohibited use of organizational technology resources.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>AUP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>SLA</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>MOU</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>BIA</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q47 - Which process identifies critical business functions an]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which process identifies critical business functions and the impact of disruptions?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A business impact analysis identifies critical processes and the operational impact of outages.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Risk register</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Business impact analysis</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Penetration test</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Change management</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q48 - Which term represents the risk that remains after secur]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which term represents the risk that remains after security controls are implemented?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Residual risk is the remaining risk after controls are applied.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Inherent risk</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Residual risk</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Transference risk</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Avoided risk</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q49 - Which risk response involves purchasing cyber insurance]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which risk response involves purchasing cyber insurance?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Risk transference shifts some financial impact to another party, such as an insurer.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Avoidance</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Acceptance</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Transference</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Mitigation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Q50 - Which agreement usually defines expected service uptime]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which agreement usually defines expected service uptime, response times, and responsibilities between a provider and customer?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A service level agreement defines measurable service expectations and responsibilities.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>SLA</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NDA</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>AUP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>BPA</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+</quiz>

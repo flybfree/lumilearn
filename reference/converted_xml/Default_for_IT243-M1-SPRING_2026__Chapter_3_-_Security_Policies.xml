@@ -1,0 +1,944 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 3 - Security Policies]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[C3P1 Policy foundation]]></text></name>
+<questiontext format="html"><text><![CDATA[An organization deploys new firewalls and endpoint tools but has no written security policy. Which risk from the notes is most likely?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[The notes emphasize that technology alone cannot secure an organization. Policies translate risk into enforceable behavior and guide consistent technical control implementation.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Controls will be inconsistent because no formal rules define expected behavior]]></text>
+<feedback format="html"><text><![CDATA[Correct. Without policy, technical controls lack organizational direction and enforceability.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Technology will automatically create governance]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Governance comes from management-backed policy, not from tools alone.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Regulatory compliance becomes easier]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Policy supports legal and regulatory compliance; lacking policy increases compliance risk.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Users will naturally follow secure behavior without guidance]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Training and awareness are needed to make policy effective.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P2 Policy definition]]></text></name>
+<questiontext format="html"><text><![CDATA[Which description best matches a security policy?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[A security policy is a formal document defining security rules for users, administrators, and management to protect assets and support compliance.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[A formal document that defines security rules and expectations]]></text>
+<feedback format="html"><text><![CDATA[Correct. This is the core definition in the chapter.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A technical script that configures security tools automatically]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Scripts may implement controls, but policy defines the rules.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[An optional recommendation with no organizational authority]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Policy is formal and enforceable, not merely optional.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A vendor contract covering only downtime guarantees]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes a service level agreement, not a security policy.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P3 Executive sponsorship]]></text></name>
+<questiontext format="html"><text><![CDATA[Security staff publish a new password policy, but executives refuse to back enforcement. What outcome is most consistent with the notes?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Policies require executive sponsorship. Without leadership backing, enforcement is weak and policies are often ignored.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The policy is likely to be ignored because enforcement depends on management support]]></text>
+<feedback format="html"><text><![CDATA[Correct. Governance establishes authority, and leadership backing makes enforcement credible.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The policy becomes a standard automatically]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Classification as a standard does not create leadership support.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Users will comply because complexity rules are self-enforcing]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Rules without visible authority and follow-through are often ignored.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Management support only matters for privacy policy, not security policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes state management support is critical across policies.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P4 Policy structure]]></text></name>
+<questiontext format="html"><text><![CDATA[Which section of a security policy explains who and what the policy covers?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Policy structure includes an overview, scope, policy rules, enforcement, definitions, and revision history. Scope defines coverage.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Scope]]></text>
+<feedback format="html"><text><![CDATA[Correct. Scope defines who and what is covered by the policy.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Revision history]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Revision history tracks changes over time.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Enforcement]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Enforcement describes consequences and accountability.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Definitions]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Definitions clarify terms, not coverage boundaries.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P5 Enforcement importance]]></text></name>
+<questiontext format="html"><text><![CDATA[A company has a written acceptable use policy, but violations carry no consequences. What weakness does this create?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Policies without consequences lack power. Enforcement defines disciplinary actions, accountability, and seriousness.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The policy lacks real authority because enforcement is undefined]]></text>
+<feedback format="html"><text><![CDATA[Correct. Consequences make policy meaningful and enforceable.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The policy becomes a guideline instead of a policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Lack of enforcement weakens it, but does not automatically reclassify it.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Users will be more innovative and secure]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Absence of consequences generally reduces compliance.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Revision history becomes unnecessary]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Revision history remains useful regardless of enforcement.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P6 Standards vs guidelines]]></text></name>
+<questiontext format="html"><text><![CDATA[A security team says all administrators must enable MFA on privileged accounts. Is this best classified as a standard, guideline, or procedure?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Standards are mandatory requirements that define a minimum baseline. Guidelines are recommended best practices, and procedures are step-by-step instructions.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Standard]]></text>
+<feedback format="html"><text><![CDATA[Correct. “Must” language indicates a mandatory baseline requirement.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Guideline]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Guidelines are recommended, not mandatory.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Procedure]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. A procedure would explain the steps to enable MFA, not the mandatory requirement itself.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Clearance label]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Clearance applies to people, not this type of governance document.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P7 Guideline example]]></text></name>
+<questiontext format="html"><text><![CDATA[Which example best fits a guideline?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Guidelines are recommended best practices that provide direction without rigid enforcement.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Employees are encouraged to use a password manager where appropriate]]></text>
+<feedback format="html"><text><![CDATA[Correct. This is advisory language rather than a mandatory rule.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[All remote access must use the company VPN]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. “Must” indicates a mandatory rule, which fits a standard or policy requirement.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Step 1: Open the ticketing system and submit a change request]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is procedural, not a guideline.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Terminate access immediately upon employee departure]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a firm policy/standard requirement.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P8 Procedure example]]></text></name>
+<questiontext format="html"><text><![CDATA[Which example is most clearly a procedure?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Procedures are step-by-step operational instructions that translate policy into action.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[A checklist for securely wiping retired laptops before disposal]]></text>
+<feedback format="html"><text><![CDATA[Correct. This is an operational set of steps implementing policy.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[All laptops must be disposed of securely]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a policy/standard requirement, not the implementation steps.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Employees should avoid unsafe websites when possible]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is guidance, not a step-by-step process.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[PII must remain confidential]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a rule or requirement, not a procedure.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P9 Regulation influence]]></text></name>
+<questiontext format="html"><text><![CDATA[A healthcare organization writes a policy to limit access to patient records and protect confidentiality. Which regulatory driver from the notes most directly applies?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[HIPAA protects health information and requires access control and confidentiality for PHI. Regulations often shape security policies and noncompliance can bring fines and liability.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[HIPAA and protection of PHI]]></text>
+<feedback format="html"><text><![CDATA[Correct. Healthcare policies often reflect HIPAA requirements for confidentiality and access control.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only ISO IEC 27002, because laws never affect policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes explicitly state policies may be required by law.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A service level agreement]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. An SLA addresses availability/accountability, not health-information regulation.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Clean desk policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Clean desk may support privacy, but HIPAA is the direct regulatory driver here.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P10 PII risk]]></text></name>
+<questiontext format="html"><text><![CDATA[Why does the chapter emphasize keeping personally identifiable information confidential?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[PII uniquely identifies a person and is valuable to attackers. Confidentiality helps reduce fraud, privacy harm, and liability.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Because it can uniquely identify individuals and is valuable for misuse]]></text>
+<feedback format="html"><text><![CDATA[Correct. PII exposure creates privacy and security risk.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because it has no security relevance outside healthcare]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. PII matters across many sectors, not just healthcare.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because PII only includes usernames]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes include national ID numbers and driver license numbers as examples.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because confidentiality is optional when data is useful]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes state PII must remain confidential.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P11 Technical controls guided by policy]]></text></name>
+<questiontext format="html"><text><![CDATA[An administrator asks how to configure VPN access for remote employees. According to the notes, what should guide that decision first?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[The notes emphasize that technology enforces policy decisions. Remote access rules define VPN use, and policy drives consistent implementation.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The organization’s security policy and remote access rules]]></text>
+<feedback format="html"><text><![CDATA[Correct. Policy should define the rule before technology implements it.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Whatever default settings the VPN vendor recommends]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Vendor defaults do not replace organizational policy decisions.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only the administrator’s personal preference]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Policy exists to ensure consistent and accountable implementation.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The clean desk policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Clean desk addresses physical document security, not remote access configuration.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P12 Acceptable use policy]]></text></name>
+<questiontext format="html"><text><![CDATA[Which situation is most directly governed by an acceptable use policy?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[An acceptable use policy defines proper use of company assets, including internet, email, mobile, and laptop behavior, and typically requires employee acknowledgment.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[An employee uses a company laptop for prohibited peer-to-peer file sharing]]></text>
+<feedback format="html"><text><![CDATA[Correct. AUP sets expectations for daily use of company systems and resources.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[An admin submits a server upgrade for change approval]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is governed more directly by change management policy.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Security staff classify a database as confidential]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That fits information classification policy.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[HR conducts an exit interview]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That fits termination policy, not acceptable use.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P13 Password policy rationale]]></text></name>
+<questiontext format="html"><text><![CDATA[Why does a password policy often require minimum length, complexity, and password history?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Weak passwords are easier to crack, reuse increases breach impact, regular changes can reduce exposure time, and complexity increases attack cost.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To reduce compromise risk from cracking and credential reuse]]></text>
+<feedback format="html"><text><![CDATA[Correct. The rationale connects password strength to reduced attacker success.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To make employee work more difficult without security benefit]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter ties password rules to risk reduction.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To eliminate the need for MFA]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Strong passwords help, but do not eliminate the value of other controls.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To allow easier password sharing among teams]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Sharing credentials is explicitly bad practice.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P14 Change management]]></text></name>
+<questiontext format="html"><text><![CDATA[A rushed production change disables logging on a critical server and causes an outage. Which policy is designed to reduce this type of incident?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Change management policy requires a formal process with testing and approval to reduce outages and misconfigurations and protect availability and integrity.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Change management policy]]></text>
+<feedback format="html"><text><![CDATA[Correct. Many incidents result from poorly managed change, which this policy addresses.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Clean desk policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Clean desk is physical security, not configuration governance.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Mandatory vacation policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That supports fraud detection and accountability, not configuration control.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Privacy policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Privacy policy governs data collection/use, not operational system changes.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P15 Secure disposal]]></text></name>
+<questiontext format="html"><text><![CDATA[An employee deletes files from an old laptop and donates it without wiping the drive. Which policy failure does this illustrate?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Secure disposal policy defines destruction of storage media and requires wiping or physical destruction because deleting files does not remove data.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Failure to follow secure disposal policy]]></text>
+<feedback format="html"><text><![CDATA[Correct. Retired media must be wiped or destroyed to prevent leakage.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Failure to follow acceptable use policy only]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The core issue is improper destruction of stored data.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Failure to maintain revision history]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Revision history concerns policy documents, not device disposal.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Failure of an SLA]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. An SLA covers downtime/accountability, not media destruction.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P16 SLA purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[A vendor promises that a hosted service will be available 99.9% of the time. Which document type from the notes best fits this promise?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[A service level agreement defines acceptable downtime, applies to vendors and internal IT, establishes accountability, and supports availability goals.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Service level agreement]]></text>
+<feedback format="html"><text><![CDATA[Correct. This is directly tied to availability commitments.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Acceptable use policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. AUP governs user behavior, not uptime guarantees.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Procedure]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. A procedure describes steps, not a contractual availability target.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Termination policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Termination policy governs employee departure processes.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P17 Privacy policy]]></text></name>
+<questiontext format="html"><text><![CDATA[Which policy most directly explains how an organization collects and uses customer and employee data?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[A privacy policy explains how data is collected and used, supports trust and transparency, and helps with compliance.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Privacy policy]]></text>
+<feedback format="html"><text><![CDATA[Correct. This policy addresses data collection, use, trust, and transparency.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Change management policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Change management addresses implementation changes.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Password policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Password policy addresses authentication rules, not broader data-use transparency.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Mandatory vacation policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Mandatory vacations help reveal fraud and improve accountability.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P18 Information classification]]></text></name>
+<questiontext format="html"><text><![CDATA[A company labels payroll records as confidential and restricts access to only a small group. Which policy concept is being applied?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Information classification policy defines data classification levels, guides control selection, controls access based on sensitivity, and supports least privilege.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Information classification policy]]></text>
+<feedback format="html"><text><![CDATA[Correct. Sensitivity labels help determine who should access data and how it should be protected.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Service level agreement]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. SLA deals with availability commitments, not sensitivity labeling.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Acceptable use policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. AUP covers user behavior, not classification levels.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Friendly termination policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Termination policy deals with exit procedures, not data sensitivity.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P19 Labels vs clearance]]></text></name>
+<questiontext format="html"><text><![CDATA[Which statement correctly distinguishes data labels from clearance?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Labels are assigned to information; clearance is assigned to people. Access requires both appropriate clearance and need to know.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Labels apply to information, while clearance applies to people]]></text>
+<feedback format="html"><text><![CDATA[Correct. The notes explicitly distinguish these two concepts.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Labels and clearance are identical terms]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter warns against confusing them.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Clearance applies to documents, and labels apply to users]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. This reverses the relationship.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Need to know replaces both labels and clearance]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Need to know works in addition to appropriate clearance.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P20 Data retention]]></text></name>
+<questiontext format="html"><text><![CDATA[Why does the chapter warn that keeping data forever increases risk?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Data retention policy defines storage duration and destruction timelines, aligns with legal requirements, and reduces liability from excess data.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Excess stored data increases liability and exposure]]></text>
+<feedback format="html"><text><![CDATA[Correct. Retaining unnecessary data expands risk and legal burden.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Long retention eliminates compliance needs]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Retention must align with legal requirements, not ignore them.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Keeping more data always improves security without tradeoffs]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes explicitly frame excess data as a liability.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Retention only matters for backups, not business data]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Retention policy applies broadly to stored organizational data.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P21 HR and insider risk]]></text></name>
+<questiontext format="html"><text><![CDATA[Why does the chapter describe HR as critical to security?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Insider threats originate from personnel, and hiring, termination, and behavioral expectations directly affect access and risk. Governance extends beyond technology.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Because personnel processes directly affect insider risk and access control]]></text>
+<feedback format="html"><text><![CDATA[Correct. Security begins with people, not only systems.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because HR replaces technical security controls]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. HR complements, rather than replaces, technical controls.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because insider threats only occur in IT departments]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Insider risk can originate from personnel across the organization.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because HR is only responsible for payroll and benefits]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes specifically connect HR processes to security posture.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P22 Hiring policy]]></text></name>
+<questiontext format="html"><text><![CDATA[Which control from the notes is intended to reduce insider risk before employment begins?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Hiring policy may require background checks, verification of education and experience, and other screening to reduce insider risk before employment begins.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Pre-employment screening through hiring policy]]></text>
+<feedback format="html"><text><![CDATA[Correct. Background checks and verification are intended to reduce risk factors early.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Mandatory vacations]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Mandatory vacations help reveal hidden fraud after employment begins.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Clean desk checks]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Clean desk supports physical security, not hiring screening.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Phishing simulation]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a training measurement method, not a hiring control.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P23 Termination timing]]></text></name>
+<questiontext format="html"><text><![CDATA[An employee is terminated at noon, but system access remains active until the end of the week. Which policy principle is being violated?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Termination policy requires defined exit procedures and immediate removal of access to reduce misuse and retaliation risk.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Access should be removed immediately at termination time]]></text>
+<feedback format="html"><text><![CDATA[Correct. Delayed access removal increases insider misuse risk.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Access should remain active to support goodwill]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes emphasize timely removal to prevent misuse.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only physical keys matter during termination]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Credentials and system access are central termination concerns.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Termination policy only applies to contractors]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Exit procedures apply broadly to personnel leaving access-controlled roles.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P24 Friendly vs unfriendly termination]]></text></name>
+<questiontext format="html"><text><![CDATA[Why might an unfriendly termination involve immediate escort and instant access disablement?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[The notes explain that unfriendly terminations may involve immediate escort and simultaneous access disablement to reduce retaliation and sabotage risk.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To reduce the risk of retaliation or insider sabotage]]></text>
+<feedback format="html"><text><![CDATA[Correct. Immediate control helps reduce abuse opportunity during a high-risk moment.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To make paperwork easier for HR]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The main rationale is security risk reduction.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because friendly terminations never require access removal]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Access still needs to be removed in friendly transitions as well.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because only physical threats matter during termination]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Logical access and insider misuse are also critical concerns.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P25 Mandatory vacations]]></text></name>
+<questiontext format="html"><text><![CDATA[Why are mandatory vacations considered a security control?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Mandatory vacations force role coverage by others, help detect fraud, increase accountability, and support financial integrity.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Because absence can reveal hidden irregularities or fraud]]></text>
+<feedback format="html"><text><![CDATA[Correct. Having someone else perform the role can expose concealed misconduct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because vacations automatically reduce password reuse]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Mandatory vacations are not primarily about authentication hygiene.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because they eliminate the need for audits]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. They help reveal issues but do not replace other controls.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because they are required only for executive morale]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter frames them as a security and accountability measure.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P26 Separation of duties]]></text></name>
+<questiontext format="html"><text><![CDATA[Why should one employee not both create and approve vendor payments?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Separation of duties prevents single-point abuse by dividing critical tasks among different individuals, reducing fraud opportunity.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Because separating critical tasks reduces fraud and abuse opportunity]]></text>
+<feedback format="html"><text><![CDATA[Correct. One person controlling both steps creates an avoidable insider risk.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because job rotation makes payment systems faster]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The rationale is risk reduction, not processing speed.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because approvals should always be random]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The goal is controlled division of duties, not randomness.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because standards are never mandatory for finance systems]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Standards often define minimum control baselines in sensitive functions.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P27 Least privilege]]></text></name>
+<questiontext format="html"><text><![CDATA[Which statement best explains how least privilege reduces risk?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Least privilege assigns only the minimum necessary access, reducing the impact of compromise and limiting insider abuse while supporting zero trust principles.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It limits what compromised or malicious users can do by minimizing access]]></text>
+<feedback format="html"><text><![CDATA[Correct. Excess privileges increase the attack surface and abuse potential.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It gives all employees equal access for fairness]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Least privilege is about limiting access, not equalizing it.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It eliminates the need for classification policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Classification helps determine what level of access is appropriate.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It only applies to external attackers, not insiders]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes explicitly mention limiting insider abuse as well.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P28 Why training matters]]></text></name>
+<questiontext format="html"><text><![CDATA[Why does the chapter say policies are ineffective without awareness training?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Policies are ineffective without awareness because users are common attack targets, human error causes incidents, and awareness reduces social engineering risk.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Because people must understand policies before they can follow them effectively]]></text>
+<feedback format="html"><text><![CDATA[Correct. Training turns written rules into actual secure behavior.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because technology alone will remind users automatically]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter explicitly rejects the idea that technology alone is enough.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because training replaces written policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Training reinforces policy; it does not replace it.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because only administrators need security awareness]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes stress that multiple audiences need tailored content.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P29 Role-based training]]></text></name>
+<questiontext format="html"><text><![CDATA[Which example best illustrates role-based security training?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Role-based training tailors content to responsibilities: business users learn password hygiene, technical teams learn controls, and management learns risk and compliance impact.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Executives receive training on financial risk, regulatory liability, and business continuity]]></text>
+<feedback format="html"><text><![CDATA[Correct. The chapter notes that management responds to risk and cost framing.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Every employee receives the exact same technical firewall lesson]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Role-based training is tailored, not one-size-fits-all.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only new hires receive training after orientation]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Awareness should be ongoing and matched to role.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Security engineers are trained only on clean desk etiquette]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Technical teams need training tied to control implementation responsibilities.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[C3P30 Measuring effectiveness]]></text></name>
+<questiontext format="html"><text><![CDATA[Which method from the notes most directly measures whether awareness training is reducing phishing risk?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Training effectiveness can be measured by participation metrics, quizzes, phishing simulations, and incident trends.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Conduct phishing simulations and review incident trends]]></text>
+<feedback format="html"><text><![CDATA[Correct. Simulations and trend analysis directly test whether awareness changes behavior.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Assume training worked if slides were delivered]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes state training must be measurable.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Count how many policies exist in the handbook]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Quantity of documents does not prove behavior change.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Eliminate quizzes because they do not involve technology]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Quizzes are explicitly listed as a measurement method.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF1 Security policy purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[Security policies translate organizational risk into enforceable behavior.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Correct. The chapter emphasizes that policies turn risk into rules and expected behavior.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Policies define enforceable security expectations.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Policies are meant to translate risk into enforceable behavior.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF2 Technology alone]]></text></name>
+<questiontext format="html"><text><![CDATA[Technology alone is sufficient to secure an organization even without policies.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[False. The notes stress that governance and policy are necessary alongside technical controls.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text><![CDATA[Incorrect. Technology without policy and governance is not enough.]]></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text><![CDATA[Correct. Technical controls need policy and management support.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF3 Management support]]></text></name>
+<questiontext format="html"><text><![CDATA[Without management support, security policies are more likely to be ignored.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Executive sponsorship gives policies authority and makes enforcement possible.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Leadership backing is critical for policy enforcement.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Policies without management support often lack real authority.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF4 Scope section]]></text></name>
+<questiontext format="html"><text><![CDATA[The scope section of a policy defines who and what the policy covers.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Scope identifies the people, systems, or activities covered by the policy.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Scope defines the coverage boundaries of a policy.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Scope is specifically used to define who and what is covered.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF5 Enforcement]]></text></name>
+<questiontext format="html"><text><![CDATA[Policies without consequences are usually weaker because enforcement matters.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Enforcement establishes accountability and reinforces compliance.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Consequences give policy practical authority.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes state that policies without consequences lack power.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF6 Standards]]></text></name>
+<questiontext format="html"><text><![CDATA[Standards are mandatory requirements that define a minimum security baseline.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Standards must be followed by applicable personnel and reduce variability and risk.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Standards are mandatory governance requirements.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Mandatory baseline requirements are the defining feature of standards.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF7 Guidelines]]></text></name>
+<questiontext format="html"><text><![CDATA[Guidelines are strictly mandatory and violations always result in discipline.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[False. Guidelines are recommended best practices and are more flexible than standards.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes standards more than guidelines.]]></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text><![CDATA[Correct. Guidelines provide direction without rigid enforcement.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF8 Procedures]]></text></name>
+<questiontext format="html"><text><![CDATA[Procedures are step-by-step instructions that translate policy into action.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Procedures are operational and describe how controls are implemented.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Procedures operationalize policy requirements.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes directly describe procedures as step-by-step instructions.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF9 HIPAA]]></text></name>
+<questiontext format="html"><text><![CDATA[HIPAA is an example of a regulation that affects security policy in healthcare organizations.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. HIPAA protects health information and requires confidentiality and access control for PHI.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. HIPAA is a major healthcare security and privacy regulation.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. HIPAA is specifically cited as influencing security policy.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF10 PII]]></text></name>
+<questiontext format="html"><text><![CDATA[Personally identifiable information should remain confidential because it can uniquely identify a person.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. PII is valuable to attackers and must be protected.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. PII confidentiality is an important policy and security concern.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes explicitly say PII must remain confidential.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF11 Acceptable use]]></text></name>
+<questiontext format="html"><text><![CDATA[An acceptable use policy helps define proper internet, email, and mobile device behavior.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. The acceptable use policy sets expectations for daily behavior with company assets.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. AUP covers proper use of company systems and resources.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. These are core topics of an acceptable use policy.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF12 Password reuse]]></text></name>
+<questiontext format="html"><text><![CDATA[Password reuse increases breach impact if one account is compromised.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Reuse allows attackers to leverage one compromise across multiple systems.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. This is one of the main reasons password policy discourages reuse.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Reuse magnifies the damage of stolen credentials.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF13 Change management]]></text></name>
+<questiontext format="html"><text><![CDATA[Change management policy is intended to reduce outages and misconfigurations by requiring testing and approval.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Many incidents result from poorly managed change, so formal review helps protect availability and integrity.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Change management supports stability and security.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Testing and approval are core elements of change management.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF14 Secure disposal]]></text></name>
+<questiontext format="html"><text><![CDATA[Deleting files alone is always sufficient for secure disposal of storage media.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[False. Secure disposal requires wiping or physical destruction because deleted files may still be recoverable.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text><![CDATA[Incorrect. Deleting files does not necessarily remove the underlying data.]]></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text><![CDATA[Correct. Proper disposal reduces leakage from retired equipment.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF15 Classification and least privilege]]></text></name>
+<questiontext format="html"><text><![CDATA[Information classification policy helps guide access decisions based on sensitivity and supports least privilege.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Data value and sensitivity help determine protection levels and appropriate access.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Classification helps match controls to sensitivity.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes explicitly connect classification to access control and least privilege.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF16 Termination policy]]></text></name>
+<questiontext format="html"><text><![CDATA[Termination policy should remove access immediately when employment ends.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Timely access removal is important to prevent misuse and retaliation risk.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Access should be disabled at termination time.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Delayed access removal increases insider risk.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF17 Mandatory vacations]]></text></name>
+<questiontext format="html"><text><![CDATA[Mandatory vacations can help detect fraud by forcing role coverage by someone else.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Absence may reveal hidden irregularities and improve accountability.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. This is why mandatory vacations are considered a security control.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes specifically link mandatory vacations to fraud detection.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF18 Least privilege]]></text></name>
+<questiontext format="html"><text><![CDATA[Least privilege means giving users only the minimum access necessary to perform their jobs.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Limiting access reduces the impact of compromise and insider abuse.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Least privilege is a foundational access control principle.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes define least privilege in exactly this way.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF19 Role-based training]]></text></name>
+<questiontext format="html"><text><![CDATA[Role-based training means different groups should receive different security training based on their responsibilities.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Business users, technical teams, and management need different security training content.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Tailoring content improves relevance and effectiveness.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter explicitly supports tailoring training by role.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF20 Phishing awareness]]></text></name>
+<questiontext format="html"><text><![CDATA[Training and awareness can reduce phishing success by teaching users to verify suspicious requests.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. User vigilance helps disrupt phishing and social engineering attacks.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Awareness training is an important defense against phishing.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes directly connect awareness to reduced phishing success.]]></text></feedback>
+</answer>
+</question>
+</quiz>

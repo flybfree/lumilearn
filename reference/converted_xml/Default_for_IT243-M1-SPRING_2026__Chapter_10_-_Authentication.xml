@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 10 - Authentication]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Q01 Identification vs Authentication vs Authorization]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which sequence correctly represents how access decisions should normally occur?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>The normal flow is: a user first identifies themselves, then authenticates that identity claim, and finally the system authorizes what they are allowed to do.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Identification → Authentication → Authorization</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. The claim comes first, then proof, then access decisions.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Authentication → Authorization → Identification</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. A system needs an identity claim before it can verify it.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Authorization → Identification → Authentication</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Authorization should follow successful authentication.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Identification → Authorization → Authentication</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. The system should not decide access before verifying identity.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q02 Identity Claim vs Proof]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which option is the best example of authentication rather than identification?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Identification is the claim, such as a username. Authentication is the proof, such as a password, token, or biometric.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Entering a username</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. A username is an identity claim, not proof.</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Providing a password to prove the username claim</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Authentication is the step where the user proves the claimed identity.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Selecting a role from a menu</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That does not prove identity.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Viewing a list of available resources</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is unrelated to proving identity.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q03 Mutual Authentication Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the primary security benefit of mutual authentication?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Mutual authentication means both sides verify each other. This reduces the chance that a user sends credentials or tokens to an impostor server.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It reduces the risk of a fake server impersonating a legitimate one</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Mutual authentication helps defend against “evil twin” or impersonation scenarios.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It eliminates the need for authorization</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Authorization is still needed after authentication.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It guarantees that passwords are never stolen</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It reduces some risks, but it does not guarantee that credentials cannot be stolen.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It turns single-factor authentication into three-factor authentication</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Mutual authentication describes who is verifying whom, not the number of factors.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q04 Authentication Factors Know]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which of the following is an example of the “something you know” factor?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>“Something you know” includes secrets such as passwords and PINs. It is easy to deploy but vulnerable to guessing, phishing, reuse, and leaks.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Fingerprint</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. A fingerprint is “something you are.”</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Passphrase</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Passwords and passphrases are classic “know” factors.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Smartcard</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. A smartcard is “something you have.”</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Known office subnet</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is a location-based factor or signal.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q05 Single Factor Trick Question]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why is username + password considered single-factor authentication?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>The number of steps does not determine MFA. Factor count is based on categories. Username is identification, and password is the only authentication factor in this example.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Because only one authentication factor category is used</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. The password is the factor; the username is just the identity claim.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because usernames are always secret</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Usernames are often not secret at all.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because it uses a verifier on the server side</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Most authentication uses a verifier; that does not determine factor count.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because it includes both identification and authorization</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Authorization is a separate step after authentication.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q06 Real 2FA Example]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which option is a true example of two-factor authentication?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Two-factor authentication requires two different factor categories, such as know + have or know + are.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Password + security question</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Both are “something you know.”</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Fingerprint + retina scan</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Both are “something you are.”</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Password + authenticator app code</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. That combines “something you know” with “something you have.”</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Two different passwords</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Two passwords are still one factor category.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q07 Three Factor Authentication]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which combination best represents three-factor authentication?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Three-factor authentication uses three different categories, such as something you have, something you know, and something you are.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Smartcard + PIN + iris scan</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. That is have + know + are.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Password + security question + passphrase</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. All three are “something you know.”</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Fingerprint + face scan + retina scan</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. All three are “something you are.”</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Phone code + smartcard + hardware token</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Those are all in the “something you have” category.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q08 Location as a Signal]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>How should “somewhere you are” usually be used in authentication design?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Location is often useful as a conditional access or risk-based signal, but it should not be the only control because it can be spoofed or affected by roaming and VPN use.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>As a perfect substitute for passwords and tokens</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Location alone is usually too weak and too easy to misinterpret.</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>As an additional risk signal or conditional access factor</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Location can raise or lower trust, but it works best as part of a broader design.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Only for physical building access, never for digital systems</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It can also be used as a contextual signal in digital authentication systems.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>As proof that token theft is impossible</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Location does not prevent token theft.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q09 Behavioral Authentication Role]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which statement best describes “something you do” in authentication?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Behavioral patterns such as typing rhythm are often used as an additional or continuous signal, not as the only gate. They can help spot anomalies after login.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It is commonly used as an additional signal and can support continuous authentication</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Behavioral signals are valuable but often not strong enough to be the only control.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It always replaces the need for any login step</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Behavioral signals usually supplement, rather than replace, primary authentication.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It is identical to a hardware token</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. A hardware token is “something you have.”</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It is immune to false positives and accessibility concerns</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Those are known concerns with behavioral methods.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q10 SSO Main Idea]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the core idea behind single sign-on (SSO)?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>SSO lets a user authenticate once and then access multiple systems. It reduces password sprawl and user friction, but makes the identity provider highly important.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Authenticate once and access multiple systems</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. That is the central idea of SSO.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Use three different factors for every login</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That describes 3FA, not SSO.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Replace authorization with authentication</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Authorization is still required.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Allow anonymous users into all public and private services</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. SSO is not anonymous access.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q11 SSO Tradeoff]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which is a major security tradeoff introduced by SSO?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>SSO improves usability and policy consistency, but compromise of the central account or identity provider can have a much larger blast radius.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>It removes the need to secure the identity provider</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. SSO makes the identity provider even more important to secure.</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Compromise of one account can affect many connected systems</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Centralization improves usability but can increase blast radius.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It prevents federation across organizations</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. SSO and federation are often related, not mutually exclusive.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It makes tokens unnecessary</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. SSO commonly relies on tokens or assertions.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q12 Federation Concept]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does identity federation allow?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Federation allows one identity provider to vouch for a user to another organization or application through a trust relationship.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>One trusted identity provider can assert a user’s identity to another service</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Federation is trust extended across organizations or applications.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Every service must independently verify the user’s password directly</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Federation reduces the need for each service to handle the password itself.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Users can bypass authentication if they are on the correct network</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Federation is about trusted assertions, not bypassing authentication.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Applications no longer need authorization rules</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Authorization still matters even in federated systems.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q13 Token Theft Impact]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why can token theft be as damaging as password theft?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A token often represents an authenticated session and carries claims used for access decisions. If stolen, it can let an attacker act as the user for the token’s lifetime and scope.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>A stolen token may let an attacker use an already authenticated session</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Modern attacks often target session tokens because they can bypass repeating the login process.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Tokens cannot expire, so they are always permanent</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Good designs make tokens time-bound, even though theft is still dangerous.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Tokens are only used for auditing, not access</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Tokens are often used directly in access decisions.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Tokens prove device hardware has not been modified</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not their general purpose.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q14 Token Refresh and Role Changes]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why might a user’s changed role or group membership not apply immediately after an administrator updates it?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Tokens often contain claims that reflect a snapshot taken at login. A new token or new login may be needed before resource servers see the updated information.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>The existing token may still contain older claims until it is refreshed or replaced</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. This is the “snapshot at login” idea.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because authorization can only be changed once per month</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. There is no such general rule.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because tokens do not contain any identity or group information</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Tokens often do include identity and group membership claims.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because role changes only affect anonymous authentication</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Role changes affect authenticated sessions as well.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q15 Authentication Protocol Importance]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why does the choice of authentication protocol matter even when the password itself is strong?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A strong password does not help if the protocol exposes it in transit or allows replay or spoofing. Protocol design affects confidentiality and resistance to attack.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>A weak protocol can expose strong credentials during exchange</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Secure credential handling depends on more than password quality.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Strong passwords automatically encrypt network traffic</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Password strength does not encrypt transport.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Protocols only affect user convenience, not security</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Protocols are central to authentication security.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Protocol choice only matters for physical access control</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It matters greatly for digital systems too.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q16 Basic Authentication Risk]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the main problem with basic authentication when it is used without a protected channel?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Basic authentication sends credentials in cleartext. Without encryption in transit, anyone with network visibility may capture and reuse them.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>It cannot work with usernames</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Usernames are part of the method.</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Credentials can be intercepted because they are sent in cleartext</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. This is the core risk of basic authentication over an insecure channel.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It always provides mutual authentication</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not a property of basic authentication.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It only works for anonymous users</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Anonymous authentication is a different concept.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q17 Kerberos Main Idea]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which statement best captures the core idea of Kerberos?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Kerberos is a ticket-based authentication system that uses a Key Distribution Center and supports mutual authentication while reducing repeated password transmission to services.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It uses tickets issued by a central service to support secure access and mutual authentication</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Tickets reduce repeated password exposure and enable centralized trust.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It is a plain-text password protocol mainly used for public websites</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is the opposite of Kerberos’s design goals.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It requires anonymous authentication before every service request</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Kerberos is built around authenticated tickets.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It only works when each service stores every user’s password</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Kerberos is designed to avoid repeated password sharing to services.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q18 PAP Security]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why is PAP considered insecure in modern environments?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>PAP sends credentials in plain text, making interception and replay easy on untrusted networks. It is mainly discussed today as a legacy cautionary example.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It sends credentials in plain text, making interception and replay easier</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. PAP is insecure because it exposes credentials during exchange.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It uses too many different factor categories</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. PAP is not about multi-factor design.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It relies on biometric enrollment quality</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is unrelated to PAP.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It only works inside secure VPN tunnels with certificates</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. PAP itself is the weak protocol here.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q19 CHAP Improvement]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What problem does CHAP improve compared with PAP?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>CHAP uses a challenge-response approach, so the password is not sent directly over the network. This improves resistance to simple credential sniffing.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>It removes the need for passwords entirely</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. CHAP still depends on password-based authentication.</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>It avoids sending the password directly over the network</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. CHAP improves on PAP by using challenge-response instead of cleartext password transmission.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It guarantees strong authorization decisions after login</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. CHAP addresses the authentication exchange, not all authorization design.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It makes endpoint compromise irrelevant</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Safe endpoints still matter.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q20 EAP Framework]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which statement about EAP is most accurate?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>EAP is a framework rather than a single authentication method. It supports multiple methods and is widely used in enterprise wireless and network access control.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>It is a framework that supports multiple authentication methods</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. EAP provides a flexible wrapper for different authentication mechanisms.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It is the same thing as a one-time password token</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. EAP is broader than OTPs.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It is only used for biometric scanners in mobile phones</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. EAP is commonly used in network access scenarios.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>It is a weaker replacement for RADIUS</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. EAP and AAA services often work together rather than one replacing the other.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q21 AAA Components]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In the AAA model, what does the final “A” stand for?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>AAA stands for Authentication, Authorization, and Accounting. Accounting records activity for auditing, tracking, or billing.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Access</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Access decisions are part of authorization, not the third A.</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Accounting</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Accounting provides visibility into activity.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Attribution</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not the standard AAA term.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Availability</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Availability is important, but it is not the third A in AAA.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q22 RADIUS Role]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the conceptual role of RADIUS in many networks?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>RADIUS is a central AAA service often used for network access. Devices such as VPN servers, switches, or access points send authentication requests to it and receive allow or deny decisions.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>A local biometric database stored on every laptop</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. RADIUS is a network AAA service, not a laptop-only biometric store.</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>A central AAA service that validates credentials for network access requests</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. That is the core role described in the notes.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A password hashing algorithm used for offline auditing</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. RADIUS is a protocol/service model, not a password hash.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A browser standard for social login buttons</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is unrelated to RADIUS.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q23 TACACS Plus Use Case]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>TACACS+ is most commonly associated with which use case?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>TACACS+ is often used for centralized AAA for network device administration, where strong control and auditing of administrator access are especially important.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Centralized administration of network devices</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. TACACS+ is commonly discussed in the context of device administration.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Public anonymous web browsing</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not its common role.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Replacing all tokens in claims-based authentication</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. TACACS+ is not a token replacement system.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Generating time-based one-time passwords</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That describes TOTP, not TACACS+.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q24 LDAP Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is LDAP primarily used for in identity systems?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>LDAP is a directory access protocol. Applications use it to look up users, groups, and attributes; secure LDAP adds encryption in transit to protect those queries.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Querying a directory for users, groups, and related attributes</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. LDAP acts like an identity directory or “phonebook.”</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Creating one-time password codes on smartcards</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. LDAP is not an OTP generator.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Performing biometric liveness detection</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is unrelated to LDAP.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Encrypting all web traffic for SSO</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. LDAP is not a general web traffic encryption protocol.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q25 SAML Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which statement best describes SAML?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>SAML is a standard for exchanging authentication and authorization assertions, especially in enterprise SSO and federation scenarios, where a relying party trusts an identity provider’s assertion.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>A protocol for plain-text remote logins over untrusted networks</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That does not describe SAML.</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>A standard for exchanging signed assertions about a user in federation and SSO</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. SAML lets a service trust an identity provider’s statement about the user.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A biometric modality used in mobile devices</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. SAML is not a biometric system.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>A protocol that makes authorization unnecessary</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Authorization still matters after SAML-based authentication.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q26 OAuth vs OpenID Connect]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which option correctly distinguishes OAuth from OpenID Connect?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>OAuth is primarily for authorization delegation, while OpenID Connect adds an authentication layer built on similar concepts so that identity assertions can be conveyed as well.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>OAuth focuses on authorization delegation; OpenID Connect adds authentication/identity</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. This is a key conceptual difference students often mix up.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>OAuth is for biometrics; OpenID Connect is for smartcards</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Those technologies are unrelated to the distinction here.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>OAuth and OpenID Connect are identical terms for the same protocol with no distinction</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. OpenID Connect adds an authentication layer on top of OAuth-like concepts.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>OAuth is only for anonymous access, while OpenID Connect is only for local accounts</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not the distinction.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q27 HOTP vs TOTP]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the key difference between HOTP and TOTP?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>HOTP is counter-based, while TOTP is time-based. Both are one-time password methods used in hardware fobs and authenticator apps.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>HOTP is counter-based, while TOTP is time-based</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. That is the core difference between the two OTP methods.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>HOTP uses biometrics, while TOTP uses passwords</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Both are OTP methods, not biometric systems.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>HOTP is only for wired networks, while TOTP is only for wireless networks</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not how they are distinguished.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>HOTP is anonymous, while TOTP supports federation</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Those ideas are unrelated to the HOTP/TOTP distinction.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q28 Biometric Enrollment Importance]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why is biometric enrollment considered a make-or-break step?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Enrollment is the initial registration process. If it is inaccurate or compromised, later matching is unreliable, and an attacker enrolled as someone else could undermine the entire system.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because biometrics always store raw images permanently</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. The notes emphasize storing a derived representation, not the raw trait.</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Because poor or compromised enrollment can cause lasting security and accuracy problems</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Bad enrollment affects false rejects, false accepts, and even identity integrity.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because enrollment removes the need for liveness checks</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Liveness checks can still be important.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Because enrollment is only a usability step, not a security step</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Enrollment is explicitly a security-critical process.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q29 FRR and FAR Tradeoff]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What do FRR and FAR measure in biometric systems?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>FRR is false rejection rate, meaning legitimate users are rejected. FAR is false acceptance rate, meaning impostors are accepted. Tuning one often affects the other.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>FRR measures legitimate users rejected; FAR measures impostors accepted</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. These rates capture the usability/security tradeoff in biometric tuning.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>FRR measures network speed; FAR measures storage capacity</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. These are biometric accuracy terms, not system performance terms.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>FRR measures token lifetime; FAR measures account lockout duration</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Those are unrelated measures.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>FRR measures password complexity; FAR measures password reuse</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. FRR and FAR are not password metrics.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q30 8021X Roles and Purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In 802.1X network access control, which device acts as the authenticator?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>In 802.1X, the supplicant is the client, the authenticator is typically the switch or access point controlling the port, and the authentication server is often RADIUS. The authenticator relays the exchange and enforces the result.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>The end user’s password manager</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not one of the 802.1X roles described here.</p>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>The switch or wireless access point controlling the connection</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. The authenticator controls the port and relays authentication to the server.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The identity provider issuing SAML assertions</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That relates to federation, not the 802.1X authenticator role.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>The biometric scanner storing the user template</p>]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not the network authenticator in 802.1X.</p>]]></text></feedback>
+</answer>
+</question>
+</quiz>

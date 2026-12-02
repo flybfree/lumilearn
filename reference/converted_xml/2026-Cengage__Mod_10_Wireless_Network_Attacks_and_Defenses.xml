@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/2026-Cengage/Mod_10_Wireless_Network_Attacks_and_Defenses]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[A company recently had a wireless breach due to an oversight, so they are ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company recently had a wireless breach due to an oversight, so they are focused on ensuring all employees, including members of the information technology (IT) department, are trained to the degree appropriate for their role. What major areas should be addressed? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure protections are not overlooked.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Wi-Fi and other wireless data networks are tempting and often easy targets for attackers to compromise, despite the fact that modern devices have a wide range of security protections available. However, often these protections are overlooked or are misconfigured, or users are not aware of their importance.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure devices are properly configured.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Wi-Fi and other wireless data networks are tempting and often easy targets for attackers to compromise, despite the fact that modern devices have a wide range of security protections available. However, often these protections are overlooked or are misconfigured, or users are not aware of their importance.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Emphasize the importance of security.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Wi-Fi and other wireless data networks are tempting and often easy targets for attackers to compromise, despite the fact that modern devices have a wide range of security protections available. However, often these protections are overlooked or are misconfigured, or users are not aware of their importance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure WEP is using a strong and secure IV.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Wi-Fi and other wireless data networks are tempting and often easy targets for attackers to compromise, despite the fact that modern devices have a wide range of security protections available. However, often these protections are overlooked or are misconfigured, or users are not aware of their importance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure passive devices are properly shielded.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Wi-Fi and other wireless data networks are tempting and often easy targets for attackers to compromise, despite the fact that modern devices have a wide range of security protections available. However, often these protections are overlooked or are misconfigured, or users are not aware of their importance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure Bluetooth observers do not assume a broadcaster posture.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Wi-Fi and other wireless data networks are tempting and often easy targets for attackers to compromise, despite the fact that modern devices have a wide range of security protections available. However, often these protections are overlooked or are misconfigured, or users are not aware of their importance.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Sana takes public transportation to work. Every time Sana walks by a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sana takes public transportation to work. Every time Sana walks by a particular store she receives an image on her cell phone promoting a product the store is selling. This type of activity is akin to what type of attack?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bluespaming</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Bluejacking is an attack that sends unsolicited messages to Bluetooth-enabled devices. Usually bluejacking involves sending text messages, though images and sounds can also be transmitted.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bluetooth injection</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Bluejacking is an attack that sends unsolicited messages to Bluetooth-enabled devices. Usually bluejacking involves sending text messages, though images and sounds can also be transmitted.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bluesnarfing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Bluejacking is an attack that sends unsolicited messages to Bluetooth-enabled devices. Usually bluejacking involves sending text messages, though images and sounds can also be transmitted.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bluejacking</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Bluejacking is an attack that sends unsolicited messages to Bluetooth-enabled devices. Usually bluejacking involves sending text messages, though images and sounds can also be transmitted.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Tomi owned 34 percent of a business while Jeriko owned 66 percent in a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Tomi owned 34 percent of a business while Jeriko owned 66 percent in a partnership. They had a fallout because Jeriko was engaging in unethical practices. Unfortunately, Jeriko used a wireless connection from his cell phone to acquire business data from Tomi's phone before parting ways. Which of the following best describes this type of attack and/or how it could be prevented? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bluejacking</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Bluesnarfing is an attack that accesses unauthorized information from a wireless device through a Bluetooth connection. In this attack, the attacker copies emails, calendars, contact lists, cell phone pictures, or videos by connecting to the Bluetooth device without the owner's knowledge or permission. One way to mitigate bluesnarfing is by turning off Bluetooth when not needed.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bluesnarfing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Bluesnarfing is an attack that accesses unauthorized information from a wireless device through a Bluetooth connection. In this attack, the attacker copies emails, calendars, contact lists, cell phone pictures, or videos by connecting to the Bluetooth device without the owner's knowledge or permission. One way to mitigate bluesnarfing is by turning off Bluetooth when not needed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >NFC data exfiltration</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Bluesnarfing is an attack that accesses unauthorized information from a wireless device through a Bluetooth connection. In this attack, the attacker copies emails, calendars, contact lists, cell phone pictures, or videos by connecting to the Bluetooth device without the owner's knowledge or permission. One way to mitigate bluesnarfing is by turning off Bluetooth when not needed.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Turning off Bluetooth</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Bluesnarfing is an attack that accesses unauthorized information from a wireless device through a Bluetooth connection. In this attack, the attacker copies emails, calendars, contact lists, cell phone pictures, or videos by connecting to the Bluetooth device without the owner's knowledge or permission. One way to mitigate bluesnarfing is by turning off Bluetooth when not needed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Turning off the RFID radio</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Bluesnarfing is an attack that accesses unauthorized information from a wireless device through a Bluetooth connection. In this attack, the attacker copies emails, calendars, contact lists, cell phone pictures, or videos by connecting to the Bluetooth device without the owner's knowledge or permission. One way to mitigate bluesnarfing is by turning off Bluetooth when not needed.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A warehouse clerk uses a handheld barcode scanner to take inventory. ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A warehouse clerk uses a handheld barcode scanner to take inventory. Periodically, the clerk takes the scanner to a transfer station and downloads the data from the scanner using NFC technology. The scanner and transfer station connection use a pairing configuration so that one device can only transmit and the other can only receive. What is the benefit of this type of connection?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Increases data transfer rates</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">With near field communications (NFC), when devices are configured in pairing, one device can only send while the other can only receive. This helps prevent man-in-the-middle (MITM) attacks; thus, the attacker cannot intercept the NFC communication between devices and forge a fictious response.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Prevents eavesdropping</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">With near field communications (NFC), when devices are configured in pairing, one device can only send while the other can only receive. This helps prevent man-in-the-middle (MITM) attacks; thus, the attacker cannot intercept the NFC communication between devices and forge a fictious response.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Mitigates MITM attacks</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">With near field communications (NFC), when devices are configured in pairing, one device can only send while the other can only receive. This helps prevent man-in-the-middle (MITM) attacks; thus, the attacker cannot intercept the NFC communication between devices and forge a fictious response.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Requires a password</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">With near field communications (NFC), when devices are configured in pairing, one device can only send while the other can only receive. This helps prevent man-in-the-middle (MITM) attacks; thus, the attacker cannot intercept the NFC communication between devices and forge a fictious response.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A store selling athletic shoes tags their assets using RFID technology. A ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A store selling athletic shoes tags their assets using RFID technology. A threat actor goes into a store and engages in a nefarious activity such that athletic shoes listed for $250 ring up at the cash register as only costing $50. What type of attack did the threat actor engage in?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MITM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In radio-frequency identification (RFID) cloning, an attacker can capture data and then use it in a nefarious manner. Thieves using a smartphone can capture and transfer RFID data from one tag to another, resulting in the theft of expensive items.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Fake tags</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In radio-frequency identification (RFID) cloning, an attacker can capture data and then use it in a nefarious manner. Thieves using a smartphone can capture and transfer RFID data from one tag to another, resulting in the theft of expensive items.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RFID cloning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In radio-frequency identification (RFID) cloning, an attacker can capture data and then use it in a nefarious manner. Thieves using a smartphone can capture and transfer RFID data from one tag to another, resulting in the theft of expensive items.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RFID spoofing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In radio-frequency identification (RFID) cloning, an attacker can capture data and then use it in a nefarious manner. Thieves using a smartphone can capture and transfer RFID data from one tag to another, resulting in the theft of expensive items.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Unauthorized tag access</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In radio-frequency identification (RFID) cloning, an attacker can capture data and then use it in a nefarious manner. Thieves using a smartphone can capture and transfer RFID data from one tag to another, resulting in the theft of expensive items.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You are setting up a wireless network for a small office. What type of AP are...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You are setting up a wireless network for a small office. What type of AP are you most likely to install and why?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A residential WLAN gateway because it has a firewall, router, and DHCP server.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For a small office you can use a device that combines multiple features into a single hardware device such as an access point (AP), firewall, router, and dynamic host configuration protocol (DHCP) server. Strictly speaking, these devices are "residential WLAN gateways" as they serve as the entry point from the Internet into the wireless network. They are most commonly known as wireless routers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >An autonomous AP because it has all the intelligence necessary to manage clients.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For a small office you can use a device that combines multiple features into a single hardware device such as an access point (AP), firewall, router, and dynamic host configuration protocol (DHCP) server. Strictly speaking, these devices are "residential WLAN gateways" as they serve as the entry point from the Internet into the wireless network. They are most commonly known as wireless routers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A WLC because it can manage APs remotely and provides room for growth and expansion.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For a small office you can use a device that combines multiple features into a single hardware device such as an access point (AP), firewall, router, and dynamic host configuration protocol (DHCP) server. Strictly speaking, these devices are "residential WLAN gateways" as they serve as the entry point from the Internet into the wireless network. They are most commonly known as wireless routers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A thin AP because it is a lightweight device with little overhead and no unnecessary services.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">For a small office you can use a device that combines multiple features into a single hardware device such as an access point (AP), firewall, router, and dynamic host configuration protocol (DHCP) server. Strictly speaking, these devices are "residential WLAN gateways" as they serve as the entry point from the Internet into the wireless network. They are most commonly known as wireless routers.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[From a network security perspective, which of the following statements best ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">From a network security perspective, which of the following statements best describes the notion of hard edges and blurred edges?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Hard edges include the edge router, walls, and wireless signals.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The introduction of WLANs in enterprises has changed hard edges to blurred edges. Instead of a network hard edge with a single data entry point, a WLAN can contain multiple entry points. The two hard edges include the single or limited number of entry points of a wired network (assuming no wireless network exists) and the walls of the building housing the enterprise. Since RF signals extend beyond the boundaries of the building, the walls cannot be considered as a physical hard edge to keep away attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Blurred edges relate to the blending of wired, wireless, and cellular networks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The introduction of WLANs in enterprises has changed hard edges to blurred edges. Instead of a network hard edge with a single data entry point, a WLAN can contain multiple entry points. The two hard edges include the single or limited number of entry points of a wired network (assuming no wireless network exists) and the walls of the building housing the enterprise. Since RF signals extend beyond the boundaries of the building, the walls cannot be considered as a physical hard edge to keep away attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Blurred edges have multiple entry points into the network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The introduction of WLANs in enterprises has changed hard edges to blurred edges. Instead of a network hard edge with a single data entry point, a WLAN can contain multiple entry points. The two hard edges include the single or limited number of entry points of a wired network (assuming no wireless network exists) and the walls of the building housing the enterprise. Since RF signals extend beyond the boundaries of the building, the walls cannot be considered as a physical hard edge to keep away attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Hard edges are typically made up of two components.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The introduction of WLANs in enterprises has changed hard edges to blurred edges. Instead of a network hard edge with a single data entry point, a WLAN can contain multiple entry points. The two hard edges include the single or limited number of entry points of a wired network (assuming no wireless network exists) and the walls of the building housing the enterprise. Since RF signals extend beyond the boundaries of the building, the walls cannot be considered as a physical hard edge to keep away attackers.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A malicious actor is driving around various parking lots in an industrial ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A malicious actor is driving around various parking lots in an industrial complex searching for wireless signals. He notices one company uses the convention WAP-ABCD.EFGH where ABCD.EFGH vary to designate different wireless networks. The attacker also detects a wireless network called MyWiFi. What is the attacker most likely to think or do first? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ignore the MyWiFi network and continue searching.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The attacker will most likely think someone installed a rogue access point and try to connect to MyWiFi. A successful connection could allow the attacker to bypass many of the network security configurations and expose the network and its users to attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Try to connect to the MyWiFi network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The attacker will most likely think someone installed a rogue access point and try to connect to MyWiFi. A successful connection could allow the attacker to bypass many of the network security configurations and expose the network and its users to attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Think someone installed a rouge AP.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The attacker will most likely think someone installed a rogue access point and try to connect to MyWiFi. A successful connection could allow the attacker to bypass many of the network security configurations and expose the network and its users to attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Think the MyWiFi network will likely connect to a honeynet.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The attacker will most likely think someone installed a rogue access point and try to connect to MyWiFi. A successful connection could allow the attacker to bypass many of the network security configurations and expose the network and its users to attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Try to connect to one of the WAP-ABCD.EFGH networks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The attacker will most likely think someone installed a rogue access point and try to connect to MyWiFi. A successful connection could allow the attacker to bypass many of the network security configurations and expose the network and its users to attacks.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Gazi is sitting at an airport terminal with his laptop. He connects to the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Gazi is sitting at an airport terminal with his laptop. He connects to the wireless network and sends email messages to his contacts to provide updates on his vacation. Within a couple of days, his contacts are receiving a great deal of spam. Which of the following best describes how Gazi's system may have been compromised?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Gazi connected to an evil twin.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An evil twin is an AP that is set up by an attacker. This AP is designed to mimic an authorized AP, so a user's mobile device will unknowingly connect to this evil twin instead. Attackers can then capture the transmissions from users to the evil twin AP.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Operating system patches were missing.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An evil twin is an AP that is set up by an attacker. This AP is designed to mimic an authorized AP, so a user's mobile device will unknowingly connect to this evil twin instead. Attackers can then capture the transmissions from users to the evil twin AP.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The anti-malware software was not up to date.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An evil twin is an AP that is set up by an attacker. This AP is designed to mimic an authorized AP, so a user's mobile device will unknowingly connect to this evil twin instead. Attackers can then capture the transmissions from users to the evil twin AP.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A disassociation attack redirected his computer to a rogue wireless network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An evil twin is an AP that is set up by an attacker. This AP is designed to mimic an authorized AP, so a user's mobile device will unknowingly connect to this evil twin instead. Attackers can then capture the transmissions from users to the evil twin AP.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An attacker sits in a company lobby claiming he is waiting to meet someone ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker sits in a company lobby claiming he is waiting to meet someone who works there but arrived early. In the meantime, the attacker pulls out a laptop and, to his delight, can successfully intercept and read data from a wireless network. Which of the following best describes a potential vulnerability the attacker exploited? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The wireless network was open.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can pick up the RF signal from an open or misconfigured AP and read any confidential wireless transmissions. The attacker may also be able to connect to the wired network through a rogue AP.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Someone may have set up a rogue AP.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can pick up the RF signal from an open or misconfigured AP and read any confidential wireless transmissions. The attacker may also be able to connect to the wired network through a rogue AP.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The AP was not using MAC address filtering.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can pick up the RF signal from an open or misconfigured AP and read any confidential wireless transmissions. The attacker may also be able to connect to the wired network through a rogue AP.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The access point may have been misconfigured.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can pick up the RF signal from an open or misconfigured AP and read any confidential wireless transmissions. The attacker may also be able to connect to the wired network through a rogue AP.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The NAV in the management frames were not encrypted.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can pick up the RF signal from an open or misconfigured AP and read any confidential wireless transmissions. The attacker may also be able to connect to the wired network through a rogue AP.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The attacker successfully modified the duration field values.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can pick up the RF signal from an open or misconfigured AP and read any confidential wireless transmissions. The attacker may also be able to connect to the wired network through a rogue AP.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[If jamming is a successful wireless denial attack, why is it seldom used? ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If jamming is a successful wireless denial attack, why is it seldom used? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It takes too long to set up.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jamming attacks are generally rare because sophisticated and expensive equipment is necessary to flood the RF spectrum with enough interference to impact the network. In addition, because a very powerful transmitter must be used at a relatively close range to execute the attack, it is possible to identify the location of the transmitter and therefore identify the source of the attack.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It requires expensive equipment.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jamming attacks are generally rare because sophisticated and expensive equipment is necessary to flood the RF spectrum with enough interference to impact the network. In addition, because a very powerful transmitter must be used at a relatively close range to execute the attack, it is possible to identify the location of the transmitter and therefore identify the source of the attack.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The source of the attack can easily be identified.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jamming attacks are generally rare because sophisticated and expensive equipment is necessary to flood the RF spectrum with enough interference to impact the network. In addition, because a very powerful transmitter must be used at a relatively close range to execute the attack, it is possible to identify the location of the transmitter and therefore identify the source of the attack.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It requires the source to be shielded from reflected signals.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jamming attacks are generally rare because sophisticated and expensive equipment is necessary to flood the RF spectrum with enough interference to impact the network. In addition, because a very powerful transmitter must be used at a relatively close range to execute the attack, it is possible to identify the location of the transmitter and therefore identify the source of the attack.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It requires above-average proficiency in electromagnetic theory.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jamming attacks are generally rare because sophisticated and expensive equipment is necessary to flood the RF spectrum with enough interference to impact the network. In addition, because a very powerful transmitter must be used at a relatively close range to execute the attack, it is possible to identify the location of the transmitter and therefore identify the source of the attack.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which one of the following standards provides some level of protection ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which one of the following standards provides some level of protection against the fact that there is implicit trust of management frames transmitted across the wireless network?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >802.11a</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The amendment IEEE 802.11w was designed to protect against disassociation attacks, which is possible because of the implicit trust of management frames. However, it only protects specific management frames instead of all management frames. It also requires updates to both the AP and the wireless clients and might interfere with other security devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >802.11ac</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The amendment IEEE 802.11w was designed to protect against disassociation attacks, which is possible because of the implicit trust of management frames. However, it only protects specific management frames instead of all management frames. It also requires updates to both the AP and the wireless clients and might interfere with other security devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >802.11ax</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The amendment IEEE 802.11w was designed to protect against disassociation attacks, which is possible because of the implicit trust of management frames. However, it only protects specific management frames instead of all management frames. It also requires updates to both the AP and the wireless clients and might interfere with other security devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >802.11w</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The amendment IEEE 802.11w was designed to protect against disassociation attacks, which is possible because of the implicit trust of management frames. However, it only protects specific management frames instead of all management frames. It also requires updates to both the AP and the wireless clients and might interfere with other security devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >802.11wx</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The amendment IEEE 802.11w was designed to protect against disassociation attacks, which is possible because of the implicit trust of management frames. However, it only protects specific management frames instead of all management frames. It also requires updates to both the AP and the wireless clients and might interfere with other security devices.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A vocational high school IT security instructor suspects some learners are ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A vocational high school IT security instructor suspects some learners are launching attacks during study hall to prevent others from successfully connecting to the wireless network. What are the suspected learners doing to prevent access?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are continually sending CTS frames.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can create false deauthentication or disassociation management frames that appear to come from another client device, causing the client to disconnect from the AP (called a disassociation attack). Although the client device can send another authentication request to an AP, an attacker can continue to send spoofed frames to sever any reconnections.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are generating strong jamming signals.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can create false deauthentication or disassociation management frames that appear to come from another client device, causing the client to disconnect from the AP (called a disassociation attack). Although the client device can send another authentication request to an AP, an attacker can continue to send spoofed frames to sever any reconnections.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are tampering with the shared secret key.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can create false deauthentication or disassociation management frames that appear to come from another client device, causing the client to disconnect from the AP (called a disassociation attack). Although the client device can send another authentication request to an AP, an attacker can continue to send spoofed frames to sever any reconnections.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are temporarily modifying the initialization vector.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can create false deauthentication or disassociation management frames that appear to come from another client device, causing the client to disconnect from the AP (called a disassociation attack). Although the client device can send another authentication request to an AP, an attacker can continue to send spoofed frames to sever any reconnections.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They are spoofing certain types of management frames.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker can create false deauthentication or disassociation management frames that appear to come from another client device, causing the client to disconnect from the AP (called a disassociation attack). Although the client device can send another authentication request to an AP, an attacker can continue to send spoofed frames to sever any reconnections.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A threat actor is planning on crafting multiple wireless frames with the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A threat actor is planning on crafting multiple wireless frames with the intent of having the receiving stations store a value of 65536 (2 raised to the 16th power) in their NAV field. If successful, what will the effect be?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A successful disassociation attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The attempt will be unsuccessful because the maximum value of the duration field in the RTS frame is 32767 (not 65536). Each receiving station stores that information in its net allocation vector (NAV) field, and no station can transmit if the NAV contains a value other than zero. An attacker can send a frame with the duration field set to an arbitrarily high value (such as 32767), thus preventing other devices from transmitting for lengthy periods of time.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >This will allow the attacker to inject malware.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The attempt will be unsuccessful because the maximum value of the duration field in the RTS frame is 32767 (not 65536). Each receiving station stores that information in its net allocation vector (NAV) field, and no station can transmit if the NAV contains a value other than zero. An attacker can send a frame with the duration field set to an arbitrarily high value (such as 32767), thus preventing other devices from transmitting for lengthy periods of time.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The attempt will be unsuccessful.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The attempt will be unsuccessful because the maximum value of the duration field in the RTS frame is 32767 (not 65536). Each receiving station stores that information in its net allocation vector (NAV) field, and no station can transmit if the NAV contains a value other than zero. An attacker can send a frame with the duration field set to an arbitrarily high value (such as 32767), thus preventing other devices from transmitting for lengthy periods of time.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A successful wireless denial attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The attempt will be unsuccessful because the maximum value of the duration field in the RTS frame is 32767 (not 65536). Each receiving station stores that information in its net allocation vector (NAV) field, and no station can transmit if the NAV contains a value other than zero. An attacker can send a frame with the duration field set to an arbitrarily high value (such as 32767), thus preventing other devices from transmitting for lengthy periods of time.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The attacker will be able to probe TCP port 65536.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The attempt will be unsuccessful because the maximum value of the duration field in the RTS frame is 32767 (not 65536). Each receiving station stores that information in its net allocation vector (NAV) field, and no station can transmit if the NAV contains a value other than zero. An attacker can send a frame with the duration field set to an arbitrarily high value (such as 32767), thus preventing other devices from transmitting for lengthy periods of time.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A consumer is using a wireless router that is three years old. They notice ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A consumer is using a wireless router that is three years old. They notice their Internet speed has been slowly degrading over the last week. Upon investigation, it is discovered their system was set up as a file server from which movies could be downloaded. Which of the following best represents an action that could have prevented this breach?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensured the router was secured and properly configured</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Consumers face several risks from attacks on their wireless networks at home. An unsecured or improperly configured wireless router could result in stolen data, malware injection, reading wireless transmission, or the downloading of harmful content including setting up the computer as a file server.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Used a stronger password to prevent unauthorized access</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Consumers face several risks from attacks on their wireless networks at home. An unsecured or improperly configured wireless router could result in stolen data, malware injection, reading wireless transmission, or the downloading of harmful content including setting up the computer as a file server.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Replaced the router every two years to benefit from the latest security protocols</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Consumers face several risks from attacks on their wireless networks at home. An unsecured or improperly configured wireless router could result in stolen data, malware injection, reading wireless transmission, or the downloading of harmful content including setting up the computer as a file server.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Updated the firmware on the router to ensure all known vulnerabilities have been patched</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Consumers face several risks from attacks on their wireless networks at home. An unsecured or improperly configured wireless router could result in stolen data, malware injection, reading wireless transmission, or the downloading of harmful content including setting up the computer as a file server.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following represents weaknesses in the WEP security protocol? ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following represents weaknesses in the WEP security protocol? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It combines a 24-bit IV with the secret key to generate a random number.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The implementation of WEP creates a detectable pattern for attackers. Since initialization vectors (IVs) are 24-bit numbers, there are only 16,777,216 possible values. An AP transmitting at only 11 Mbps (802.11b) can send and receive 700 packets each second. If a different IV were used for each packet, then the IVs would start repeating in fewer than seven hours. An attacker who captures packets for this length of time can see the duplication and use it to crack the code.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The code could be cracked in less than 7 hours if the router is using 802.11b.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The implementation of WEP creates a detectable pattern for attackers. Since initialization vectors (IVs) are 24-bit numbers, there are only 16,777,216 possible values. An AP transmitting at only 11 Mbps (802.11b) can send and receive 700 packets each second. If a different IV were used for each packet, then the IVs would start repeating in fewer than seven hours. An attacker who captures packets for this length of time can see the duplication and use it to crack the code.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The supported secret key is limited to a length that cannot exceed 40 bits.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The implementation of WEP creates a detectable pattern for attackers. Since initialization vectors (IVs) are 24-bit numbers, there are only 16,777,216 possible values. An AP transmitting at only 11 Mbps (802.11b) can send and receive 700 packets each second. If a different IV were used for each packet, then the IVs would start repeating in fewer than seven hours. An attacker who captures packets for this length of time can see the duplication and use it to crack the code.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The combination of the IV and the default key cannot exceed 64 bits.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The implementation of WEP creates a detectable pattern for attackers. Since initialization vectors (IVs) are 24-bit numbers, there are only 16,777,216 possible values. An AP transmitting at only 11 Mbps (802.11b) can send and receive 700 packets each second. If a different IV were used for each packet, then the IVs would start repeating in fewer than seven hours. An attacker who captures packets for this length of time can see the duplication and use it to crack the code.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Specifying the shared secret key on both devices increases the attack surface.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The implementation of WEP creates a detectable pattern for attackers. Since initialization vectors (IVs) are 24-bit numbers, there are only 16,777,216 possible values. An AP transmitting at only 11 Mbps (802.11b) can send and receive 700 packets each second. If a different IV were used for each packet, then the IVs would start repeating in fewer than seven hours. An attacker who captures packets for this length of time can see the duplication and use it to crack the code.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Preety is trying to connect her Windows 11 laptop to the wireless router at a...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Preety is trying to connect her Windows 11 laptop to the wireless router at a friend's house. After multiple attempts the connection is still not successful. Preety looks at the settings on the wireless router and makes a change. After implementing the change, the connection is successful. What change did Preety most likely make?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Changed the secret key to ensure both match</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft Windows 11 and updated versions of Windows 10 no longer support WEP and will not allow connections to occur between devices running these versions of Windows.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Changed the security protocol from WEP to WPA2</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft Windows 11 and updated versions of Windows 10 no longer support WEP and will not allow connections to occur between devices running these versions of Windows.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Changed the security protocol from WEP2 to WPA2</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft Windows 11 and updated versions of Windows 10 no longer support WEP and will not allow connections to occur between devices running these versions of Windows.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Changed the security protocol from WPA2 to WPA3</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft Windows 11 and updated versions of Windows 10 no longer support WEP and will not allow connections to occur between devices running these versions of Windows.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Enabled the setting to broadcast the network name (SSID)</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft Windows 11 and updated versions of Windows 10 no longer support WEP and will not allow connections to occur between devices running these versions of Windows.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A user starts monitoring network traffic because performance has suddenly ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A user starts monitoring network traffic because performance has suddenly degraded. They check the settings on their wireless router and notice an unauthorized device is connected. What change can the user make to help prevent this from happening again?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Change the secret shared key required to connect to the network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some wireless vendors implement additional security measures for Wi-Fi Protected Setup (WPS), such as limiting the number and frequency of personal identification number (PIN) guesses. However, unless it can be verified that WPS supports these higher levels of security, it is recommended that WPS be disabled through the wireless router's configuration settings.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Change the PIN generated by the WPS engine.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some wireless vendors implement additional security measures for Wi-Fi Protected Setup (WPS), such as limiting the number and frequency of personal identification number (PIN) guesses. However, unless it can be verified that WPS supports these higher levels of security, it is recommended that WPS be disabled through the wireless router's configuration settings.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Disable the ability to generate PINs using WPS.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some wireless vendors implement additional security measures for Wi-Fi Protected Setup (WPS), such as limiting the number and frequency of personal identification number (PIN) guesses. However, unless it can be verified that WPS supports these higher levels of security, it is recommended that WPS be disabled through the wireless router's configuration settings.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Enable IP address and MAC address filtering.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some wireless vendors implement additional security measures for Wi-Fi Protected Setup (WPS), such as limiting the number and frequency of personal identification number (PIN) guesses. However, unless it can be verified that WPS supports these higher levels of security, it is recommended that WPS be disabled through the wireless router's configuration settings.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[What are the risks associated with using the PIN printed on the sticker on ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">What are the risks associated with using the PIN printed on the sticker on some wireless routers (WRs)? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Using the PIN means an attacker can possibly crack it in four hours or less.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">One implementation of WPS uses a PIN printed on a sticker of the wireless router. The user types the PIN into the wireless device and the security configuration automatically occurs. Due to the PIN being broken down into two shorter values, only 11,000 different PINs must be attempted before determining the correct value. If the attacker's computer can generate 46 attempts per minute, the attacker can crack the PIN in less than four hours and connect to the WLAN.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >If the sticker detaches and is lost, a factory reset will lock the user out of the WR.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">One implementation of WPS uses a PIN printed on a sticker of the wireless router. The user types the PIN into the wireless device and the security configuration automatically occurs. Due to the PIN being broken down into two shorter values, only 11,000 different PINs must be attempted before determining the correct value. If the attacker's computer can generate 46 attempts per minute, the attacker can crack the PIN in less than four hours and connect to the WLAN.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The PIN is weak and represents the factory setting password to configure the router.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">One implementation of WPS uses a PIN printed on a sticker of the wireless router. The user types the PIN into the wireless device and the security configuration automatically occurs. Due to the PIN being broken down into two shorter values, only 11,000 different PINs must be attempted before determining the correct value. If the attacker's computer can generate 46 attempts per minute, the attacker can crack the PIN in less than four hours and connect to the WLAN.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >If the user enters the PIN incorrectly, the wireless router will need a factory reset.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">One implementation of WPS uses a PIN printed on a sticker of the wireless router. The user types the PIN into the wireless device and the security configuration automatically occurs. Due to the PIN being broken down into two shorter values, only 11,000 different PINs must be attempted before determining the correct value. If the attacker's computer can generate 46 attempts per minute, the attacker can crack the PIN in less than four hours and connect to the WLAN.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >If a threat actor gains physical access to the device, they will be able to connect.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">One implementation of WPS uses a PIN printed on a sticker of the wireless router. The user types the PIN into the wireless device and the security configuration automatically occurs. Due to the PIN being broken down into two shorter values, only 11,000 different PINs must be attempted before determining the correct value. If the attacker's computer can generate 46 attempts per minute, the attacker can crack the PIN in less than four hours and connect to the WLAN.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[The owner of a small bookkeeping office with two employees wants to control ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The owner of a small bookkeeping office with two employees wants to control access to their wireless network. Which of the following, whether a best practice or not, are you most likely to implement to slightly deter malicious actors who are not well versed in breaching wireless networks? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Layer 3 address filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Since a wireless device can be identified by its MAC address, most wireless AP vendors implement MAC address filtering as the means of access control. A MAC address is entered into software running on the AP to permit or deny access to the network. Although normally the SSID is broadcast so that any device can see it, the broadcast can be restricted so that only those users that know the "secret" SSID in advance would be allowed to access the network. However, the SSID can be easily discovered, so hiding the SSID is not recommended as a security protection but may help serve as a very mild deterrent.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAC address filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Since a wireless device can be identified by its MAC address, most wireless AP vendors implement MAC address filtering as the means of access control. A MAC address is entered into software running on the AP to permit or deny access to the network. Although normally the SSID is broadcast so that any device can see it, the broadcast can be restricted so that only those users that know the "secret" SSID in advance would be allowed to access the network. However, the SSID can be easily discovered, so hiding the SSID is not recommended as a security protection but may help serve as a very mild deterrent.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IP address and MAC address filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Since a wireless device can be identified by its MAC address, most wireless AP vendors implement MAC address filtering as the means of access control. A MAC address is entered into software running on the AP to permit or deny access to the network. Although normally the SSID is broadcast so that any device can see it, the broadcast can be restricted so that only those users that know the "secret" SSID in advance would be allowed to access the network. However, the SSID can be easily discovered, so hiding the SSID is not recommended as a security protection but may help serve as a very mild deterrent.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Disabling the SSID broadcast beacon</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Since a wireless device can be identified by its MAC address, most wireless AP vendors implement MAC address filtering as the means of access control. A MAC address is entered into software running on the AP to permit or deny access to the network. Although normally the SSID is broadcast so that any device can see it, the broadcast can be restricted so that only those users that know the "secret" SSID in advance would be allowed to access the network. However, the SSID can be easily discovered, so hiding the SSID is not recommended as a security protection but may help serve as a very mild deterrent.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You are asked to implement MAC address filtering at a small company. Which of...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You are asked to implement MAC address filtering at a small company. Which of the following represents the way in which you are most likely to apply the requirement?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Specify MAC addresses that are allowed to connect.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MAC address filtering is usually implemented by explicitly specifying the MAC addresses of devices that are allowed to connect instead of preventing because it is not possible to know the MAC addresses of all the devices that are to be excluded.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Specify MAC addresses that are not allowed to connect.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MAC address filtering is usually implemented by explicitly specifying the MAC addresses of devices that are allowed to connect instead of preventing because it is not possible to know the MAC addresses of all the devices that are to be excluded.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Enable dynamic MAC address filtering for automatic discovery.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MAC address filtering is usually implemented by explicitly specifying the MAC addresses of devices that are allowed to connect instead of preventing because it is not possible to know the MAC addresses of all the devices that are to be excluded.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Specify MAC addresses whose values fall within a defined range.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">MAC address filtering is usually implemented by explicitly specifying the MAC addresses of devices that are allowed to connect instead of preventing because it is not possible to know the MAC addresses of all the devices that are to be excluded.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following represents true statements, similarities, or ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following represents true statements, similarities, or differences regarding WEP and WPA? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Although WPA addresses encryption and authentication, it is not considered a secure option.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Wi-Fi Alliance introduced WPA to fit into the existing WEP engine without requiring extensive hardware upgrades or replacements. Although an improvement over previous WEP security technologies, WPA nevertheless has weaknesses and is not considered a secure option.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >WEP is an open security protocol, so it provides neither authentication nor authorization.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Wi-Fi Alliance introduced WPA to fit into the existing WEP engine without requiring extensive hardware upgrades or replacements. Although an improvement over previous WEP security technologies, WPA nevertheless has weaknesses and is not considered a secure option.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >WPA fits into the existing WEP engine without the need for extensive hardware upgrades.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Wi-Fi Alliance introduced WPA to fit into the existing WEP engine without requiring extensive hardware upgrades or replacements. Although an improvement over previous WEP security technologies, WPA nevertheless has weaknesses and is not considered a secure option.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >WEP is not considered secure, but its successor, WPA, is considered a secure option.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Wi-Fi Alliance introduced WPA to fit into the existing WEP engine without requiring extensive hardware upgrades or replacements. Although an improvement over previous WEP security technologies, WPA nevertheless has weaknesses and is not considered a secure option.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >WEP-Enterprise and WPA-Enterprise were intended for organizations using port authentication.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Wi-Fi Alliance introduced WPA to fit into the existing WEP engine without requiring extensive hardware upgrades or replacements. Although an improvement over previous WEP security technologies, WPA nevertheless has weaknesses and is not considered a secure option.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[How does AES-CCMP help secure wireless networks? Select two.]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">How does AES-CCMP help secure wireless networks? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The use of CCM with AES provides data privacy.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The cryptographic wireless protocol for WPA2 is the Counter Mode with Cipher Block Chaining Message Authentication Code Protocol (CCMP) and specifies the use of CCM (a general-purpose cipher mode algorithm providing data privacy) with AES. The Cipher Block Chaining Message Authentication Code (CBC-MAC) component of CCMP provides data integrity and authentication.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The use of CCM with AES provides data integrity.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The cryptographic wireless protocol for WPA2 is the Counter Mode with Cipher Block Chaining Message Authentication Code Protocol (CCMP) and specifies the use of CCM (a general-purpose cipher mode algorithm providing data privacy) with AES. The Cipher Block Chaining Message Authentication Code (CBC-MAC) component of CCMP provides data integrity and authentication.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The CBC-MAC component of CCMP provides data integrity and authentication.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The cryptographic wireless protocol for WPA2 is the Counter Mode with Cipher Block Chaining Message Authentication Code Protocol (CCMP) and specifies the use of CCM (a general-purpose cipher mode algorithm providing data privacy) with AES. The Cipher Block Chaining Message Authentication Code (CBC-MAC) component of CCMP provides data integrity and authentication.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The CBC-MAC component of CCMP provides privacy and authentication.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The cryptographic wireless protocol for WPA2 is the Counter Mode with Cipher Block Chaining Message Authentication Code Protocol (CCMP) and specifies the use of CCM (a general-purpose cipher mode algorithm providing data privacy) with AES. The Cipher Block Chaining Message Authentication Code (CBC-MAC) component of CCMP provides data integrity and authentication.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The use of CCM with AES provides authentication and authorization.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The cryptographic wireless protocol for WPA2 is the Counter Mode with Cipher Block Chaining Message Authentication Code Protocol (CCMP) and specifies the use of CCM (a general-purpose cipher mode algorithm providing data privacy) with AES. The Cipher Block Chaining Message Authentication Code (CBC-MAC) component of CCMP provides data integrity and authentication.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company has adopted the use of the WPA2-Enterprise model for their wireless...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company has adopted the use of the WPA2-Enterprise model for their wireless network. Which of the following accurately describes some of its characteristics? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It uses port security based on the MAC address of the supplicant.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Authentication for the WPA2-Enterprise model uses the IEEE 802.1x standard. It provides security by implementing port-based authentication. It blocks all traffic on a port-by-port basis until the client is authenticated using credentials stored on an authentication server. It also strictly limits access to the device that provides the authentication to prevent attackers from reaching it.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EAP-SSL allows it to use digital certificates for authentication.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Authentication for the WPA2-Enterprise model uses the IEEE 802.1x standard. It provides security by implementing port-based authentication. It blocks all traffic on a port-by-port basis until the client is authenticated using credentials stored on an authentication server. It also strictly limits access to the device that provides the authentication to prevent attackers from reaching it.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It uses port-based authentication to grant access to clients.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Authentication for the WPA2-Enterprise model uses the IEEE 802.1x standard. It provides security by implementing port-based authentication. It blocks all traffic on a port-by-port basis until the client is authenticated using credentials stored on an authentication server. It also strictly limits access to the device that provides the authentication to prevent attackers from reaching it.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It strictly limits access to the authentication server.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Authentication for the WPA2-Enterprise model uses the IEEE 802.1x standard. It provides security by implementing port-based authentication. It blocks all traffic on a port-by-port basis until the client is authenticated using credentials stored on an authentication server. It also strictly limits access to the device that provides the authentication to prevent attackers from reaching it.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It uses a supplicant to send messages between the authenticator and the authentication server.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Authentication for the WPA2-Enterprise model uses the IEEE 802.1x standard. It provides security by implementing port-based authentication. It blocks all traffic on a port-by-port basis until the client is authenticated using credentials stored on an authentication server. It also strictly limits access to the device that provides the authentication to prevent attackers from reaching it.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[The authentication wireless protocols for wireless networks is known as the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The authentication wireless protocols for wireless networks is known as the Extensible Authentication Protocol (EAP). Given this information, which of the following are true statements regarding EAP? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EAP-SSL is used to authenticate users who utilize a browser.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">EAP is a framework for transporting authentication protocols instead of the authentication protocol itself. EAP defines the format of the messages. PEAP is considered a more flexible EAP scheme because it creates an encrypted channel between the client and the authentication server, and the channel then protects the subsequent user authentication exchange.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EAP is a framework for transporting authentication protocols.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">EAP is a framework for transporting authentication protocols instead of the authentication protocol itself. EAP defines the format of the messages. PEAP is considered a more flexible EAP scheme because it creates an encrypted channel between the client and the authentication server, and the channel then protects the subsequent user authentication exchange.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EAP is itself the actual authentication protocol used in wireless networks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">EAP is a framework for transporting authentication protocols instead of the authentication protocol itself. EAP defines the format of the messages. PEAP is considered a more flexible EAP scheme because it creates an encrypted channel between the client and the authentication server, and the channel then protects the subsequent user authentication exchange.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >PEAP is a more flexible EAP scheme because it creates an encrypted channel.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">EAP is a framework for transporting authentication protocols instead of the authentication protocol itself. EAP defines the format of the messages. PEAP is considered a more flexible EAP scheme because it creates an encrypted channel between the client and the authentication server, and the channel then protects the subsequent user authentication exchange.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Zara was hired as a wireless IoT (Internet of Things) engineer at a firm that...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Zara was hired as a wireless IoT (Internet of Things) engineer at a firm that is developing new products. They want to ensure wireless connections and transmissions to and from their IoT devices are secure. Which of the following hardware certification labels is their hardware most likely to comply with?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >WPA2</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">WPA3, as well as WPA2, is officially neither a standard nor a protocol. WPA3 is a hardware certification program that specifies what existing standards a product must support in order to be labeled as "Wi-Fi CERTIFIED WPA3." WPA3 has improved interaction capabilities with IoT devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >WPA3</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">WPA3, as well as WPA2, is officially neither a standard nor a protocol. WPA3 is a hardware certification program that specifies what existing standards a product must support in order to be labeled as "Wi-Fi CERTIFIED WPA3." WPA3 has improved interaction capabilities with IoT devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >OWE</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">WPA3, as well as WPA2, is officially neither a standard nor a protocol. WPA3 is a hardware certification program that specifies what existing standards a product must support in order to be labeled as "Wi-Fi CERTIFIED WPA3." WPA3 has improved interaction capabilities with IoT devices.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SAE</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">WPA3, as well as WPA2, is officially neither a standard nor a protocol. WPA3 is a hardware certification program that specifies what existing standards a product must support in order to be labeled as "Wi-Fi CERTIFIED WPA3." WPA3 has improved interaction capabilities with IoT devices.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Jovanni opens an ice cream and pastry shop with internet access. As you enter...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Jovanni opens an ice cream and pastry shop with internet access. As you enter the establishment, there is a sign that reads, "Wi-Fi Access with Automatic Encryption, no VPN Required." Which of the following best explains how Jovanni can justify posting such a sign?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The wireless router supports WPA3 with EAP.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When using an open or public Wi-Fi network, WPA3 will apply individualized data encryption so that every connection between a client and an AP/wireless router will be encrypted with a unique key. Known as Opportunistic Wireless Encryption (OWE), this can mitigate against MITM attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The wireless router supports WPA3 with SAE.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When using an open or public Wi-Fi network, WPA3 will apply individualized data encryption so that every connection between a client and an AP/wireless router will be encrypted with a unique key. Known as Opportunistic Wireless Encryption (OWE), this can mitigate against MITM attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The wireless router supports WPA3 with PMF.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When using an open or public Wi-Fi network, WPA3 will apply individualized data encryption so that every connection between a client and an AP/wireless router will be encrypted with a unique key. Known as Opportunistic Wireless Encryption (OWE), this can mitigate against MITM attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The wireless router supports WPA3 with OWE.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When using an open or public Wi-Fi network, WPA3 will apply individualized data encryption so that every connection between a client and an AP/wireless router will be encrypted with a unique key. Known as Opportunistic Wireless Encryption (OWE), this can mitigate against MITM attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Jovanni will supply a unique password to every user.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When using an open or public Wi-Fi network, WPA3 will apply individualized data encryption so that every connection between a client and an AP/wireless router will be encrypted with a unique key. Known as Opportunistic Wireless Encryption (OWE), this can mitigate against MITM attacks.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A builder is constructing an edifice for a company. The builder works with ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A builder is constructing an edifice for a company. The builder works with the company's networking team to design and install a wireless network. Which of the following represents considerations the networking team is most likely to factor into the design and implementation process? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Perform a site survey to ensure coverage is adequate.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A site survey helps to visualize the essential details of the wireless network. Upon completing the installation (not before), a Wi-Fi analyzer can provide information such as signal strength, network health, channel bandwidth, channel coverage, data rate, and interference. For security reasons, a minimum amount of wireless signal should "bleed" outside the walls of the building. Overlapping channels should be avoided.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Minimize the wireless signal strength outside of the building.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A site survey helps to visualize the essential details of the wireless network. Upon completing the installation (not before), a Wi-Fi analyzer can provide information such as signal strength, network health, channel bandwidth, channel coverage, data rate, and interference. For security reasons, a minimum amount of wireless signal should "bleed" outside the walls of the building. Overlapping channels should be avoided.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Place APs under a raised floor to help prevent theft and tampering.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A site survey helps to visualize the essential details of the wireless network. Upon completing the installation (not before), a Wi-Fi analyzer can provide information such as signal strength, network health, channel bandwidth, channel coverage, data rate, and interference. For security reasons, a minimum amount of wireless signal should "bleed" outside the walls of the building. Overlapping channels should be avoided.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a Wi-Fi analyzer before starting the installation to ensure proper coverage.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A site survey helps to visualize the essential details of the wireless network. Upon completing the installation (not before), a Wi-Fi analyzer can provide information such as signal strength, network health, channel bandwidth, channel coverage, data rate, and interference. For security reasons, a minimum amount of wireless signal should "bleed" outside the walls of the building. Overlapping channels should be avoided.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Configure overlapping channels to operate on different frequencies to prevent interference.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A site survey helps to visualize the essential details of the wireless network. Upon completing the installation (not before), a Wi-Fi analyzer can provide information such as signal strength, network health, channel bandwidth, channel coverage, data rate, and interference. For security reasons, a minimum amount of wireless signal should "bleed" outside the walls of the building. Overlapping channels should be avoided.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You are walking around a long, rectangular one-story building performing a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You are walking around a long, rectangular one-story building performing a site survey. You observe that too much of the wireless signal is leaking. Which of the following is most likely to mitigate the situation?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Turn the power level down a notch.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security feature on some APs is the ability to adjust the level of power at which the wireless LAN (WLAN) transmits. On devices with that feature, the power can be adjusted so that less of the signal leaves the premises and reaches outsiders.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use antennas with a lower power rating.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security feature on some APs is the ability to adjust the level of power at which the wireless LAN (WLAN) transmits. On devices with that feature, the power can be adjusted so that less of the signal leaves the premises and reaches outsiders.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Reduce the channel width on the access point.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security feature on some APs is the ability to adjust the level of power at which the wireless LAN (WLAN) transmits. On devices with that feature, the power can be adjusted so that less of the signal leaves the premises and reaches outsiders.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Reduce the frequency band on the access point.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security feature on some APs is the ability to adjust the level of power at which the wireless LAN (WLAN) transmits. On devices with that feature, the power can be adjusted so that less of the signal leaves the premises and reaches outsiders.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Your company claims they installed APs between 50 and 60 feet apart. However,...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Your company claims they installed APs between 50 and 60 feet apart. However, as you walk around you notice what appears to be APs that are placed only 25 to 30 feet apart. Which of the following is likely to be the most logical explanation?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The additional APs are connected to an alternate power source for redundancy.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A dedicated probe is designed to exclusively monitor the RF for transmissions. Dedicated probes look much like standard access points. Once a suspicious wireless signal is detected by a wireless probe, the information is analyzed. Any device not on the list of approved APs is considered a rogue AP. The WLAN management system can then instruct the switch to disable the port to which the rogue AP is connected.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Wireless surveillance cameras have been installed between the APs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A dedicated probe is designed to exclusively monitor the RF for transmissions. Dedicated probes look much like standard access points. Once a suspicious wireless signal is detected by a wireless probe, the information is analyzed. Any device not on the list of approved APs is considered a rogue AP. The WLAN management system can then instruct the switch to disable the port to which the rogue AP is connected.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The company installed additional APs for failover purposes.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A dedicated probe is designed to exclusively monitor the RF for transmissions. Dedicated probes look much like standard access points. Once a suspicious wireless signal is detected by a wireless probe, the information is analyzed. Any device not on the list of approved APs is considered a rogue AP. The WLAN management system can then instruct the switch to disable the port to which the rogue AP is connected.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dedicated probes have been installed between the APs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A dedicated probe is designed to exclusively monitor the RF for transmissions. Dedicated probes look much like standard access points. Once a suspicious wireless signal is detected by a wireless probe, the information is analyzed. Any device not on the list of approved APs is considered a rogue AP. The WLAN management system can then instruct the switch to disable the port to which the rogue AP is connected.</div>]]></text></feedback>
+</answer>
+</question>
+</quiz>

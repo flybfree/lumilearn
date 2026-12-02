@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Intro to Cybersecurity/Chapter 12 - Introduction to Cryptography]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Q01 Core service for confidentiality]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which cryptographic service is primarily responsible for confidentiality?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Encryption protects confidentiality by converting readable plaintext into unreadable ciphertext.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Encryption]]></text>
+<feedback format="html"><text><![CDATA[<p>Right. Encryption provides confidentiality.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Hashing]]></text>
+<feedback format="html"><text><![CDATA[<p>Hashing is mainly used for integrity, not confidentiality.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Authentication]]></text>
+<feedback format="html"><text><![CDATA[<p>Authentication verifies identity rather than hiding data.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Padding]]></text>
+<feedback format="html"><text><![CDATA[<p>Padding helps block ciphers process data but is not itself a core service.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q02 Core service for integrity]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which cryptographic technique is most directly associated with verifying data integrity?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Hashing helps detect whether data has been altered by producing a message digest that changes when the input changes.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Hashing]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Hashing is used to verify integrity.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Symmetric encryption]]></text>
+<feedback format="html"><text><![CDATA[<p>Encryption protects confidentiality, but alone it does not guarantee integrity.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Transposition]]></text>
+<feedback format="html"><text><![CDATA[<p>Transposition is a historical cipher concept, not the main integrity mechanism.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Key stretching]]></text>
+<feedback format="html"><text><![CDATA[<p>This is not the primary concept highlighted in the notes for integrity.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q03 Authentication purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In the context of cryptography, what is authentication used for?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Authentication is used to verify identity, helping prove who sent a message or who is attempting access.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To verify identity]]></text>
+<feedback format="html"><text><![CDATA[<p>Right. Authentication confirms who a sender or user is.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To compress files]]></text>
+<feedback format="html"><text><![CDATA[<p>Compression is unrelated to authentication.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To hide network addresses]]></text>
+<feedback format="html"><text><![CDATA[<p>Authentication does not hide addresses.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To increase storage capacity]]></text>
+<feedback format="html"><text><![CDATA[<p>Authentication does not affect storage capacity.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q04 Plaintext and ciphertext]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which statement correctly describes plaintext and ciphertext?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Plaintext is readable original data, while ciphertext is the unreadable encrypted version.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Plaintext is readable data, and ciphertext is encrypted unreadable data.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Plaintext is encrypted data, and ciphertext is compressed data.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Compression is a different concept.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Plaintext is hashed data, and ciphertext is signed data.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Hashing and signing are different operations.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Plaintext and ciphertext are identical except for file size.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Ciphertext is transformed to be unreadable without decryption.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q05 Security depends on key secrecy]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Modern cryptography is based on the idea that security should depend primarily on what?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Modern systems assume the algorithm may be public. Security should depend on keeping the key secret.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The secrecy of the key]]></text>
+<feedback format="html"><text><![CDATA[<p>Right. Key secrecy is the main protection.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Keeping the algorithm hidden]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Modern cryptography assumes algorithms are public.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The speed of the processor]]></text>
+<feedback format="html"><text><![CDATA[<p>Processor speed is not the primary security basis.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The size of the plaintext]]></text>
+<feedback format="html"><text><![CDATA[<p>Plaintext size does not define the security model.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q06 Key strength and work factor]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>How does increasing key size generally affect the work factor of a brute-force attack?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Larger key sizes increase the key space, making brute-force attacks take much more time and effort.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It increases the work factor, making attacks less practical.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It reduces the work factor, making attacks easier.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Larger keys do the opposite.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It removes the need for keys entirely.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Keys remain essential.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It guarantees that encryption can never be broken.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Stronger keys increase difficulty but do not create absolute guarantees.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q07 Substitution cipher concept]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which statement best describes a substitution cipher?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Substitution ciphers replace characters with other characters or symbols rather than rearranging positions.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It replaces characters with other characters or symbols.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. That is substitution.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It rearranges characters without changing them.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That describes transposition.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It hashes data into a fixed-length digest.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That describes hashing.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It splits data into network packets.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is unrelated to substitution ciphers.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q08 Diffusion meaning]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What does diffusion aim to do in a strong cipher?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Diffusion spreads plaintext patterns across the ciphertext so patterns are harder to detect and exploit.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Spread plaintext patterns across ciphertext to resist analysis]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Hide the existence of the encryption key from the system owner]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not the meaning of diffusion.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Ensure each user shares the same secret key]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That concerns key management.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Reduce ciphertext length below plaintext length]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Diffusion does not mean compression.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q09 Stream cipher characteristic]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which characteristic is most associated with stream ciphers?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Stream ciphers encrypt data one bit or byte at a time and are often used where speed and real-time processing are important.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[They encrypt one bit or byte at a time.]]></text>
+<feedback format="html"><text><![CDATA[<p>Right. That is a defining feature of stream ciphers.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They always encrypt 128-bit blocks only.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That describes block-based behavior, not stream ciphers.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They cannot be used for real-time communication.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. They are often used in real-time settings.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They require no key material.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Keys are essential.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q10 Unsafe block cipher mode]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which block cipher mode is considered unsafe for sensitive data because it leaks patterns?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>ECB encrypts each block independently, which can reveal repeating patterns in the plaintext.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[ECB]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. ECB is not appropriate for sensitive data.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[CBC]]></text>
+<feedback format="html"><text><![CDATA[<p>CBC is safer than ECB because it chains blocks.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[CTR]]></text>
+<feedback format="html"><text><![CDATA[<p>CTR is not the mode identified in the notes as leaking patterns.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[GCM]]></text>
+<feedback format="html"><text><![CDATA[<p>GCM provides both encryption and integrity.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q11 Purpose of IVs and nonces]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why are initialization vectors (IVs) and nonces used in encryption?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>IVs and nonces add uniqueness or randomness so that repeated plaintext does not produce identical ciphertext under the same key.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To prevent identical plaintext from producing identical ciphertext]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. This helps resist pattern analysis.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To make decryption impossible without the algorithm name]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Algorithm secrecy is not the goal.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To replace the encryption key permanently]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. IVs and nonces do not replace keys.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To reduce the ciphertext to a fixed hash length]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That confuses encryption with hashing.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q12 XOR reversibility]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why is XOR useful in cryptography?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>XOR is reversible: applying XOR with the same value twice restores the original data.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Applying XOR twice with the same value restores the original data.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. This reversibility makes XOR a useful building block.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[XOR cannot be reversed once applied.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. XOR is reversible under the same operand.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[XOR always produces fixed-length hashes.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. XOR is not itself a hashing function.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[XOR removes the need for keys in stream ciphers.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Stream ciphers still depend on key material.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q13 Padding purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why is padding used with block ciphers?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Padding fills the final block when the data length does not evenly match the block size.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To ensure the final block is full enough for block encryption]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Padding is added when data does not fit perfectly into the last block.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To permanently increase key size]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Padding does not change the key.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To authenticate the sender's identity]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Padding is not an authentication feature.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To salt password hashes]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Salting is used in password hashing, not block padding.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q14 Symmetric encryption definition]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What defines symmetric encryption?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Symmetric encryption uses the same shared secret key for both encryption and decryption.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The same key encrypts and decrypts the data.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A public key encrypts and a private key decrypts.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That describes asymmetric encryption.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It can only be used for hashing passwords.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Hashing is not symmetric encryption.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It does not require key management.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Key management is a major challenge in symmetric systems.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q15 Symmetric encryption advantage]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is a major advantage of symmetric encryption?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Symmetric encryption is fast and efficient, making it well suited for bulk data encryption.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[High performance for encrypting large amounts of data]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. This is why symmetric encryption is common for bulk data.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It eliminates the need for secret keys.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It relies on secret shared keys.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It scales easily to very large user groups with few keys.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Scaling is one of its weaknesses.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It is mainly used to create digital signatures.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Digital signatures are associated with asymmetric cryptography.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q16 Symmetric scaling formula]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>In a symmetric-key system, how many unique shared keys are needed for 6 users to communicate securely in pairs?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>The number of required symmetric keys grows as n(n-1)/2. For 6 users, that equals 15 keys.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[15]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. 6×5÷2 = 15.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[6]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Each pair needs its own key.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[12]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. The formula gives 15.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[21]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not the correct result for 6 users.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q17 Modern symmetric standard]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which symmetric algorithm is identified in the notes as the modern standard?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>AES is the modern standard among the listed symmetric algorithms, while DES, 3DES, and RC4 are legacy or deprecated.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[AES]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. AES is the modern standard.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[DES]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. DES is deprecated.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[RC4]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. RC4 is deprecated.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[3DES]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. 3DES is legacy, not the modern standard.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q18 Asymmetric encryption definition]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is the defining feature of asymmetric encryption?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Asymmetric encryption uses a mathematically related public/private key pair rather than a single shared secret key.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It uses a public key and a private key.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It uses the same shared key for both encryption and decryption.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is symmetric encryption.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It cannot support digital signatures.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It does support digital signatures.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It is faster than symmetric encryption for large files.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It is generally slower.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q19 Public key confidentiality]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>To provide confidentiality with asymmetric encryption, which key should be used to encrypt a message?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>To keep a message confidential, the sender encrypts it with the recipient's public key so only the matching private key can decrypt it.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The recipient's public key]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Only the recipient's private key can then decrypt it.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The sender's private key]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is used for signing, not confidentiality.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The recipient's private key]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. The private key is kept secret and used for decryption.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Any public key available on the internet]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It must be the recipient's public key.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q20 Digital signature process]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which combination correctly describes a digital signature?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>In a digital signature, the sender signs with a private key and the recipient verifies with the sender's public key.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Sender signs with a private key; recipient verifies with the sender's public key.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Sender encrypts with the recipient's private key; recipient decrypts with any public key.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not how signatures work.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Sender signs with a public key; recipient verifies with a private key.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. The direction is reversed.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Sender hashes the file; no key pair is involved.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Hashing alone does not create a digital signature.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q21 Main use of asymmetric encryption]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why do modern systems often use asymmetric encryption together with symmetric encryption?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Asymmetric cryptography is useful for key exchange and signatures, while symmetric cryptography is faster for bulk data encryption.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Asymmetric encryption handles key exchange well, while symmetric encryption handles bulk data efficiently.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. This hybrid approach is common in real systems.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Asymmetric encryption is faster for all large data transfers.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It is generally slower.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Symmetric encryption can create public/private key pairs.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Public/private pairs belong to asymmetric systems.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Using both eliminates the need for integrity checks.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Integrity still needs to be addressed.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q22 Hashing definition]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which statement best describes hashing?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Hashing is a one-way function that produces a fixed-length output used to verify integrity.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It is a one-way function that produces a fixed-length message digest.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It is reversible encryption for confidential storage.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Hashing is not reversible encryption.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It always uses the same secret key for decryption.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That refers to symmetric encryption.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It converts ciphertext directly back to plaintext.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is decryption, not hashing.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q23 Hash property avalanche]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which hash property is shown when a small input change causes a large output difference?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>This is the avalanche effect, an important property that helps hashes reveal tampering.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Avalanche effect]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Even small changes should produce very different hashes.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Perfect forward secrecy]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That concerns session key protection over time.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Nonrepudiation]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is associated with digital signatures.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Key escrow]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is unrelated to this hash property.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q24 Collision concept]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What is a hash collision?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A collision occurs when two different inputs produce the same hash output, weakening trust in integrity checks.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Two different inputs produce the same hash output.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The same input produces different hashes every time.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. A proper hash is deterministic for the same input.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A public key fails to decrypt ciphertext.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is unrelated to collisions.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Padding is added to a short message.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That describes padding, not collisions.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q25 Deprecated hash algorithms]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which pair of hash algorithms is identified as deprecated in the notes?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>MD5 and SHA-1 are deprecated because they no longer provide an adequate level of security for many purposes.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[MD5 and SHA-1]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Both are deprecated.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[SHA-256 and SHA-512]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. These are modern hash choices in the notes.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[HMAC and SHA-256]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. HMAC is not listed as deprecated here.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[AES and RSA]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Those are not hash algorithms.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q26 Salt purpose in password hashing]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Why is salt added before hashing passwords?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Salt makes identical passwords produce different hashes and helps defend against rainbow table attacks.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To prevent identical passwords from producing identical hashes and to resist rainbow tables]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To make passwords easier to decrypt later]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Password hashes are not meant to be decrypted.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To replace the need for a password policy]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Salt does not replace good password practices.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To allow all users with the same password to share one hash]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Salt is specifically used to avoid that.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q27 Data in transit protection]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which of the following best describes protection for data in transit?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Data in transit is protected while moving across networks, commonly using protocols such as TLS and IPSec.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Encrypting network traffic to prevent interception while data moves between systems]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. This is the purpose of protecting data in transit.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Locking a laptop in a cabinet after shutdown]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is physical protection, not transit protection.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Hashing archived files on offline storage only]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That does not describe in-transit protection.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Deleting RAM contents when a program closes]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That is not the main concept of data in transit.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q28 Secure protocol replacement]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which protocol should be used instead of Telnet for secure remote administration?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>SSH is the secure replacement for Telnet because it encrypts administrative sessions.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[SSH]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. SSH encrypts remote administration traffic.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[HTTP]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. HTTP is a web protocol and is not secure remote shell access.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[FTP]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. FTP is not secure remote administration.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[PPTP]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. PPTP is a VPN protocol and is not the recommended Telnet replacement.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q29 Perfect forward secrecy purpose]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>What problem does perfect forward secrecy help solve?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Perfect forward secrecy limits the damage from key theft by ensuring that compromise of one key does not expose past sessions.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Compromise of a long-term key should not expose past session data.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. That is the main purpose of perfect forward secrecy.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It makes passwords unnecessary for all users.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It does not eliminate passwords.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It guarantees that all future sessions can be decrypted publicly.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It does the opposite of that.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It replaces the need for TLS cipher suites.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. It is implemented within secure key exchange choices, not a replacement for cipher suites.</p>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q30 Misconfiguration deprecated algorithms]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A server still allows DES and RC4 in its cipher suites. What is the best corrective action based on the notes?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Allowing deprecated algorithms creates unnecessary weakness. The correct action is to disable them and use stronger modern choices.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Disable DES and RC4 and require stronger modern algorithms such as AES-based options.]]></text>
+<feedback format="html"><text><![CDATA[<p>Correct. Strong cryptography requires secure configuration as well as secure algorithms.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Keep them enabled for compatibility because encryption of any kind is always sufficient.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Weak or deprecated encryption can still be exploitable.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Replace HTTPS with HTTP to reduce overhead.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. That would make the situation much worse.</p>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Use the same IV for every session to simplify management.]]></text>
+<feedback format="html"><text><![CDATA[<p>Incorrect. Reusing IVs can create additional vulnerabilities.</p>]]></text></feedback>
+</answer>
+</question>
+</quiz>

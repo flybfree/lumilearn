@@ -1,0 +1,751 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/2026-Cengage/Mod_09_Infrastructure_Security]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following mitigation principles used to secure information is a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following mitigation principles used to secure information is a true statement? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Comparing the current state of information security with recommended controls is gap analysis.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mitigation principles can be applied to protecting many different areas of information security but can particularly be applied to protecting a network infrastructure. Gap analysis is a comparison of the organization's current state of information security with recommended controls. Configuration enforcement is applying security measures to reduce unnecessary vulnerabilities.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Applying security measures to reduce unnecessary vulnerabilities is configuration enforcement.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mitigation principles can be applied to protecting many different areas of information security but can particularly be applied to protecting a network infrastructure. Gap analysis is a comparison of the organization's current state of information security with recommended controls. Configuration enforcement is applying security measures to reduce unnecessary vulnerabilities.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Keeping multiple instances of an attack surface separate is considered segmentation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mitigation principles can be applied to protecting many different areas of information security but can particularly be applied to protecting a network infrastructure. Gap analysis is a comparison of the organization's current state of information security with recommended controls. Configuration enforcement is applying security measures to reduce unnecessary vulnerabilities.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dividing a network into multiple subnets is achieved through address analysis.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mitigation principles can be applied to protecting many different areas of information security but can particularly be applied to protecting a network infrastructure. Gap analysis is a comparison of the organization's current state of information security with recommended controls. Configuration enforcement is applying security measures to reduce unnecessary vulnerabilities.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Physically locating important devices in secure locations is isolation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mitigation principles can be applied to protecting many different areas of information security but can particularly be applied to protecting a network infrastructure. Gap analysis is a comparison of the organization's current state of information security with recommended controls. Configuration enforcement is applying security measures to reduce unnecessary vulnerabilities.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An associate is hired by a close friend to learn information technology (IT) ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An associate is hired by a close friend to learn information technology (IT) administration skills on the job. The associate finds a 24-port hub in a cabinet and is considering using it in a small network setting for a lab environment that will be accessed using Telnet. If the associate uses the hub, which mitigation principle would be violated?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Segmentation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Early local area networks (LANs) used a hub, which is a standard network device for connecting multiple network devices so that they function as a single network segment. Using a hub would violate the segmentation mitigation principle.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Isolation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Early local area networks (LANs) used a hub, which is a standard network device for connecting multiple network devices so that they function as a single network segment. Using a hub would violate the segmentation mitigation principle.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Device placement</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Early local area networks (LANs) used a hub, which is a standard network device for connecting multiple network devices so that they function as a single network segment. Using a hub would violate the segmentation mitigation principle.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Selection of effective controls</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Early local area networks (LANs) used a hub, which is a standard network device for connecting multiple network devices so that they function as a single network segment. Using a hub would violate the segmentation mitigation principle.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Budgetary constraints are preventing a small company from upgrading their ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Budgetary constraints are preventing a small company from upgrading their faulty wireless access points until the following month. An employee needs to synchronize the password on their company-issued laptop, so they disconnect the Ethernet cable from the desktop computer and plug it into the laptop. However, no connectivity is established with the laptop. What is the most likely reason?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The switch port needs to be enabled.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Switches that support port security can be configured to limit the number of media access control (MAC) addresses that can be learned on ports. Restricting the number of incoming MAC addresses for a port prevents overwhelming the MAC address table. If additional MAC addresses are sent to a switch, the port security feature can be configured to ignore the new MAC addresses, and/or shut it down, while allowing normal traffic from the approved MAC address.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The IP address on the laptop is incorrect.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Switches that support port security can be configured to limit the number of media access control (MAC) addresses that can be learned on ports. Restricting the number of incoming MAC addresses for a port prevents overwhelming the MAC address table. If additional MAC addresses are sent to a switch, the port security feature can be configured to ignore the new MAC addresses, and/or shut it down, while allowing normal traffic from the approved MAC address.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Port mirroring needs to be enabled.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Switches that support port security can be configured to limit the number of media access control (MAC) addresses that can be learned on ports. Restricting the number of incoming MAC addresses for a port prevents overwhelming the MAC address table. If additional MAC addresses are sent to a switch, the port security feature can be configured to ignore the new MAC addresses, and/or shut it down, while allowing normal traffic from the approved MAC address.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The switch port has port security enabled.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Switches that support port security can be configured to limit the number of media access control (MAC) addresses that can be learned on ports. Restricting the number of incoming MAC addresses for a port prevents overwhelming the MAC address table. If additional MAC addresses are sent to a switch, the port security feature can be configured to ignore the new MAC addresses, and/or shut it down, while allowing normal traffic from the approved MAC address.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The DHCP server is currently offline.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Switches that support port security can be configured to limit the number of media access control (MAC) addresses that can be learned on ports. Restricting the number of incoming MAC addresses for a port prevents overwhelming the MAC address table. If additional MAC addresses are sent to a switch, the port security feature can be configured to ignore the new MAC addresses, and/or shut it down, while allowing normal traffic from the approved MAC address.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A router connects networks A, B, and C. A threat actor is successful in ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A router connects networks A, B, and C. A threat actor is successful in breaching the security protocols and breaks into network A. From network A, the threat actor spoofs the source IP address as if it is originating from network C and sends traffic to network B. How can this condition be mitigated?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Enable port security on the router.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You can use an access control list (ACL) on a router to limit devices on the network from performing IP spoofing by applying ACLs that limit the traffic to known valid local Internet Protocol (IP) addresses. You can apply an inbound ACL on the interface connected to network A such that it will only allow incoming packets with source addresses originating from network A.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use an ARP detection appliance.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You can use an access control list (ACL) on a router to limit devices on the network from performing IP spoofing by applying ACLs that limit the traffic to known valid local Internet Protocol (IP) addresses. You can apply an inbound ACL on the interface connected to network A such that it will only allow incoming packets with source addresses originating from network A.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Apply an inbound ACL on the router.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You can use an access control list (ACL) on a router to limit devices on the network from performing IP spoofing by applying ACLs that limit the traffic to known valid local Internet Protocol (IP) addresses. You can apply an inbound ACL on the interface connected to network A such that it will only allow incoming packets with source addresses originating from network A.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Enable layer 4 firewall capabilities on the router.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You can use an access control list (ACL) on a router to limit devices on the network from performing IP spoofing by applying ACLs that limit the traffic to known valid local Internet Protocol (IP) addresses. You can apply an inbound ACL on the interface connected to network A such that it will only allow incoming packets with source addresses originating from network A.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You are responsible for ensuring the company's servers are secure. Which of ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You are responsible for ensuring the company's servers are secure. Which of the following policies should you implement?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Apply patches.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A compromised server may provide threat actors with access to its privileged contents. It could also give an opening for attacks to any of the devices that access the server. Some of the steps in hardening a server include ensuring vulnerabilities are patched, monitoring the server for insight on who and how it is being used, removing software that is not needed, and physically securing the servers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Monitor the server.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A compromised server may provide threat actors with access to its privileged contents. It could also give an opening for attacks to any of the devices that access the server. Some of the steps in hardening a server include ensuring vulnerabilities are patched, monitoring the server for insight on who and how it is being used, removing software that is not needed, and physically securing the servers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Remove unnecessary software.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A compromised server may provide threat actors with access to its privileged contents. It could also give an opening for attacks to any of the devices that access the server. Some of the steps in hardening a server include ensuring vulnerabilities are patched, monitoring the server for insight on who and how it is being used, removing software that is not needed, and physically securing the servers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Physically secure the server.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A compromised server may provide threat actors with access to its privileged contents. It could also give an opening for attacks to any of the devices that access the server. Some of the steps in hardening a server include ensuring vulnerabilities are patched, monitoring the server for insight on who and how it is being used, removing software that is not needed, and physically securing the servers.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >All of these.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A compromised server may provide threat actors with access to its privileged contents. It could also give an opening for attacks to any of the devices that access the server. Some of the steps in hardening a server include ensuring vulnerabilities are patched, monitoring the server for insight on who and how it is being used, removing software that is not needed, and physically securing the servers.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company launched a digital product that is selling so well that their web ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company launched a digital product that is selling so well that their web server is unable to keep up with the requests. They are evaluating the possibility of adding a second web server along with a load balancer. What type of load balancer should they add, and what security benefit can it provide?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Layer 4 load balancer; it can filter traffic to prevent access to malicious websites based on the URL.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Layer 7 load balancers distribute requests based on data found in Application Layer protocols such as HTTP. Layer 4 load balancers act upon data found in the Network and Transport Layer protocols such as Internet Protocol, Transmission Control Protocol, File Transfer Protocol, and User Datagram Protocol. Because load balancers are generally located between routers and servers, they can detect and stop attacks directed at a server (Layer 4 load balancer) or application (Layer 7 load balancer).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Layer 7 load balancer; it can detect and prevent protocol attacks directed at the server.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Layer 7 load balancers distribute requests based on data found in Application Layer protocols such as HTTP. Layer 4 load balancers act upon data found in the Network and Transport Layer protocols such as Internet Protocol, Transmission Control Protocol, File Transfer Protocol, and User Datagram Protocol. Because load balancers are generally located between routers and servers, they can detect and stop attacks directed at a server (Layer 4 load balancer) or application (Layer 7 load balancer).</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Layer 7 load balancer; it can detect and stop attacks directed at an application.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Layer 7 load balancers distribute requests based on data found in Application Layer protocols such as HTTP. Layer 4 load balancers act upon data found in the Network and Transport Layer protocols such as Internet Protocol, Transmission Control Protocol, File Transfer Protocol, and User Datagram Protocol. Because load balancers are generally located between routers and servers, they can detect and stop attacks directed at a server (Layer 4 load balancer) or application (Layer 7 load balancer).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Layer 4 load balancer; it can hide HTTP error pages or remove server headers from HTTP responses.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Layer 7 load balancers distribute requests based on data found in Application Layer protocols such as HTTP. Layer 4 load balancers act upon data found in the Network and Transport Layer protocols such as Internet Protocol, Transmission Control Protocol, File Transfer Protocol, and User Datagram Protocol. Because load balancers are generally located between routers and servers, they can detect and stop attacks directed at a server (Layer 4 load balancer) or application (Layer 7 load balancer).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Gino needs to procure a networking appliance that will filter traffic to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Gino needs to procure a networking appliance that will filter traffic to permit or deny certain packets. At the very least, Gino should buy a firewall that is capable of filtering traffic based on which of the following parameters? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Protocol</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A firewall is designed to limit the spread of malware. A firewall functions by using bidirectional inspection of examining both incoming and outgoing network packets. It allows approved packets to pass through the firewall to their destination. A rule-based firewall takes action (accept or deny packets) based on specific criteria (rules). Firewall rule parameters can include the protocol, IP address, and port number.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IP address</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A firewall is designed to limit the spread of malware. A firewall functions by using bidirectional inspection of examining both incoming and outgoing network packets. It allows approved packets to pass through the firewall to their destination. A rule-based firewall takes action (accept or deny packets) based on specific criteria (rules). Firewall rule parameters can include the protocol, IP address, and port number.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAC address</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A firewall is designed to limit the spread of malware. A firewall functions by using bidirectional inspection of examining both incoming and outgoing network packets. It allows approved packets to pass through the firewall to their destination. A rule-based firewall takes action (accept or deny packets) based on specific criteria (rules). Firewall rule parameters can include the protocol, IP address, and port number.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Port number</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A firewall is designed to limit the spread of malware. A firewall functions by using bidirectional inspection of examining both incoming and outgoing network packets. It allows approved packets to pass through the firewall to their destination. A rule-based firewall takes action (accept or deny packets) based on specific criteria (rules). Firewall rule parameters can include the protocol, IP address, and port number.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Specific user-defined bit patterns</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A firewall is designed to limit the spread of malware. A firewall functions by using bidirectional inspection of examining both incoming and outgoing network packets. It allows approved packets to pass through the firewall to their destination. A rule-based firewall takes action (accept or deny packets) based on specific criteria (rules). Firewall rule parameters can include the protocol, IP address, and port number.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Heba configures a firewall rule to prevent traffic from Network A. However, ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Heba configures a firewall rule to prevent traffic from Network A. However, some network services from Network A should be permitted but because of their source IP address they will be blocked by default. What type of firewall rule action should Heba apply?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Allow</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Force Allow action will forcibly permit traffic that would normally be denied by other rules. This type of action is useful, for example, when essential network services should be allowed to communicate.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Force Apply</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Force Allow action will forcibly permit traffic that would normally be denied by other rules. This type of action is useful, for example, when essential network services should be allowed to communicate.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Force Permit</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Force Allow action will forcibly permit traffic that would normally be denied by other rules. This type of action is useful, for example, when essential network services should be allowed to communicate.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Force Allow</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Force Allow action will forcibly permit traffic that would normally be denied by other rules. This type of action is useful, for example, when essential network services should be allowed to communicate.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Force Bypass</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Force Allow action will forcibly permit traffic that would normally be denied by other rules. This type of action is useful, for example, when essential network services should be allowed to communicate.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bypass</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Force Allow action will forcibly permit traffic that would normally be denied by other rules. This type of action is useful, for example, when essential network services should be allowed to communicate.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Permit</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Force Allow action will forcibly permit traffic that would normally be denied by other rules. This type of action is useful, for example, when essential network services should be allowed to communicate.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A network administrator specifies a statement that reads "Deny management ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A network administrator specifies a statement that reads "Deny management traffic from untrusted networks to Network B." What type of firewall is the network administrator most likely configuring?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A WAF</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A policy-based firewall is more flexible than a rule-based firewall. This type of firewall allows for more generic statements to be used instead of specific rules. For example, the policy statement "Allow management traffic from trusted networks" could translate into specific rules that allow a connection from devices in Network A to the remote desktop service on devices in Network B.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A NGFW</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A policy-based firewall is more flexible than a rule-based firewall. This type of firewall allows for more generic statements to be used instead of specific rules. For example, the policy statement "Allow management traffic from trusted networks" could translate into specific rules that allow a connection from devices in Network A to the remote desktop service on devices in Network B.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A Layer 7 firewall</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A policy-based firewall is more flexible than a rule-based firewall. This type of firewall allows for more generic statements to be used instead of specific rules. For example, the policy statement "Allow management traffic from trusted networks" could translate into specific rules that allow a connection from devices in Network A to the remote desktop service on devices in Network B.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A rule-based firewall</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A policy-based firewall is more flexible than a rule-based firewall. This type of firewall allows for more generic statements to be used instead of specific rules. For example, the policy statement "Allow management traffic from trusted networks" could translate into specific rules that allow a connection from devices in Network A to the remote desktop service on devices in Network B.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A policy-based firewall</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A policy-based firewall is more flexible than a rule-based firewall. This type of firewall allows for more generic statements to be used instead of specific rules. For example, the policy statement "Allow management traffic from trusted networks" could translate into specific rules that allow a connection from devices in Network A to the remote desktop service on devices in Network B.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A content-filtering firewall</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A policy-based firewall is more flexible than a rule-based firewall. This type of firewall allows for more generic statements to be used instead of specific rules. For example, the policy statement "Allow management traffic from trusted networks" could translate into specific rules that allow a connection from devices in Network A to the remote desktop service on devices in Network B.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements are true regarding software firewalls ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements are true regarding software firewalls versus hardware firewalls? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A hardware firewall provides less of a target for attackers.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A software firewall runs as a program or service on a device, such as a computer or router. Hardware firewalls are specialized separate devices that inspect traffic. Because they are specialized devices, hardware firewalls tend to have more features but are more expensive and can require more effort to configure and manage. Although hardware firewalls also have underlying software, typically that footprint is smaller (or specialized), so it provides less of a target for attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A hardware firewall is more expensive than a software firewall.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A software firewall runs as a program or service on a device, such as a computer or router. Hardware firewalls are specialized separate devices that inspect traffic. Because they are specialized devices, hardware firewalls tend to have more features but are more expensive and can require more effort to configure and manage. Although hardware firewalls also have underlying software, typically that footprint is smaller (or specialized), so it provides less of a target for attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A software firewall is implemented virtually within a hardware firewall.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A software firewall runs as a program or service on a device, such as a computer or router. Hardware firewalls are specialized separate devices that inspect traffic. Because they are specialized devices, hardware firewalls tend to have more features but are more expensive and can require more effort to configure and manage. Although hardware firewalls also have underlying software, typically that footprint is smaller (or specialized), so it provides less of a target for attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A software firewall requires more effort to configure because it has more features.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A software firewall runs as a program or service on a device, such as a computer or router. Hardware firewalls are specialized separate devices that inspect traffic. Because they are specialized devices, hardware firewalls tend to have more features but are more expensive and can require more effort to configure and manage. Although hardware firewalls also have underlying software, typically that footprint is smaller (or specialized), so it provides less of a target for attackers.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A software firewall runs on a computer whereas a hardware firewall runs on a router.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A software firewall runs as a program or service on a device, such as a computer or router. Hardware firewalls are specialized separate devices that inspect traffic. Because they are specialized devices, hardware firewalls tend to have more features but are more expensive and can require more effort to configure and manage. Although hardware firewalls also have underlying software, typically that footprint is smaller (or specialized), so it provides less of a target for attackers.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A junior technician configures a firewall. The network administrator then ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A junior technician configures a firewall. The network administrator then runs tests and analyzes the traffic to verify the firewall was configured as expected. The network administrator notices that the only traffic allowed to enter the internal network is return traffic that was requested from an internal source. Which of the following best describes this type of packet filtering?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Active packet filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A stateful packet-filtering firewall keeps a record of the state of a connection between an internal endpoint and an external device. It would not let the packet pass if that internal endpoint did not first request it, such as information from an external web server. A stateful packet-filtering firewall is called a Layer 4 firewall because it can allow or deny traffic based on the state of the session.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dynamic packet filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A stateful packet-filtering firewall keeps a record of the state of a connection between an internal endpoint and an external device. It would not let the packet pass if that internal endpoint did not first request it, such as information from an external web server. A stateful packet-filtering firewall is called a Layer 4 firewall because it can allow or deny traffic based on the state of the session.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >One-way packet filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A stateful packet-filtering firewall keeps a record of the state of a connection between an internal endpoint and an external device. It would not let the packet pass if that internal endpoint did not first request it, such as information from an external web server. A stateful packet-filtering firewall is called a Layer 4 firewall because it can allow or deny traffic based on the state of the session.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Two-way packet filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A stateful packet-filtering firewall keeps a record of the state of a connection between an internal endpoint and an external device. It would not let the packet pass if that internal endpoint did not first request it, such as information from an external web server. A stateful packet-filtering firewall is called a Layer 4 firewall because it can allow or deny traffic based on the state of the session.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Stateless packet filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A stateful packet-filtering firewall keeps a record of the state of a connection between an internal endpoint and an external device. It would not let the packet pass if that internal endpoint did not first request it, such as information from an external web server. A stateful packet-filtering firewall is called a Layer 4 firewall because it can allow or deny traffic based on the state of the session.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Stateful packet filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A stateful packet-filtering firewall keeps a record of the state of a connection between an internal endpoint and an external device. It would not let the packet pass if that internal endpoint did not first request it, such as information from an external web server. A stateful packet-filtering firewall is called a Layer 4 firewall because it can allow or deny traffic based on the state of the session.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ACL packet filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A stateful packet-filtering firewall keeps a record of the state of a connection between an internal endpoint and an external device. It would not let the packet pass if that internal endpoint did not first request it, such as information from an external web server. A stateful packet-filtering firewall is called a Layer 4 firewall because it can allow or deny traffic based on the state of the session.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[The security team of a large company is debating the type of security devices...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The security team of a large company is debating the type of security devices they should deploy. They have a limited budget and cannot buy all the devices stipulated by the requirements of the individual attendees. If they agree on one device capable of performing several security functions, what type of device are they most likely to deploy?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >WAF</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unified threat management (UTM) is a device that combines several security functions. These include packet filtering, antispam, antiphishing, antispyware, encryption, intrusion protection, and web filtering.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >UTM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unified threat management (UTM) is a device that combines several security functions. These include packet filtering, antispam, antiphishing, antispyware, encryption, intrusion protection, and web filtering.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IPS</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unified threat management (UTM) is a device that combines several security functions. These include packet filtering, antispam, antiphishing, antispyware, encryption, intrusion protection, and web filtering.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Proxy Server</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unified threat management (UTM) is a device that combines several security functions. These include packet filtering, antispam, antiphishing, antispyware, encryption, intrusion protection, and web filtering.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Protocol filtering firewall</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Unified threat management (UTM) is a device that combines several security functions. These include packet filtering, antispam, antiphishing, antispyware, encryption, intrusion protection, and web filtering.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company is growing and now has 200 procurement agents who buy a wide ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company is growing and now has 200 procurement agents who buy a wide variety of products on behalf of many large corporations. They often access a series of approved vendor websites, but access speeds seem to be deteriorating with every new agent they hire. Which of the following can they implement to help improve performance and security?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Secure load-balancing technology for the local network</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A forward proxy server is a computer that intercepts user requests from the internal secure network and then processes the requests on behalf of the user. Benefits include increased speed because it can cache material, and requests can be served from the cache instead of retrieving the webpage through the Internet. In addition, a proxy server can protect clients from malicious sites by denying the request and can also hide the IP address of client systems inside the secure network.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A web application firewall</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A forward proxy server is a computer that intercepts user requests from the internal secure network and then processes the requests on behalf of the user. Benefits include increased speed because it can cache material, and requests can be served from the cache instead of retrieving the webpage through the Internet. In addition, a proxy server can protect clients from malicious sites by denying the request and can also hide the IP address of client systems inside the secure network.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A reverse proxy server</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A forward proxy server is a computer that intercepts user requests from the internal secure network and then processes the requests on behalf of the user. Benefits include increased speed because it can cache material, and requests can be served from the cache instead of retrieving the webpage through the Internet. In addition, a proxy server can protect clients from malicious sites by denying the request and can also hide the IP address of client systems inside the secure network.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A forward proxy server</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A forward proxy server is a computer that intercepts user requests from the internal secure network and then processes the requests on behalf of the user. Benefits include increased speed because it can cache material, and requests can be served from the cache instead of retrieving the webpage through the Internet. In addition, a proxy server can protect clients from malicious sites by denying the request and can also hide the IP address of client systems inside the secure network.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security company deliberately creates an Internet-facing network containing...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security company deliberately creates an Internet-facing network containing some servers with a few vulnerabilities. Why would the company do this?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To determine if the attacker activities are of the low-interaction or high-interaction variety.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A honeynet could be used to invite attacks so that the attacker's methods can be studied. The information garnered can be used to increase network security. A honeynet typically contains one or more honeypots.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To test whether threat actors can use it as a vector to access the internal secure network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A honeynet could be used to invite attacks so that the attacker's methods can be studied. The information garnered can be used to increase network security. A honeynet typically contains one or more honeypots.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To track and record the number of successful versus failed login attempts.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A honeynet could be used to invite attacks so that the attacker's methods can be studied. The information garnered can be used to increase network security. A honeynet typically contains one or more honeypots.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To study the methods used by attackers.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A honeynet could be used to invite attacks so that the attacker's methods can be studied. The information garnered can be used to increase network security. A honeynet typically contains one or more honeypots.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To make the internal network invisible.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A honeynet could be used to invite attacks so that the attacker's methods can be studied. The information garnered can be used to increase network security. A honeynet typically contains one or more honeypots.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A cyberthreat agency concludes traffic is being sent to an attacker's server ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A cyberthreat agency concludes traffic is being sent to an attacker's server based on the characteristics of the traffic. They notify the authorities who then orchestrate a plan to redirect the traffic away from the attacker's server for further analysis. Which of the following most likely represents the strategy the authorities implemented to redirect traffic?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Lure</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A sinkhole is a "bit bucket" used to redirect traffic away from its intended destination. It can be used by law enforcement to stop an ongoing attack by steering traffic away from the attacker's server to the sinkhole. The sinkhole can save captured packets for further examination in an attempt to identify the threat actors.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Sinkhole</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A sinkhole is a "bit bucket" used to redirect traffic away from its intended destination. It can be used by law enforcement to stop an ongoing attack by steering traffic away from the attacker's server to the sinkhole. The sinkhole can save captured packets for further examination in an attempt to identify the threat actors.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Honeynet</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A sinkhole is a "bit bucket" used to redirect traffic away from its intended destination. It can be used by law enforcement to stop an ongoing attack by steering traffic away from the attacker's server to the sinkhole. The sinkhole can save captured packets for further examination in an attempt to identify the threat actors.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Deflection</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A sinkhole is a "bit bucket" used to redirect traffic away from its intended destination. It can be used by law enforcement to stop an ongoing attack by steering traffic away from the attacker's server to the sinkhole. The sinkhole can save captured packets for further examination in an attempt to identify the threat actors.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Disruption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A sinkhole is a "bit bucket" used to redirect traffic away from its intended destination. It can be used by law enforcement to stop an ongoing attack by steering traffic away from the attacker's server to the sinkhole. The sinkhole can save captured packets for further examination in an attempt to identify the threat actors.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Karim is promoted and told he is being given permission to access a secure ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Karim is promoted and told he is being given permission to access a secure server. However, as soon he attempts to log in, the host-based IPS on the server issues an alert and prevents him from logging in. Why did the IPS deny access?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The IPS was connected incorrectly; it should have been connected to a port on the switch.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An intrusion prevention system (IPS) attempts to automatically block the attack as it occurs. It also looks for trends or new attacks for which there is no existing signature. To identify attacks, an IPS may analyze user behavior analytics, which uses the normal processes and actions as the standard. This technique continuously analyzes the behavior of processes and programs on a system to determine if there is a nefarious action.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >When analyzing the traffic, the IPS compared it against the signatures and found a match.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An intrusion prevention system (IPS) attempts to automatically block the attack as it occurs. It also looks for trends or new attacks for which there is no existing signature. To identify attacks, an IPS may analyze user behavior analytics, which uses the normal processes and actions as the standard. This technique continuously analyzes the behavior of processes and programs on a system to determine if there is a nefarious action.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because Karim logging into the secure server is not an activity regularly seen on the network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An intrusion prevention system (IPS) attempts to automatically block the attack as it occurs. It also looks for trends or new attacks for which there is no existing signature. To identify attacks, an IPS may analyze user behavior analytics, which uses the normal processes and actions as the standard. This technique continuously analyzes the behavior of processes and programs on a system to determine if there is a nefarious action.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The signature file on the IDS needs to be updated to indicate Karim can now access the server.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An intrusion prevention system (IPS) attempts to automatically block the attack as it occurs. It also looks for trends or new attacks for which there is no existing signature. To identify attacks, an IPS may analyze user behavior analytics, which uses the normal processes and actions as the standard. This technique continuously analyzes the behavior of processes and programs on a system to determine if there is a nefarious action.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Lakia needs to implement a web filtering solution that will also filter ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Lakia needs to implement a web filtering solution that will also filter traffic from remote users. Which of the following options is Lakia most likely to implement?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Centralized proxy scanning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cloud scanning is a cloud-based solution through which all requests are channeled. By using cloud scanning, the engine can also filter traffic from remote users who are not located on the premises.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Agent-based scanning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cloud scanning is a cloud-based solution through which all requests are channeled. By using cloud scanning, the engine can also filter traffic from remote users who are not located on the premises.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Browser scanning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cloud scanning is a cloud-based solution through which all requests are channeled. By using cloud scanning, the engine can also filter traffic from remote users who are not located on the premises.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Cloud scanning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cloud scanning is a cloud-based solution through which all requests are channeled. By using cloud scanning, the engine can also filter traffic from remote users who are not located on the premises.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Mosa owns a small business. One of his employees spends at least 4 hours a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Mosa owns a small business. One of his employees spends at least 4 hours a day searching for wholesale products to sell in the store and through the website. In the short term, Mosa wants to implement a quick, inexpensive, and easy-to-install solution to help filter and block potentially suspicious websites. What would you recommend?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Centralized proxy scanning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Browser scanning can be realized with a web filter added to a web browser in the form of browser extensions or add-ons. Although filters are easy to implement, they are considered a lightweight solution not robust enough for use in an enterprise environment.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Browser scanning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Browser scanning can be realized with a web filter added to a web browser in the form of browser extensions or add-ons. Although filters are easy to implement, they are considered a lightweight solution not robust enough for use in an enterprise environment.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Web application firewall</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Browser scanning can be realized with a web filter added to a web browser in the form of browser extensions or add-ons. Although filters are easy to implement, they are considered a lightweight solution not robust enough for use in an enterprise environment.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Web security server</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Browser scanning can be realized with a web filter added to a web browser in the form of browser extensions or add-ons. Although filters are easy to implement, they are considered a lightweight solution not robust enough for use in an enterprise environment.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Agent-based scanning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Browser scanning can be realized with a web filter added to a web browser in the form of browser extensions or add-ons. Although filters are easy to implement, they are considered a lightweight solution not robust enough for use in an enterprise environment.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company implements a web filtering solution. However, they notice that some...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company implements a web filtering solution. However, they notice that some websites contain suspicious pages that are not being blocked. As a result, they adopt a solution that blocks all the pages for a given website. What solution did the company most likely implement?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Web application firewall</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">DNS filtering blocks entire domains. This means that DNS filtering is able to block all the webpages of an entire domain, even though each page has a different URL.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Web security server</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">DNS filtering blocks entire domains. This means that DNS filtering is able to block all the webpages of an entire domain, even though each page has a different URL.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DNS filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">DNS filtering blocks entire domains. This means that DNS filtering is able to block all the webpages of an entire domain, even though each page has a different URL.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >URL scanning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">DNS filtering blocks entire domains. This means that DNS filtering is able to block all the webpages of an entire domain, even though each page has a different URL.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Website filtering</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">DNS filtering blocks entire domains. This means that DNS filtering is able to block all the webpages of an entire domain, even though each page has a different URL.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company decided to remove their FIM installation for reasons that could be ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company decided to remove their FIM installation for reasons that could be justified and opted to deploy an alternative solution. Which of the following represents the most likely reason why they removed their FIM installation?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They wanted a system capable of monitoring both authorized and unauthorized changes to files.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A problem with file integrity monitors (FIMs) is the high volume of noise, or too much unhelpful information. Files may change frequently for many different benign reasons with limited insight into whether a change poses a security risk. While file integrity monitors can be beneficial, they need to provide sufficient insight so that proper actions can be taken.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The logs generated were too generic without providing detailed and specific information.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A problem with file integrity monitors (FIMs) is the high volume of noise, or too much unhelpful information. Files may change frequently for many different benign reasons with limited insight into whether a change poses a security risk. While file integrity monitors can be beneficial, they need to provide sufficient insight so that proper actions can be taken.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It was not effective at identifying critical changes to files.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A problem with file integrity monitors (FIMs) is the high volume of noise, or too much unhelpful information. Files may change frequently for many different benign reasons with limited insight into whether a change poses a security risk. While file integrity monitors can be beneficial, they need to provide sufficient insight so that proper actions can be taken.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The system was generating more information than could be effectively analyzed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A problem with file integrity monitors (FIMs) is the high volume of noise, or too much unhelpful information. Files may change frequently for many different benign reasons with limited insight into whether a change poses a security risk. While file integrity monitors can be beneficial, they need to provide sufficient insight so that proper actions can be taken.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following are true statements regarding the differences or ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following are true statements regarding the differences or similarities between EDR and XDR? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >XDR tools aggregate data from endpoints, network appliances, and cloud repositories.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Extended detection and response (EDR/XDR) collect and correlates data across various network appliances, including servers, email systems, cloud repositories, and endpoints. By combining data from multiple sources, XDR gives a higher level of visibility and context to incidences, thus reducing false positives while revealing advanced threats.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EDR tools aggregate data from endpoints, network devices, servers, and email systems.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Extended detection and response (EDR/XDR) collect and correlates data across various network appliances, including servers, email systems, cloud repositories, and endpoints. By combining data from multiple sources, XDR gives a higher level of visibility and context to incidences, thus reducing false positives while revealing advanced threats.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EDR uses a cloud-based analysis engine whereas XDR uses a local server as the analysis engine.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Extended detection and response (EDR/XDR) collect and correlates data across various network appliances, including servers, email systems, cloud repositories, and endpoints. By combining data from multiple sources, XDR gives a higher level of visibility and context to incidences, thus reducing false positives while revealing advanced threats.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EDR is more robust and provides greater protection than XDR.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Extended detection and response (EDR/XDR) collect and correlates data across various network appliances, including servers, email systems, cloud repositories, and endpoints. By combining data from multiple sources, XDR gives a higher level of visibility and context to incidences, thus reducing false positives while revealing advanced threats.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >XDR gives a higher level of visibility and context to incidences.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Extended detection and response (EDR/XDR) collect and correlates data across various network appliances, including servers, email systems, cloud repositories, and endpoints. By combining data from multiple sources, XDR gives a higher level of visibility and context to incidences, thus reducing false positives while revealing advanced threats.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which one of the two-part answers best completes the statement?Security ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which one of the two-part answers best completes the statement?<br /><br />Security appliances and software are __________ while a secure infrastructure design is __________.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >reactive; proactive</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">While appliances and software can block isolated malicious attempts to enter the network, a secure design creates a foundation of a secure network. In other words, security appliances and software are reactive while a secure design is considered proactive.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >soft targets; more difficult to breach</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">While appliances and software can block isolated malicious attempts to enter the network, a secure design creates a foundation of a secure network. In other words, security appliances and software are reactive while a secure design is considered proactive.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >physical implementations; best implemented virtually</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">While appliances and software can block isolated malicious attempts to enter the network, a secure design creates a foundation of a secure network. In other words, security appliances and software are reactive while a secure design is considered proactive.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >flexible and dynamic; rigid and static</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">While appliances and software can block isolated malicious attempts to enter the network, a secure design creates a foundation of a secure network. In other words, security appliances and software are reactive while a secure design is considered proactive.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >easily protected; more difficult to protect</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">While appliances and software can block isolated malicious attempts to enter the network, a secure design creates a foundation of a secure network. In other words, security appliances and software are reactive while a secure design is considered proactive.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You are asked to design a network for a medium-sized company with three tiers...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You are asked to design a network for a medium-sized company with three tiers of security requirements for the IT staff. Which of the following statements are you most likely to agree with?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Keep all servers (web, database, file, backup, departmental, etc.) in a secure dedicated network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Note the scenario references three tiers of security for the IT staff, not necessarily for the network. Physical segmentation has a fixed topology in the architecture. This requirement is not stipulated in the scenario. Logical segmentation creates subnets via "virtual networks" or through network addressing schemes. Logical segmentation is more flexible as it requires no wiring or physical movement of network appliances to create the subnet, and automated provisioning can simplify the configuration of the smaller networks. Most networks use logical segmentation in some capacity or another, especially if users are scattered.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Where applicable, use automated provisioning to simplify the configuration of networks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Note the scenario references three tiers of security for the IT staff, not necessarily for the network. Physical segmentation has a fixed topology in the architecture. This requirement is not stipulated in the scenario. Logical segmentation creates subnets via "virtual networks" or through network addressing schemes. Logical segmentation is more flexible as it requires no wiring or physical movement of network appliances to create the subnet, and automated provisioning can simplify the configuration of the smaller networks. Most networks use logical segmentation in some capacity or another, especially if users are scattered.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Do not use logical segmentation, especially if users are scattered.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Note the scenario references three tiers of security for the IT staff, not necessarily for the network. Physical segmentation has a fixed topology in the architecture. This requirement is not stipulated in the scenario. Logical segmentation creates subnets via "virtual networks" or through network addressing schemes. Logical segmentation is more flexible as it requires no wiring or physical movement of network appliances to create the subnet, and automated provisioning can simplify the configuration of the smaller networks. Most networks use logical segmentation in some capacity or another, especially if users are scattered.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Physically isolate all three networks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Note the scenario references three tiers of security for the IT staff, not necessarily for the network. Physical segmentation has a fixed topology in the architecture. This requirement is not stipulated in the scenario. Logical segmentation creates subnets via "virtual networks" or through network addressing schemes. Logical segmentation is more flexible as it requires no wiring or physical movement of network appliances to create the subnet, and automated provisioning can simplify the configuration of the smaller networks. Most networks use logical segmentation in some capacity or another, especially if users are scattered.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Two switches, S1 and S2, are connected to each other. To realize segmentation...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Two switches, S1 and S2, are connected to each other. To realize segmentation and greater security, each switch has three VLANs configured (students, faculty, and IT). When a faculty endpoint connected to S1 communicates with a faculty endpoint connected to S2, how does S2 know the message belongs to the faculty VLAN?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >S1 tags the message, indicating it belongs to the faculty VLAN when sending it to S2.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When virtual LAN (VLAN) members on one switch need to communicate with members connected to another switch, a special "tagging" protocol must be used, either a proprietary protocol or the vendor-neutral IEEE 802.1Q. These special protocols add a field to the packet that "tags" it as belonging to the VLAN.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A logical VPN implemented between the two switches tags the message when sending it.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When virtual LAN (VLAN) members on one switch need to communicate with members connected to another switch, a special "tagging" protocol must be used, either a proprietary protocol or the vendor-neutral IEEE 802.1Q. These special protocols add a field to the packet that "tags" it as belonging to the VLAN.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >S1 uses the vendor-neutral IEEE 802.11 protocol to tag the message when sending it to S2.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When virtual LAN (VLAN) members on one switch need to communicate with members connected to another switch, a special "tagging" protocol must be used, either a proprietary protocol or the vendor-neutral IEEE 802.1Q. These special protocols add a field to the packet that "tags" it as belonging to the VLAN.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A router needs to be used between the switches to ensure successful delivery of VLAN messages.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">When virtual LAN (VLAN) members on one switch need to communicate with members connected to another switch, a special "tagging" protocol must be used, either a proprietary protocol or the vendor-neutral IEEE 802.1Q. These special protocols add a field to the packet that "tags" it as belonging to the VLAN.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company has adopted the policy of placing servers in different VLANs. What ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company has adopted the policy of placing servers in different VLANs. What security benefit can they derive from this practice? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is easier to implement a DMZ when VLANs are used.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">VLANs can be isolated so that sensitive data is transported only to members of the VLAN. In addition, they can be used to prevent direct communication between servers, which can bypass firewall or IDS inspection. Servers that are placed in separate VLANs will require that any traffic headed toward the default gateway for inter-VLAN routing be inspected.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Allows for sensitive data to only be transported to members of the VLAN.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">VLANs can be isolated so that sensitive data is transported only to members of the VLAN. In addition, they can be used to prevent direct communication between servers, which can bypass firewall or IDS inspection. Servers that are placed in separate VLANs will require that any traffic headed toward the default gateway for inter-VLAN routing be inspected.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IEEE 802.1Q provides features that some security appliances can take advantage of.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">VLANs can be isolated so that sensitive data is transported only to members of the VLAN. In addition, they can be used to prevent direct communication between servers, which can bypass firewall or IDS inspection. Servers that are placed in separate VLANs will require that any traffic headed toward the default gateway for inter-VLAN routing be inspected.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Can be used to enforce firewall or IDS inspection during communications between servers.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">VLANs can be isolated so that sensitive data is transported only to members of the VLAN. In addition, they can be used to prevent direct communication between servers, which can bypass firewall or IDS inspection. Servers that are placed in separate VLANs will require that any traffic headed toward the default gateway for inter-VLAN routing be inspected.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >VLANs help facilitate the implementation of security zones to help prevent unauthorized access.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">VLANs can be isolated so that sensitive data is transported only to members of the VLAN. In addition, they can be used to prevent direct communication between servers, which can bypass firewall or IDS inspection. Servers that are placed in separate VLANs will require that any traffic headed toward the default gateway for inter-VLAN routing be inspected.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A network administrator is implementing a DMZ with input from a consultant. ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A network administrator is implementing a DMZ with input from a consultant. The consultant recommends using two firewalls instead of one. Why would this recommendation be made? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The second firewall eliminates the requirement to use a jump server.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Using a single firewall device creates a single point of failure for the network. With two firewalls an attacker would have to breach two separate firewalls to reach the secure internal LAN. In addition, using two firewalls allows for a screened subnet because the firewall facing the external network would be used to limit access to the protected internal network from the open external network.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It facilitates secure access to DMZ services from the internal network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Using a single firewall device creates a single point of failure for the network. With two firewalls an attacker would have to breach two separate firewalls to reach the secure internal LAN. In addition, using two firewalls allows for a screened subnet because the firewall facing the external network would be used to limit access to the protected internal network from the open external network.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It helps reduce the restrictions imposed by a potential single point of failure.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Using a single firewall device creates a single point of failure for the network. With two firewalls an attacker would have to breach two separate firewalls to reach the secure internal LAN. In addition, using two firewalls allows for a screened subnet because the firewall facing the external network would be used to limit access to the protected internal network from the open external network.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is more difficult for an attacker to breach two separate firewalls than just one.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Using a single firewall device creates a single point of failure for the network. With two firewalls an attacker would have to breach two separate firewalls to reach the secure internal LAN. In addition, using two firewalls allows for a screened subnet because the firewall facing the external network would be used to limit access to the protected internal network from the open external network.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Load balancing to equally distribute incoming and outgoing traffic between the firewalls.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Using a single firewall device creates a single point of failure for the network. With two firewalls an attacker would have to breach two separate firewalls to reach the secure internal LAN. In addition, using two firewalls allows for a screened subnet because the firewall facing the external network would be used to limit access to the protected internal network from the open external network.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >If one firewall goes down, the other one can take over seamlessly and with no downtime.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Using a single firewall device creates a single point of failure for the network. With two firewalls an attacker would have to breach two separate firewalls to reach the secure internal LAN. In addition, using two firewalls allows for a screened subnet because the firewall facing the external network would be used to limit access to the protected internal network from the open external network.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It facilitates the creation of a screened subnet to limit the exposure from external networks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Using a single firewall device creates a single point of failure for the network. With two firewalls an attacker would have to breach two separate firewalls to reach the secure internal LAN. In addition, using two firewalls allows for a screened subnet because the firewall facing the external network would be used to limit access to the protected internal network from the open external network.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It facilitates a ZTA and enhances the zero-trust capabilities of devices in the internal network.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Using a single firewall device creates a single point of failure for the network. With two firewalls an attacker would have to breach two separate firewalls to reach the secure internal LAN. In addition, using two firewalls allows for a screened subnet because the firewall facing the external network would be used to limit access to the protected internal network from the open external network.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Alula is exploring the implementation of a ZTA framework at his organization....]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Alula is exploring the implementation of a ZTA framework at his organization. Which of the following best represents considerations he is most likely to keep in the forefront? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure systems are in place such that no external entity is trusted, not even remote workers.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A zero-trust architecture (ZTA) is a framework for implementing zero trust in an enterprise. Zero trust focuses on authentication and authorization to shrink implicit trust while still maintaining availability. Zero trust is a strategic initiative about networks that is designed to prevent successful attacks by threat actors who are already within a network. Thus, internal entities are not to be implicitly, or explicitly for that matter, trusted.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure subjects and systems are only able to access resources within their zone.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A zero-trust architecture (ZTA) is a framework for implementing zero trust in an enterprise. Zero trust focuses on authentication and authorization to shrink implicit trust while still maintaining availability. Zero trust is a strategic initiative about networks that is designed to prevent successful attacks by threat actors who are already within a network. Thus, internal entities are not to be implicitly, or explicitly for that matter, trusted.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ensure the PEP is configured to properly provide input into the PDP.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A zero-trust architecture (ZTA) is a framework for implementing zero trust in an enterprise. Zero trust focuses on authentication and authorization to shrink implicit trust while still maintaining availability. Zero trust is a strategic initiative about networks that is designed to prevent successful attacks by threat actors who are already within a network. Thus, internal entities are not to be implicitly, or explicitly for that matter, trusted.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Focus on authentication and authorization.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A zero-trust architecture (ZTA) is a framework for implementing zero trust in an enterprise. Zero trust focuses on authentication and authorization to shrink implicit trust while still maintaining availability. Zero trust is a strategic initiative about networks that is designed to prevent successful attacks by threat actors who are already within a network. Thus, internal entities are not to be implicitly, or explicitly for that matter, trusted.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Do not implicitly trust internal entities.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A zero-trust architecture (ZTA) is a framework for implementing zero trust in an enterprise. Zero trust focuses on authentication and authorization to shrink implicit trust while still maintaining availability. Zero trust is a strategic initiative about networks that is designed to prevent successful attacks by threat actors who are already within a network. Thus, internal entities are not to be implicitly, or explicitly for that matter, trusted.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company has multiple branches. They use a VPN to encrypt all traffic to and...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company has multiple branches. They use a VPN to encrypt all traffic to and from the central office. As they continue to grow, they've noticed a reduction in performance at the central office. Which of the following represents a possible short-term solution? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Upgrade the VPN concentrator.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all traffic, such as web surfing or reading personal email, may need to be protected through a VPN. In this case, a split tunnel, or routing only some traffic over the secure VPN while other traffic directly accesses the Internet, may be used instead. This can help to preserve bandwidth and reduce the load on the VPN concentrator.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use site-to-site VPN connections.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all traffic, such as web surfing or reading personal email, may need to be protected through a VPN. In this case, a split tunnel, or routing only some traffic over the secure VPN while other traffic directly accesses the Internet, may be used instead. This can help to preserve bandwidth and reduce the load on the VPN concentrator.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Use a full tunnel implementation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all traffic, such as web surfing or reading personal email, may need to be protected through a VPN. In this case, a split tunnel, or routing only some traffic over the secure VPN while other traffic directly accesses the Internet, may be used instead. This can help to preserve bandwidth and reduce the load on the VPN concentrator.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Do not encrypt web-surfing traffic.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all traffic, such as web surfing or reading personal email, may need to be protected through a VPN. In this case, a split tunnel, or routing only some traffic over the secure VPN while other traffic directly accesses the Internet, may be used instead. This can help to preserve bandwidth and reduce the load on the VPN concentrator.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Use a split-tunnel implementation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all traffic, such as web surfing or reading personal email, may need to be protected through a VPN. In this case, a split tunnel, or routing only some traffic over the secure VPN while other traffic directly accesses the Internet, may be used instead. This can help to preserve bandwidth and reduce the load on the VPN concentrator.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Add more dynamic ports to the VPN concentrator.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Not all traffic, such as web surfing or reading personal email, may need to be protected through a VPN. In this case, a split tunnel, or routing only some traffic over the secure VPN while other traffic directly accesses the Internet, may be used instead. This can help to preserve bandwidth and reduce the load on the VPN concentrator.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An employee fully recovers from an accident and returns to their previous ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An employee fully recovers from an accident and returns to their previous position after 12 months. However, when the employee tries to connect to the network using their wireless laptop, access is not granted. Which of the following most likely describes why access was not granted?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The company implemented a NAC system, so the laptop needs a NAC agent.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some network access control (NAC) systems use software agents installed on endpoints to gather information. An agent may be a permanent NAC agent and reside on end devices until uninstalled, or it may be a dissolvable NAC agent that disappears after reporting information to the NAC.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Port security prevented the laptop from successfully connecting.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some network access control (NAC) systems use software agents installed on endpoints to gather information. An agent may be a permanent NAC agent and reside on end devices until uninstalled, or it may be a dissolvable NAC agent that disappears after reporting information to the NAC.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The laptop needs an operating system upgrade.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some network access control (NAC) systems use software agents installed on endpoints to gather information. An agent may be a permanent NAC agent and reside on end devices until uninstalled, or it may be a dissolvable NAC agent that disappears after reporting information to the NAC.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The laptop is connecting to the wrong LAN.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some network access control (NAC) systems use software agents installed on endpoints to gather information. An agent may be a permanent NAC agent and reside on end devices until uninstalled, or it may be a dissolvable NAC agent that disappears after reporting information to the NAC.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following represents security criteria a NAC system is most ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following represents security criteria a NAC system is most likely to enforce? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IPv4 and IPv6 addresses</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If a computer is not approved on a NAC-capable infrastructure, it is connected to a quarantine network where the deficiencies are corrected and then the computer is allowed to connect to the network. Corrected deficiencies could include ensuring the system is properly patched and ensuring the anti-malware signature file(s) are up to date.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Operating system version</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If a computer is not approved on a NAC-capable infrastructure, it is connected to a quarantine network where the deficiencies are corrected and then the computer is allowed to connect to the network. Corrected deficiencies could include ensuring the system is properly patched and ensuring the anti-malware signature file(s) are up to date.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Anti-malware software</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If a computer is not approved on a NAC-capable infrastructure, it is connected to a quarantine network where the deficiencies are corrected and then the computer is allowed to connect to the network. Corrected deficiencies could include ensuring the system is properly patched and ensuring the anti-malware signature file(s) are up to date.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Operating system patches</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If a computer is not approved on a NAC-capable infrastructure, it is connected to a quarantine network where the deficiencies are corrected and then the computer is allowed to connect to the network. Corrected deficiencies could include ensuring the system is properly patched and ensuring the anti-malware signature file(s) are up to date.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Active Directory agent</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If a computer is not approved on a NAC-capable infrastructure, it is connected to a quarantine network where the deficiencies are corrected and then the computer is allowed to connect to the network. Corrected deficiencies could include ensuring the system is properly patched and ensuring the anti-malware signature file(s) are up to date.</div>]]></text></feedback>
+</answer>
+</question>
+</quiz>

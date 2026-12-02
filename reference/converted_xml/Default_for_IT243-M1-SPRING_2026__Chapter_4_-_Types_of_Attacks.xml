@@ -1,0 +1,1084 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 4 - Types of Attacks]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Q1 Why study attacks]]></text></name>
+<questiontext format="html"><text><![CDATA[Why does the chapter argue defenders should study attacks instead of only studying defenses?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Understanding how attacks work helps defenders anticipate attacker behavior, assess likelihood and impact, and build layered defenses.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Because understanding attack methods improves defensive strategy]]></text>
+<feedback format="html"><text><![CDATA[Correct. Defenders must think like attackers to reduce risk effectively.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because defenses are no longer necessary]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter supports defense in depth, not abandoning defenses.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because memorizing tools is more important than risk reasoning]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes emphasize risk reasoning rather than tool memorization.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Because all attacks use the same technique]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter divides attacks into several categories with different methods.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q2 Social engineering definition]]></text></name>
+<questiontext format="html"><text><![CDATA[Which statement best defines social engineering?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Social engineering manipulates people rather than directly exploiting code or software flaws.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Manipulating people instead of exploiting code]]></text>
+<feedback format="html"><text><![CDATA[Correct. Social engineering targets human behavior and trust.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Using only malware to disable antivirus]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a technical attack, not the broad definition of social engineering.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting network traffic to avoid detection]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Encryption is not a social engineering technique.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Scanning open ports on a remote server]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Port scanning is a network reconnaissance activity.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q3 Why social engineering works]]></text></name>
+<questiontext format="html"><text><![CDATA[Which factor most helps social engineering succeed?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Social engineering often succeeds because urgency, authority, familiarity, fear, and lack of awareness reduce critical thinking.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Urgency can reduce critical thinking]]></text>
+<feedback format="html"><text><![CDATA[Correct. Attackers often create urgency to pressure victims into acting quickly.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encryption prevents users from asking questions]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Encryption is unrelated to the psychological basis of social engineering.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Most users understand every security policy]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Lack of awareness increases vulnerability rather than reducing it.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall rules make people more trusting]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Firewalls do not explain why people comply with manipulation attempts.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q4 Impersonation goal]]></text></name>
+<questiontext format="html"><text><![CDATA[In an impersonation attack, what is the attacker usually trying to achieve?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Impersonation attacks often involve pretending to be an administrator, user, or executive to steal credentials or bypass policy.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Credential theft or policy bypass]]></text>
+<feedback format="html"><text><![CDATA[Correct. Impersonation uses false identity to gain trust and access.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Improving password complexity]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a defensive objective, not an attacker goal.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Reducing CPU load on servers]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. This is unrelated to impersonation attacks.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypting stolen databases]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The immediate goal is usually gaining access or bypassing policy.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q5 Phishing]]></text></name>
+<questiontext format="html"><text><![CDATA[Which option best describes phishing?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Phishing uses fraudulent messages that appear legitimate to trick victims into revealing credentials or visiting malicious pages.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[A fraudulent email that mimics a trusted source to harvest credentials]]></text>
+<feedback format="html"><text><![CDATA[Correct. Phishing often leads victims to fake login pages.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A network scan that identifies open ports]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes port scanning, not phishing.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A memory attack caused by oversized input]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes buffer overflow, not phishing.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[A method for securely validating DNS records]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Phishing is fraudulent, not a protective DNS control.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q6 Spear phishing vs whaling]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the key difference between spear phishing and whaling?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Spear phishing targets specific individuals, while whaling targets executives or other high-value staff.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Whaling targets executives, while spear phishing targets a specific individual more generally]]></text>
+<feedback format="html"><text><![CDATA[Correct. Both are targeted, but whaling focuses on high-value leadership targets.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Spear phishing uses text messages, while whaling uses phone calls]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That confuses phishing categories with smishing and vishing.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Whaling targets servers, while spear phishing targets networks]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Both are social engineering attacks directed at people.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Spear phishing is random, while whaling is always automated]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Spear phishing is specifically targeted, not random.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q7 Vishing and smishing]]></text></name>
+<questiontext format="html"><text><![CDATA[Which statement correctly matches the attack type to the communication method?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Vishing uses voice calls, while smishing uses text messages. Both rely on urgency and fear.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Vishing uses phone calls, and smishing uses text messages]]></text>
+<feedback format="html"><text><![CDATA[Correct. The technology changes, but the psychology remains similar.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Vishing uses DNS poisoning, and smishing uses ARP poisoning]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Those are network attacks, not social engineering communication channels.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Vishing uses email, and smishing uses web forms]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Email phishing is separate from phone and SMS-based attacks.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Vishing and smishing are both forms of brute force]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. They are social engineering attacks, not password guessing methods.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q8 Shoulder surfing and dumpster diving]]></text></name>
+<questiontext format="html"><text><![CDATA[What do shoulder surfing and dumpster diving have in common?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Both attacks exploit poor physical security and do not require a technical exploit.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[They exploit physical security weaknesses without needing a technical exploit]]></text>
+<feedback format="html"><text><![CDATA[Correct. These attacks target exposed information in the physical environment.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They require malware execution on a victim device]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Neither attack depends on malware.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They only affect encrypted communications]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. These attacks often bypass the need to attack encryption at all.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They rely on SQL commands inserted into a form]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes SQL injection, not physical information exposure.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q9 Tailgating control]]></text></name>
+<questiontext format="html"><text><![CDATA[Which control from the chapter is specifically designed to reduce tailgating?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[A mantrap uses two interlocking doors to enforce single-person entry control and reduce unauthorized following.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Mantrap]]></text>
+<feedback format="html"><text><![CDATA[Correct. Mantraps help prevent unauthorized entry by limiting access flow.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Rainbow table]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Rainbow tables are used for password cracking, not physical access control.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Dictionary file]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Dictionary files are used in password attacks.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[ARP cache]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. ARP cache relates to local network communication, not building entry.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q10 Social engineering prevention]]></text></name>
+<questiontext format="html"><text><![CDATA[What does the chapter identify as the primary countermeasure against social engineering?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Continuous awareness training, identity verification procedures, simulated phishing, and a reporting culture are key defenses. Training is emphasized as primary.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Continuous user awareness training]]></text>
+<feedback format="html"><text><![CDATA[Correct. Training helps people recognize and resist manipulation.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Disabling all web browsers]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is unrealistic and does not address the full range of social engineering techniques.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Removing all user accounts]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Users are necessary; the goal is reducing risk through awareness and procedures.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Using only stronger CPUs in servers]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Server performance does not address social manipulation.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q11 Denial of service]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the main security objective affected by a denial-of-service attack?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[DoS attacks overwhelm systems with requests, consuming resources and degrading or crashing services, which affects availability.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Availability]]></text>
+<feedback format="html"><text><![CDATA[Correct. DoS primarily prevents legitimate access to services.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Nonrepudiation]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter ties DoS to service disruption, not nonrepudiation.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Need to know]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is an access control concept, not the main DoS target.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Physical disposal]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. This is unrelated to resource-exhaustion attacks.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q12 DDoS]]></text></name>
+<questiontext format="html"><text><![CDATA[Why is a distributed denial-of-service attack generally harder to stop than a simple denial-of-service attack?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[DDoS uses many compromised systems, often botnets, creating greater traffic volume and making the source harder to trace.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It uses many compromised systems, making tracing and filtering more difficult]]></text>
+<feedback format="html"><text><![CDATA[Correct. Distributed sources create scale and attribution challenges.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It always targets only one workstation]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. DDoS usually targets important services and infrastructure.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It depends only on weak passwords]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Weak passwords may help build botnets, but they do not define DDoS itself.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It can occur only on wired networks]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. DDoS can target many kinds of networked services.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q13 Spoofing]]></text></name>
+<questiontext format="html"><text><![CDATA[What is spoofing?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Spoofing falsifies source identity, such as IP or MAC address, to bypass filters or exploit trust relationships.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Falsifying source identity to appear as another system or device]]></text>
+<feedback format="html"><text><![CDATA[Correct. Identity validation is important because spoofing undermines trust.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Capturing deleted files from a trash bin]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes dumpster diving.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Searching for open TCP ports on a host]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes port scanning.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Injecting JavaScript into a browser page]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes cross-site scripting.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q14 Sniffing defense]]></text></name>
+<questiontext format="html"><text><![CDATA[Why does the chapter say encryption helps defend against eavesdropping and sniffing?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Sniffing captures network traffic. Encryption protects confidentiality in transit so intercepted traffic is less useful to the attacker.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It protects the confidentiality of data in transit]]></text>
+<feedback format="html"><text><![CDATA[Correct. Encryption makes intercepted traffic harder to read and exploit.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It prevents all network scanning automatically]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Encryption does not stop scanning by itself.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It guarantees service availability during DDoS]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Encryption is not the primary defense against resource exhaustion.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It removes the need for authentication]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Encryption and authentication serve different purposes.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q15 Man in the middle]]></text></name>
+<questiontext format="html"><text><![CDATA[Which description best matches a man-in-the-middle attack?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[In a man-in-the-middle attack, the attacker inserts themselves between two parties, intercepting and sometimes altering communications.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[An attacker intercepts and forwards communication between two parties]]></text>
+<feedback format="html"><text><![CDATA[Correct. The attacker may also modify data in transit.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[An attacker guesses every possible password combination]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes brute force.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[An attacker sends a fake invoice by email]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is more consistent with phishing or social engineering.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[An attacker fills a web form with oversized input to overwrite memory]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes buffer overflow.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q16 DNS poisoning]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the main danger of DNS poisoning or pharming?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[DNS poisoning corrupts DNS records or cache so users are redirected to malicious sites without realizing it.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Users can be silently redirected to malicious sites]]></text>
+<feedback format="html"><text><![CDATA[Correct. It undermines trust in domain names and normal navigation.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It physically damages routers]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. DNS poisoning targets trust and redirection, not physical hardware damage.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It prevents password reuse across accounts]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. DNS poisoning does not improve credential hygiene.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It only affects offline password cracking]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. DNS poisoning is a network trust attack, not an offline cracking technique.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q17 ARP poisoning]]></text></name>
+<questiontext format="html"><text><![CDATA[Why can ARP poisoning enable sniffing or man-in-the-middle attacks?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[ARP poisoning alters ARP cache entries so traffic is redirected through the attacker's device. ARP lacks strong authentication.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It redirects traffic to the attacker by corrupting ARP cache entries]]></text>
+<feedback format="html"><text><![CDATA[Correct. This lets the attacker observe or alter traffic flows.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It modifies SQL queries in a web form]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes SQL injection.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It creates stronger domain name trust]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. ARP poisoning weakens local network trust rather than strengthening it.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It encrypts all packets on the local network]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. ARP poisoning does not provide encryption.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q18 Port scanning]]></text></name>
+<questiontext format="html"><text><![CDATA[Why is port scanning important to attackers?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Port scanning is often an early reconnaissance step that reveals open ports and possible attack surface before exploitation.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[It reveals open ports and helps identify the target’s attack surface]]></text>
+<feedback format="html"><text><![CDATA[Correct. Reconnaissance often precedes exploitation.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It guarantees administrative access]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Scanning reveals information but does not automatically grant access.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It forces users to reveal passwords voluntarily]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That would be social engineering, not scanning.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It deletes outdated software automatically]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Scanning identifies exposure; it does not patch systems.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q19 Privilege escalation]]></text></name>
+<questiontext format="html"><text><![CDATA[What is privilege escalation?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Privilege escalation occurs when an attacker gains higher-level permissions, often by exploiting a vulnerability, which increases control and impact.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Gaining higher-level permissions than originally granted]]></text>
+<feedback format="html"><text><![CDATA[Correct. This expands the attacker's control after initial access.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Sending a false warning email to create panic]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes a hoax.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Redirecting a user to a fake website through DNS corruption]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes DNS poisoning or pharming.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Capturing traffic on an unsecured wireless network]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is eavesdropping or sniffing.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q20 Dictionary attack]]></text></name>
+<questiontext format="html"><text><![CDATA[Which password attack uses a word list to guess likely passwords quickly?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[A dictionary attack uses a word list and is fast and efficient against simple, predictable passwords.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Dictionary attack]]></text>
+<feedback format="html"><text><![CDATA[Correct. It relies on common human password choices.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[ARP poisoning]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. ARP poisoning is a network attack.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Directory traversal]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Directory traversal is an application attack.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Smishing]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Smishing is a social engineering attack using text messages.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q21 Brute force]]></text></name>
+<questiontext format="html"><text><![CDATA[What makes brute force attacks slower against strong passwords?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Brute force tries all possible combinations. Longer passwords increase the number of combinations and therefore the time required.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Password length increases the search space and attack time]]></text>
+<feedback format="html"><text><![CDATA[Correct. Length is especially important against exhaustive guessing.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Brute force works only on wireless networks]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Brute force is not limited to a specific network type.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Only uppercase letters can be brute forced]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Brute force can try any defined character set.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Strong passwords disable account logging]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Password strength does not disable logging.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q22 Hybrid attack]]></text></name>
+<questiontext format="html"><text><![CDATA[Which example best matches a hybrid password attack?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Hybrid attacks combine dictionary words with predictable modifications such as numbers, symbols, or character substitutions.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Trying a common word and then adding numbers or replacing letters with similar characters]]></text>
+<feedback format="html"><text><![CDATA[Correct. Hybrid attacks exploit predictable “complexity” patterns.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Trying every possible combination from scratch with no word list]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes brute force.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Stealing a password database and reading plaintext passwords directly]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is database compromise, not specifically a hybrid guessing strategy.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Calling a user and pretending to be the help desk]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is social engineering.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q23 Online vs offline attacks]]></text></name>
+<questiontext format="html"><text><![CDATA[Which defense is most likely to stop an online password attack but not an offline one?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Online attacks target a live system and can be slowed or stopped by account lockout. Offline attacks work on a stolen database outside the live authentication system.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Account lockout thresholds]]></text>
+<feedback format="html"><text><![CDATA[Correct. Lockout affects live login attempts but not offline cracking of copied hashes.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Longer URLs]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. URL length does not stop password guessing.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Tailgating prevention]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Physical access controls are important but do not directly stop online login attempts.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Mantraps]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Mantraps address building entry, not live authentication attempts.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q24 SQL injection]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the root cause of most SQL injection attacks according to the chapter?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[SQL injection happens when user input is not properly validated or handled, allowing attacker-supplied SQL commands to affect the backend database.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Weak or missing input validation]]></text>
+<feedback format="html"><text><![CDATA[Correct. Input validation is the primary defense highlighted in the notes.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Too many firewalls in the network]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Firewalls do not cause injection flaws.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Passwords that are too long]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Password length is unrelated to SQL injection root cause.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Employees forgetting to lock their desks]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a physical security issue, not a direct application input flaw.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q25 Buffer overflow]]></text></name>
+<questiontext format="html"><text><![CDATA[Why is a buffer overflow dangerous?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Buffer overflows overwrite adjacent memory when input exceeds a fixed buffer, which can let attackers execute arbitrary code and gain control.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Excess input can overwrite memory and allow arbitrary code execution]]></text>
+<feedback format="html"><text><![CDATA[Correct. Overwriting memory can lead to severe compromise, even administrative control.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It always redirects users to a fake DNS site]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That describes DNS poisoning or pharming.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It only affects encrypted applications]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Buffer overflows are about unsafe memory handling, not encryption status.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[It is primarily a social engineering technique]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Buffer overflow is a technical application attack.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q26 Cross-site scripting]]></text></name>
+<questiontext format="html"><text><![CDATA[Who is primarily targeted in a cross-site scripting attack?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[XSS injects malicious script that runs in the victim’s browser, often stealing cookies or session data. It targets users rather than the server directly.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The user’s browser]]></text>
+<feedback format="html"><text><![CDATA[Correct. XSS is client-side exploitation that can still harm the organization.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The ARP cache on a router]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That relates to ARP poisoning, not XSS.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The password hash algorithm only]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. XSS is not primarily a password hashing attack.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The physical access controls in a building]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. XSS is a web application/browser attack, not physical security.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q27 CSRF]]></text></name>
+<questiontext format="html"><text><![CDATA[What condition makes cross-site request forgery possible?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[CSRF works when the victim is already authenticated and a malicious page triggers an unintended action by abusing that trusted session.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[The victim is already authenticated to the target application]]></text>
+<feedback format="html"><text><![CDATA[Correct. CSRF exploits trust in an active session.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The attacker has physical access to the database server]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Physical access is not required for CSRF.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The password is stored in plaintext]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a separate security problem, not the key CSRF condition.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[The victim uses an outdated keyboard]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Hardware age is not the defining factor in CSRF.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q28 Directory traversal]]></text></name>
+<questiontext format="html"><text><![CDATA[What is the purpose of using ../ sequences in a directory traversal attack?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Directory traversal abuses poor input filtering to access restricted directories or files outside the intended location.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[To access directories or files outside the intended path]]></text>
+<feedback format="html"><text><![CDATA[Correct. The attack attempts to move upward through the file path hierarchy.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To increase password complexity automatically]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. File path traversal has nothing to do with password complexity.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To establish phone contact with the victim]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That would relate to vishing, not directory traversal.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[To spoof a MAC address]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. That is a network identity attack, not a file path attack.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q29 Zero day]]></text></name>
+<questiontext format="html"><text><![CDATA[Why are zero-day exploits especially dangerous?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Zero-day vulnerabilities are unknown to the vendor and initially have no patch, creating a high-risk exposure window that requires layered defenses.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[No patch is available at first, creating a dangerous exposure window]]></text>
+<feedback format="html"><text><![CDATA[Correct. Defense in depth helps reduce risk during that window.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They only affect systems with weak passwords]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Zero-day risk is about unknown vulnerabilities, not only password strength.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They occur only after a patch has been applied]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. A zero day exists before a patch is available.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[They are always caused by insiders]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Zero-day exploits can be used by various attackers and are not limited to insiders.]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Q30 Defense in depth]]></text></name>
+<questiontext format="html"><text><![CDATA[Which recommendation best reflects defense in depth across attack types?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[Defense in depth combines administrative and technical controls across social, network, password, and application attack paths to reduce both likelihood and impact.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Train users, segment networks, enforce strong authentication, and validate application input]]></text>
+<feedback format="html"><text><![CDATA[Correct. This layered approach addresses multiple attack categories at once.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Use only one strong firewall because one control is sufficient]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter explicitly argues that no single control is sufficient.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Focus only on application security because users are the strongest link]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter says humans are often the weakest link, and all layers matter.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Rely only on password changes and ignore network monitoring]]></text>
+<feedback format="html"><text><![CDATA[Incorrect. Effective defense requires layered controls across categories.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF1 Study of attacks]]></text></name>
+<questiontext format="html"><text><![CDATA[Understanding attacks can improve defensive strategy.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. The chapter emphasizes that defenders should think like attackers in order to build better defenses.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Studying attacks helps defenders anticipate attack paths and reduce risk.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Attack knowledge supports better defensive planning.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF2 Attack categories]]></text></name>
+<questiontext format="html"><text><![CDATA[The chapter groups attacks into social, network, password, and application categories.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. These four categories organize the chapter’s major attack types.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. The notes explicitly identify these major categories.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. These are the core categories used in the chapter.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF3 Social engineering]]></text></name>
+<questiontext format="html"><text><![CDATA[Social engineering manipulates people instead of directly exploiting code.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Social engineering targets human behavior rather than software flaws.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. It exploits trust, fear, urgency, or authority.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Manipulating people is a defining feature of social engineering.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF4 Human target]]></text></name>
+<questiontext format="html"><text><![CDATA[Social engineering targets what the chapter describes as the weakest link in security: humans.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. The notes explicitly state that humans are often the weakest link in security.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Security culture matters because people are often targeted first.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Human behavior is a central focus of social engineering attacks.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF5 Urgency effect]]></text></name>
+<questiontext format="html"><text><![CDATA[Urgency can reduce critical thinking and make social engineering more effective.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Attackers often create urgency so victims act before thinking carefully.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Urgency is one of the chapter’s key psychological factors.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes specifically say urgency reduces critical thinking.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF6 Phishing]]></text></name>
+<questiontext format="html"><text><![CDATA[Phishing often uses a fake login page to harvest credentials.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Victims are often directed to fraudulent login pages so attackers can collect usernames and passwords.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. This is one of the core mechanics of phishing.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Credential harvesting through fake pages is a common phishing method.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF7 Spear phishing]]></text></name>
+<questiontext format="html"><text><![CDATA[Spear phishing targets a specific individual rather than a broad random audience.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Spear phishing is more personalized and targeted than general phishing.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Targeting specific individuals increases the likelihood of success.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Specific targeting is what distinguishes spear phishing.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF8 Whaling]]></text></name>
+<questiontext format="html"><text><![CDATA[Whaling primarily targets executives or other high-value staff.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Whaling is a specialized form of phishing aimed at high-value organizational targets.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Executives are attractive targets because of their authority and access.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes identify executives and high-value staff as whaling targets.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF9 Vishing and smishing]]></text></name>
+<questiontext format="html"><text><![CDATA[Vishing uses phone calls, while smishing uses text messages.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Both are social engineering methods that use different communication channels but similar psychology.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. The delivery channel changes, but urgency and fear remain common tactics.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Phone calls are vishing, and SMS/text messages are smishing.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF10 Shoulder surfing]]></text></name>
+<questiontext format="html"><text><![CDATA[Shoulder surfing requires malware to capture what a victim sees on a screen.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[False. Shoulder surfing is a physical observation attack and does not require malware.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="0"><text>true</text>
+<feedback format="html"><text><![CDATA[Incorrect. Shoulder surfing is based on direct observation of screens or documents.]]></text></feedback>
+</answer>
+<answer fraction="100"><text>false</text>
+<feedback format="html"><text><![CDATA[Correct. It exploits poor physical security rather than software.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF11 Tailgating]]></text></name>
+<questiontext format="html"><text><![CDATA[Tailgating involves following an authorized person into a secure area.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Tailgating exploits social discomfort and weak physical access control.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Attackers rely on hesitation to challenge strangers.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. This is the definition of tailgating in the chapter.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF12 Hoaxes]]></text></name>
+<questiontext format="html"><text><![CDATA[Hoaxes can create confusion and waste organizational resources even when no malware is involved.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. False warning messages can encourage harmful actions, panic, and disruption.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Critical thinking can reduce disruption caused by hoaxes.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Hoaxes can be damaging even without a technical exploit.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF13 DoS]]></text></name>
+<questiontext format="html"><text><![CDATA[A denial-of-service attack primarily affects availability.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. DoS attacks overwhelm resources and degrade or crash services, making them unavailable.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Availability is the main CIA triad element targeted by DoS.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. DoS is mainly about preventing access to services.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF14 DDoS]]></text></name>
+<questiontext format="html"><text><![CDATA[DDoS attacks typically use many compromised systems to amplify traffic volume.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Botnets are commonly used in distributed denial-of-service attacks.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Distribution makes the attack more powerful and harder to trace.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. DDoS specifically depends on many systems, not just one.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF15 Spoofing]]></text></name>
+<questiontext format="html"><text><![CDATA[Spoofing falsifies source identity and can undermine trust relationships.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Spoofing includes attacks such as IP and MAC spoofing.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Trust in identity is weakened when source information is falsified.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Falsifying identity is the core idea behind spoofing.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF16 Sniffing]]></text></name>
+<questiontext format="html"><text><![CDATA[Eavesdropping and sniffing are more effective against unsecured or unencrypted networks.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Encryption protects confidentiality in transit and makes captured traffic less useful.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Unencrypted data is far easier for attackers to read and exploit.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The chapter specifically notes that these attacks are more effective on unsecured networks.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF17 MITM]]></text></name>
+<questiontext format="html"><text><![CDATA[A man-in-the-middle attack can both intercept and alter data in transit.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. MITM attacks place the attacker between two parties and may allow interception and modification of communications.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. This attack affects both confidentiality and integrity.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes clearly state that MITM can alter data in transit.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF18 DNS poisoning]]></text></name>
+<questiontext format="html"><text><![CDATA[DNS poisoning can redirect users to malicious sites without them noticing.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Corrupting DNS records or cache undermines trust in domain names.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. This is why DNS is critical infrastructure.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Silent redirection is a major danger of DNS poisoning and pharming.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF19 Port scanning]]></text></name>
+<questiontext format="html"><text><![CDATA[Port scanning is often part of reconnaissance before exploitation.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Attackers use scanning to identify open ports and map the attack surface.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Reconnaissance commonly comes before active exploitation.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes explicitly describe it as an early phase of reconnaissance.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF20 Privilege escalation]]></text></name>
+<questiontext format="html"><text><![CDATA[Privilege escalation increases the impact of compromise by giving attackers higher-level permissions.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Once privileges rise, attackers can expand control and cause greater damage.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Least privilege helps limit how much damage escalation can cause.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Higher permissions generally mean greater risk and control for the attacker.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF21 Dictionary attacks]]></text></name>
+<questiontext format="html"><text><![CDATA[Dictionary attacks are usually effective against simple and predictable passwords.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. They use word lists and rely on common human password choices.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Predictable passwords are especially vulnerable to dictionary attacks.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes say dictionary attacks are efficient against simple passwords.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF22 Brute force]]></text></name>
+<questiontext format="html"><text><![CDATA[Brute force attacks become slower as password length increases.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Longer passwords increase the number of possible combinations, raising attack time.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Password length is especially important against exhaustive guessing.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Greater length makes brute-force attempts more time-consuming.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF23 Hybrid attacks]]></text></name>
+<questiontext format="html"><text><![CDATA[Hybrid password attacks combine dictionary words with predictable modifications such as numbers or symbol substitutions.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Hybrid attacks exploit cosmetic complexity that follows common patterns.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Adding common suffixes or substitutions is exactly what hybrid attacks target.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. This is the core definition of a hybrid password attack.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF24 Rainbow tables]]></text></name>
+<questiontext format="html"><text><![CDATA[Rainbow tables are precomputed hash lookup tables used to accelerate offline cracking.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Precomputed lookup tables can make weak hash storage much easier to attack.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Weak hashing increases exposure to offline cracking methods.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes define rainbow tables in exactly this way.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF25 Online and offline attacks]]></text></name>
+<questiontext format="html"><text><![CDATA[Account lockout thresholds are more useful against online password attacks than offline password attacks.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Lockout can stop repeated live login attempts, but it does not help when attackers crack a copied database offline.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Online and offline attacks require different defensive considerations.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Lockout is specifically more effective against online attempts.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF26 SQL injection]]></text></name>
+<questiontext format="html"><text><![CDATA[SQL injection exploits weak input validation in applications.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Poor input handling allows attackers to insert SQL commands that affect backend databases.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Input validation is the primary defense discussed in the chapter.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Injection attacks are strongly tied to poor input validation.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF27 Buffer overflow]]></text></name>
+<questiontext format="html"><text><![CDATA[A buffer overflow can allow arbitrary code execution when excess input overwrites adjacent memory.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. Unsafe memory handling can lead to severe compromise and even administrative control.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Overwriting memory is what makes buffer overflows dangerous.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Arbitrary code execution is one of the major risks of buffer overflow.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF28 XSS]]></text></name>
+<questiontext format="html"><text><![CDATA[Cross-site scripting primarily targets the user’s browser rather than the server itself.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. The injected script runs in the victim’s browser and can steal session cookies or perform other malicious actions.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. XSS is a client-side attack, even though it originates through the application.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. The notes say XSS targets users instead of the server.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF29 CSRF]]></text></name>
+<questiontext format="html"><text><![CDATA[Cross-site request forgery depends on the victim already being authenticated to the target application.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. CSRF abuses trust in an active authenticated session.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Anti-CSRF tokens are a common defense because the user is already logged in.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. An active session is a key condition for CSRF.]]></text></feedback>
+</answer>
+</question>
+<question type="truefalse">
+<name><text><![CDATA[TF30 Defense in depth]]></text></name>
+<questiontext format="html"><text><![CDATA[Defense in depth means combining administrative and technical controls across multiple attack paths.]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[True. The chapter recommends layered controls such as user training, segmentation, strong authentication, and application protections.]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>1.0000000</penalty>
+<hidden>0</hidden>
+<answer fraction="100"><text>true</text>
+<feedback format="html"><text><![CDATA[Correct. Layering controls reduces both likelihood and impact across attack types.]]></text></feedback>
+</answer>
+<answer fraction="0"><text>false</text>
+<feedback format="html"><text><![CDATA[Incorrect. Defense in depth is explicitly about layered control coverage.]]></text></feedback>
+</answer>
+</question>
+</quiz>

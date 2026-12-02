@@ -1,0 +1,1104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Security+ SY0-701 Comprehensive Quiz Set 2]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q01 - Which concept describes verifying a user's identity bef]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which concept describes verifying a user&#x27;s identity before allowing access?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Authentication verifies that a user or entity is who they claim to be.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Authorization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Authentication</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Accounting</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Federation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q02 - Which concept determines what an authenticated user is]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which concept determines what an authenticated user is allowed to access?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Authorization determines permissions after identity has been authenticated.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Identification</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Authentication</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Authorization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Encryption</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q03 - Which AAA component records user activity for auditing]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which AAA component records user activity for auditing and accountability?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Accounting records user actions, access events, and activity for auditing.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Authentication</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Authorization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Accounting</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Anonymization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q04 - Which security control is a policy requiring annual sec]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which security control is a policy requiring annual security awareness training?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Policies, procedures, and training requirements are managerial controls.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Technical control</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Managerial control</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Physical control</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Detective sensor</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q05 - Which type of control is designed to discourage an atta]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which type of control is designed to discourage an attacker from attempting an attack?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Deterrent controls discourage malicious activity, such as warning signs or visible cameras.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Preventive</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Detective</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Deterrent</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Corrective</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q06 - Which type of control identifies that a security event]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which type of control identifies that a security event has occurred?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Detective controls identify or alert on security events after or as they occur.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Detective</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Directive</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Preventive</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Compensating</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q07 - Which encryption approach uses the same key to encrypt]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which encryption approach uses the same key to encrypt and decrypt data?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Symmetric encryption uses one shared secret key for encryption and decryption.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Asymmetric encryption</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Symmetric encryption</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Hashing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Key stretching</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q08 - Which encryption approach uses a public key and a priva]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which encryption approach uses a public key and a private key?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Asymmetric encryption uses mathematically related public and private keys.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Symmetric encryption</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Asymmetric encryption</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Hashing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Tokenization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q09 - Which mechanism adds random data to a password before h]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which mechanism adds random data to a password before hashing it?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A salt helps defend against precomputed hash attacks such as rainbow tables.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Salting</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Tokenization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Encryption</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Federation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q10 - Which concept means designing systems so they fail into]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which concept means designing systems so they fail into a secure state?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Fail-safe systems default to a secure condition when a failure occurs.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Fail-open</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Fail-safe</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Load balancing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Data minimization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q11 - An attacker calls an employee pretending to be from tec]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>An attacker calls an employee pretending to be from technical support and asks for login credentials. What attack is this?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Vishing is voice-based phishing performed by phone or voice communication.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Vishing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Smishing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Pharming</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Shoulder surfing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q12 - An attacker sends malicious links through text messages]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>An attacker sends malicious links through text messages. What is this called?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Smishing is phishing conducted through SMS or text messages.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Vishing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Smishing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Pretexting</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Dumpster diving</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q13 - Which attack redirects users from a legitimate website]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which attack redirects users from a legitimate website to a malicious site by manipulating name resolution?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Pharming manipulates DNS or name resolution to redirect users to malicious sites.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Pharming</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Whaling</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Credential stuffing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Watering hole</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q14 - Which attack targets senior executives or other high-va]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which attack targets senior executives or other high-value individuals with tailored phishing messages?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Whaling is a targeted phishing attack against high-profile or senior individuals.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Smishing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Whaling</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Tailgating</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Password spraying</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q15 - A malicious payload activates when a specific condition]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>A malicious payload activates when a specific condition is met, such as a date or event. What is this?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A logic bomb triggers malicious activity when a defined condition occurs.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Logic bomb</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Worm</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Spyware</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Botnet</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q16 - Which malware spreads without requiring user action by]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which malware spreads without requiring user action by exploiting network vulnerabilities?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Worms self-propagate across systems, often by exploiting vulnerabilities.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Trojan</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Worm</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Spyware</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Keylogger</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q17 - Which malware records keystrokes to capture passwords o]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which malware records keystrokes to capture passwords or sensitive information?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Keyloggers capture keyboard input and can expose credentials.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Rootkit</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Keylogger</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Worm</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Adware</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q18 - Which attack places the attacker between two communicat]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which attack places the attacker between two communicating parties to intercept or alter traffic?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>An on-path attack intercepts traffic between parties, formerly called man-in-the-middle.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>On-path attack</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DNS poisoning</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Privilege escalation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Directory traversal</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q19 - Which vulnerability allows an attacker to access files]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which vulnerability allows an attacker to access files outside the intended web directory using sequences such as ../?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Directory traversal manipulates file paths to access unauthorized directories or files.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Cross-site scripting</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Directory traversal</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Race condition</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Buffer overflow</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q20 - Which vulnerability occurs when a program writes more d]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which vulnerability occurs when a program writes more data to memory than a buffer can hold?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A buffer overflow can corrupt memory and potentially allow code execution.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Buffer overflow</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>SQL injection</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Weak cipher</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Improper certificate validation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q21 - Which attack takes advantage of timing differences betw]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which attack takes advantage of timing differences between operations?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Race condition attacks exploit improper handling of timing or sequence of operations.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Replay attack</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Race condition attack</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Phishing attack</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Password spraying</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q22 - Which mitigation is most effective against many injecti]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which mitigation is most effective against many injection attacks?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Input validation and parameterized queries help prevent untrusted input from becoming executable commands.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Input validation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Disabling logging</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Using default credentials</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Increasing session timeout</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q23 - Which mitigation reduces the likelihood of successful b]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which mitigation reduces the likelihood of successful brute-force password attacks?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Account lockout or throttling can slow or stop repeated login attempts.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Account lockout policy</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Open guest access</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Plaintext password storage</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Unrestricted login attempts</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q24 - Which type of vulnerability is unknown to the vendor an]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which type of vulnerability is unknown to the vendor and has no available patch at the time it is exploited?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A zero-day vulnerability is exploited before a vendor-provided fix is available.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Zero-day</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>End-of-life</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Misconfiguration</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>False positive</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q25 - Which threat actor is an employee or contractor who mis]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which threat actor is an employee or contractor who misuses authorized access?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Insider threats involve trusted individuals who intentionally or accidentally harm the organization.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Nation-state actor</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Insider threat</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Script kiddie</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Hacktivist</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q26 - Which device filters traffic between networks based on]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which device filters traffic between networks based on rules?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A firewall enforces traffic filtering rules between networks or zones.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Firewall</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Hub</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Repeater</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Transceiver</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q27 - Which security tool detects suspicious traffic but does]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which security tool detects suspicious traffic but does not actively block it by default?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>An intrusion detection system alerts on suspicious activity but does not block by default.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>IDS</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>IPS</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>WAF</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q28 - Which security tool is placed in-line to detect and blo]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which security tool is placed in-line to detect and block malicious traffic?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>An intrusion prevention system can block or drop malicious traffic in-line.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>IDS</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>IPS</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>SIEM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>HSM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q29 - Which control is specifically designed to protect web a]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which control is specifically designed to protect web applications from common attacks such as SQL injection and cross-site scripting?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A web application firewall filters and monitors HTTP/S traffic to protect web applications.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>WAF</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>HSM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DLP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q30 - Which system controls whether devices are allowed to co]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which system controls whether devices are allowed to connect to a network based on compliance or identity?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Network access control evaluates devices or users before granting network access.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>NAC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NAT</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NTP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>RAID</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q31 - Which technology translates private IP addresses to a p]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which technology translates private IP addresses to a public IP address?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Network Address Translation maps private internal addresses to routable public addresses.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>DHCP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>NAT</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DNSSEC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>VLAN</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q32 - Which secure protocol should be used instead of Telnet]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which secure protocol should be used instead of Telnet for remote command-line administration?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>SSH provides encrypted remote administration and should replace insecure Telnet.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>FTP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>SSH</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>SNMPv1</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>HTTP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q33 - Which protocol provides secure web communication]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which protocol provides secure web communication?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>HTTPS uses TLS to protect web traffic.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>HTTP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>HTTPS</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>FTP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>TFTP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q34 - Which technology provides centralized control of cloud]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which technology provides centralized control of cloud application security and policy enforcement?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A cloud access security broker helps enforce security policies for cloud services.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>CASB</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>HSM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>TPM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>RAID</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q35 - Which endpoint management tool is commonly used to enfo]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which endpoint management tool is commonly used to enforce policies on smartphones and tablets?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Mobile device management manages and enforces security policy on mobile devices.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>MDM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>SIEM</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DNSSEC</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>WAF</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q36 - Which command-line tool is commonly used to test basic]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which command-line tool is commonly used to test basic IP connectivity?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Ping uses ICMP echo requests to test basic reachability.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>ping</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>chmod</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>grep</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>net use</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q37 - Which command is commonly used to display active networ]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which command is commonly used to display active network connections on a system?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Netstat can display active connections, listening ports, and related network information.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>netstat</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>format</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>cipher</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>whoami</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q38 - Which tool can capture and analyze network packets]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which tool can capture and analyze network packets?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Packet sniffers capture traffic for troubleshooting, analysis, and investigation.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Packet sniffer</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Password manager</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>File shredder</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Patch manager</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q39 - Which activity identifies vulnerabilities without activ]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which activity identifies vulnerabilities without actively exploiting them?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Vulnerability scanning identifies known weaknesses, usually without exploiting them.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Vulnerability scanning</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Penetration testing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Exfiltration</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Privilege escalation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q40 - Which activity attempts to exploit vulnerabilities to d]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which activity attempts to exploit vulnerabilities to demonstrate real-world risk?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Penetration testing safely attempts exploitation under an authorized scope.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Penetration testing</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Log rotation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Asset tagging</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Change approval</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q41 - Which term describes a security alert that incorrectly]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which term describes a security alert that incorrectly reports malicious activity?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A false positive is an alert that incorrectly indicates a threat.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>True positive</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>False positive</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>True negative</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>False negative</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q42 - Which term describes malicious activity that a security]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which term describes malicious activity that a security tool fails to detect?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A false negative occurs when a real threat is missed.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>False negative</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>False positive</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>True positive</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>True negative</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q43 - Which evidence-handling concept documents who collected]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which evidence-handling concept documents who collected, handled, transferred, and stored evidence?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Chain of custody tracks evidence handling to preserve integrity and admissibility.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Chain of custody</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Data masking</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Federation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Key escrow</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q44 - Which backup type copies only data changed since the la]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which backup type copies only data changed since the last full or incremental backup?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Incremental backups copy data changed since the most recent backup of any type.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Full</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Differential</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Incremental</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Synthetic full</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q45 - Which backup type copies data changed since the last fu]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which backup type copies data changed since the last full backup?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Differential backups copy changes since the last full backup.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p>Full</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p>Differential</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Incremental</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Archive bit only</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q46 - Which control helps ensure logs are accurate by synchro]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which control helps ensure logs are accurate by synchronizing system clocks?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>NTP synchronizes clocks, which is critical for log correlation and forensic timelines.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>NTP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>NAT</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DHCP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>SNMP</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q47 - Which document commonly defines how long different cate]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which document commonly defines how long different categories of records must be kept?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A data retention policy specifies how long data or records must be stored and when they should be disposed of.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Data retention policy</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Acceptable use policy</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Password policy</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Incident summary</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q48 - Which practice securely removes data that is no longer]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which practice securely removes data that is no longer needed?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Data sanitization securely removes data from media so it cannot be recovered through normal means.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Data sanitization</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Data aggregation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Data enrichment</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Data federation</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q49 - Which vendor management document can require a third pa]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which vendor management document can require a third party to protect confidential information?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>A nondisclosure agreement restricts disclosure of confidential information.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>NDA</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>DHCP lease</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>ARP table</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Firewall rule</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Security+ SY0-701 Set 2 Q50 - Which risk calculation commonly multiplies the likeliho]]></text></name>
+<questiontext format="html"><text><![CDATA[<p>Which risk calculation commonly multiplies the likelihood of an event by its impact?</p>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[<p>Risk is often prioritized using likelihood multiplied by impact.</p>]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p>Risk score</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>MTBF</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>RTO</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p>Asset tag</p>]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+</quiz>

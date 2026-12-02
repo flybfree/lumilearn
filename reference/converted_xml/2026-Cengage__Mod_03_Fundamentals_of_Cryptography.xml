@@ -1,0 +1,715 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/2026-Cengage/Mod_03_Fundamentals_of_Cryptography]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Adelli sends an image file containing a secret message to her sister as an ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Adelli sends an image file containing a secret message to her sister as an attachment. Adelli gives her sister instructions over the phone on how to read the message. The sister follows the instructions and reads the message. Which of the following techniques did Adelli use?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Hashing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Steganography attempts to hide the existence of a message or information. It can be used to hide data in a harmless image file, audio file, or video file.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Steganography attempts to hide the existence of a message or information. It can be used to hide data in a harmless image file, audio file, or video file.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Stenography</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Steganography attempts to hide the existence of a message or information. It can be used to hide data in a harmless image file, audio file, or video file.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Steganography</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Steganography attempts to hide the existence of a message or information. It can be used to hide data in a harmless image file, audio file, or video file.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Alpha and Beta are having a conversation in English. Gamma, who is a gifted ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Alpha and Beta are having a conversation in English. Gamma, who is a gifted conversationalist and tends to monopolize conversations, approaches Alpha and Beta. As soon as Alpha and Beta see Gamma, they start speaking in Spanish, but Gamma does not understand. What did Alpha and Beta just do?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They employed a form of tokenization.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography hides the meaning of a message. Even though Gamma is able to hear the conversation, Gamma is not able to understand so the meaning of what Alpha and Beta are saying is hidden. The same principle applies with data. For example, you may be able to see the text in an encrypted message, but the meaning is hidden.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They employed a form of encryption.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography hides the meaning of a message. Even though Gamma is able to hear the conversation, Gamma is not able to understand so the meaning of what Alpha and Beta are saying is hidden. The same principle applies with data. For example, you may be able to see the text in an encrypted message, but the meaning is hidden.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They employed a form of substitution.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography hides the meaning of a message. Even though Gamma is able to hear the conversation, Gamma is not able to understand so the meaning of what Alpha and Beta are saying is hidden. The same principle applies with data. For example, you may be able to see the text in an encrypted message, but the meaning is hidden.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They employed a form of steganography.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography hides the meaning of a message. Even though Gamma is able to hear the conversation, Gamma is not able to understand so the meaning of what Alpha and Beta are saying is hidden. The same principle applies with data. For example, you may be able to see the text in an encrypted message, but the meaning is hidden.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A fifth-grade teacher shows the class a message encrypted using ROT13. After ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A fifth-grade teacher shows the class a message encrypted using ROT13. After explaining how it works, the teacher challenges them to decrypt the message, which they easily accomplish. The teacher then repeats the process with the XOR cipher. Which of the following statements is true? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ROT13 uses transposition.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The ROT13 and XOR ciphers both use a form of substitution where one letter is substituted for another. The XOR cipher is a more involved substitution and requires more work to both encrypt and decrypt a message. It employs an eXclusive OR operation between two bits. Thus, it requires a type of key to encrypt the message. They same key is used to decrypt the message.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >XOR uses a form of metadata.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The ROT13 and XOR ciphers both use a form of substitution where one letter is substituted for another. The XOR cipher is a more involved substitution and requires more work to both encrypt and decrypt a message. It employs an eXclusive OR operation between two bits. Thus, it requires a type of key to encrypt the message. They same key is used to decrypt the message.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Both methods use substitution.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The ROT13 and XOR ciphers both use a form of substitution where one letter is substituted for another. The XOR cipher is a more involved substitution and requires more work to both encrypt and decrypt a message. It employs an eXclusive OR operation between two bits. Thus, it requires a type of key to encrypt the message. They same key is used to decrypt the message.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >XOR requires some type of key.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The ROT13 and XOR ciphers both use a form of substitution where one letter is substituted for another. The XOR cipher is a more involved substitution and requires more work to both encrypt and decrypt a message. It employs an eXclusive OR operation between two bits. Thus, it requires a type of key to encrypt the message. They same key is used to decrypt the message.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The class easily decrypts XOR messages.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The ROT13 and XOR ciphers both use a form of substitution where one letter is substituted for another. The XOR cipher is a more involved substitution and requires more work to both encrypt and decrypt a message. It employs an eXclusive OR operation between two bits. Thus, it requires a type of key to encrypt the message. They same key is used to decrypt the message.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Johnny develops an app to encrypt short messages. He runs the encryption ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Johnny develops an app to encrypt short messages. He runs the encryption program, but it is designed to deliberately introduce a 5- to 15-second delay before encryption begins. What type of data is Johnny about to encrypt?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Plaintext</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Plaintext is unencrypted data that is input for encryption. By the same token, it is the output of the decryption process.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Cleartext</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Plaintext is unencrypted data that is input for encryption. By the same token, it is the output of the decryption process.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ciphertext</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Plaintext is unencrypted data that is input for encryption. By the same token, it is the output of the decryption process.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Pretext</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Plaintext is unencrypted data that is input for encryption. By the same token, it is the output of the decryption process.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements best describes the critical factor that ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements best describes the critical factor that allows cryptographic algorithms to be effective?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The details of how the algorithm works must be guarded.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The critical factor in cryptography is that one or more elements must be kept secret at all costs. Cryptographic algorithms are designed to be public and well known, and how they function is no secret. However, the individualized key for the algorithm that a user possesses must always be kept secret.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The encryption algorithm and keys must both be guarded.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The critical factor in cryptography is that one or more elements must be kept secret at all costs. Cryptographic algorithms are designed to be public and well known, and how they function is no secret. However, the individualized key for the algorithm that a user possesses must always be kept secret.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The algorithms must be able to guarantee confidentiality.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The critical factor in cryptography is that one or more elements must be kept secret at all costs. Cryptographic algorithms are designed to be public and well known, and how they function is no secret. However, the individualized key for the algorithm that a user possesses must always be kept secret.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The key(s) used by algorithms must be securely guarded.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The critical factor in cryptography is that one or more elements must be kept secret at all costs. Cryptographic algorithms are designed to be public and well known, and how they function is no secret. However, the individualized key for the algorithm that a user possesses must always be kept secret.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements best describes the benefits of ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements best describes the benefits of cryptography? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is a mitigation technique.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hiding information through encryption so that threat actors cannot view it is considered one of several different mitigation techniques that enterprises can use to protect information. It is also considered a hardening technique that makes a system more resilient to attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is a hashing technique.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hiding information through encryption so that threat actors cannot view it is considered one of several different mitigation techniques that enterprises can use to protect information. It is also considered a hardening technique that makes a system more resilient to attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is a hardening technique.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hiding information through encryption so that threat actors cannot view it is considered one of several different mitigation techniques that enterprises can use to protect information. It is also considered a hardening technique that makes a system more resilient to attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Cipher algorithms are secret.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hiding information through encryption so that threat actors cannot view it is considered one of several different mitigation techniques that enterprises can use to protect information. It is also considered a hardening technique that makes a system more resilient to attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It can hide the existence of data.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hiding information through encryption so that threat actors cannot view it is considered one of several different mitigation techniques that enterprises can use to protect information. It is also considered a hardening technique that makes a system more resilient to attacks.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Daichi works on a project team that is designing a storage system with ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Daichi works on a project team that is designing a storage system with immutable archiving capabilities. Once data is archived, it uses cryptography to verify the data has not been changed. Which security protection is the system designed to enforce?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Immutability of data</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography can protect the integrity of information. Integrity ensures that the information is correct and no unauthorized person or malicious software has altered the data.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Nonrepudiation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography can protect the integrity of information. Integrity ensures that the information is correct and no unauthorized person or malicious software has altered the data.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Integrity</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography can protect the integrity of information. Integrity ensures that the information is correct and no unauthorized person or malicious software has altered the data.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Data masking</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography can protect the integrity of information. Integrity ensures that the information is correct and no unauthorized person or malicious software has altered the data.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An employee tries to mask his identity by programmatically changing the From ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An employee tries to mask his identity by programmatically changing the From field to<br />"a-nony-mouse" in an email. He uses periodic intervals to send the email to the entire company promoting a product he is selling online. An investigation reveals who sent the message. What capability of cryptography was used to confirm the sender's identity?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Metadata</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography can enforce nonrepudiation. Repudiation is defined as denial; nonrepudiation is the inability to deny. In information technology, nonrepudiation is the process of proving that a user performed an action.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Obfuscation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography can enforce nonrepudiation. Repudiation is defined as denial; nonrepudiation is the inability to deny. In information technology, nonrepudiation is the process of proving that a user performed an action.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Repudiation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography can enforce nonrepudiation. Repudiation is defined as denial; nonrepudiation is the inability to deny. In information technology, nonrepudiation is the process of proving that a user performed an action.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Nonrepudiation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cryptography can enforce nonrepudiation. Repudiation is defined as denial; nonrepudiation is the inability to deny. In information technology, nonrepudiation is the process of proving that a user performed an action.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A group of scientists are trying to vigorously protect a major discovery that...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A group of scientists are trying to vigorously protect a major discovery that will potentially lead to a series of breakthrough products. They all sign a special nondisclosure agreement and commit to not revealing the information to others outside of the department. What approach have the scientists agreed to employ?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Diffie-Hellman</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The scientists are using security through obscurity, but it is flawed because the only element that makes it secure is the fact that it is unknown. Since it is essentially impossible to keep something completely hidden from everyone all the time, eventually it will be discovered and the security compromised.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Secure obfuscation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The scientists are using security through obscurity, but it is flawed because the only element that makes it secure is the fact that it is unknown. Since it is essentially impossible to keep something completely hidden from everyone all the time, eventually it will be discovered and the security compromised.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Signed message digest</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The scientists are using security through obscurity, but it is flawed because the only element that makes it secure is the fact that it is unknown. Since it is essentially impossible to keep something completely hidden from everyone all the time, eventually it will be discovered and the security compromised.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Security through obscurity</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The scientists are using security through obscurity, but it is flawed because the only element that makes it secure is the fact that it is unknown. Since it is essentially impossible to keep something completely hidden from everyone all the time, eventually it will be discovered and the security compromised.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements correctly describes the differences or ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements correctly describes the differences or similarities between a stream cipher and a block cipher? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Both are like a one-time pad.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Stream ciphers are less secure because the engine that generates the stream does not vary; the only change is the plaintext itself. Block ciphers are considered more secure because the output is more random; the cipher is reset to its original state after each block is processed.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Stream ciphers are less secure.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Stream ciphers are less secure because the engine that generates the stream does not vary; the only change is the plaintext itself. Block ciphers are considered more secure because the output is more random; the cipher is reset to its original state after each block is processed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Stream ciphers randomize the output.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Stream ciphers are less secure because the engine that generates the stream does not vary; the only change is the plaintext itself. Block ciphers are considered more secure because the output is more random; the cipher is reset to its original state after each block is processed.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Block ciphers reset after each iteration.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Stream ciphers are less secure because the engine that generates the stream does not vary; the only change is the plaintext itself. Block ciphers are considered more secure because the output is more random; the cipher is reset to its original state after each block is processed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Block ciphers replace characters one at a time.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Stream ciphers are less secure because the engine that generates the stream does not vary; the only change is the plaintext itself. Block ciphers are considered more secure because the output is more random; the cipher is reset to its original state after each block is processed.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Kalaki subscribes to an online computer digest. Kalaki notices a string of ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Kalaki subscribes to an online computer digest. Kalaki notices a string of characters with a message next to a link that reads "&hellip; use to verify file integrity after downloading." What does the string of characters represent? Select four.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="25" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A hash</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hash algorithm creates a unique "digital fingerprint" of a set of data. This process is called hashing, and the resulting fingerprint is a digest (sometimes called a message digest or simply a hash) that represents the contents. A hash is the result of a one-way cryptographic algorithm. It is designed so that it cannot be reversed to reveal the original set of data.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A dynamic OTP</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hash algorithm creates a unique "digital fingerprint" of a set of data. This process is called hashing, and the resulting fingerprint is a digest (sometimes called a message digest or simply a hash) that represents the contents. A hash is the result of a one-way cryptographic algorithm. It is designed so that it cannot be reversed to reveal the original set of data.</div>]]></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A message digest</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hash algorithm creates a unique "digital fingerprint" of a set of data. This process is called hashing, and the resulting fingerprint is a digest (sometimes called a message digest or simply a hash) that represents the contents. A hash is the result of a one-way cryptographic algorithm. It is designed so that it cannot be reversed to reveal the original set of data.</div>]]></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A digital fingerprint</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hash algorithm creates a unique "digital fingerprint" of a set of data. This process is called hashing, and the resulting fingerprint is a digest (sometimes called a message digest or simply a hash) that represents the contents. A hash is the result of a one-way cryptographic algorithm. It is designed so that it cannot be reversed to reveal the original set of data.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The key to decrypt the file</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hash algorithm creates a unique "digital fingerprint" of a set of data. This process is called hashing, and the resulting fingerprint is a digest (sometimes called a message digest or simply a hash) that represents the contents. A hash is the result of a one-way cryptographic algorithm. It is designed so that it cannot be reversed to reveal the original set of data.</div>]]></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The result of a one-way algorithm</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hash algorithm creates a unique "digital fingerprint" of a set of data. This process is called hashing, and the resulting fingerprint is a digest (sometimes called a message digest or simply a hash) that represents the contents. A hash is the result of a one-way cryptographic algorithm. It is designed so that it cannot be reversed to reveal the original set of data.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Bodhi is leading a team responsible for writing the specifications of a new ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Bodhi is leading a team responsible for writing the specifications of a new hashing algorithm. What factor does the team need to keep in mind to ensure it is secure? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Encryption and decryption should use the same key.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hashing algorithm is considered secure if the output is unique; two different sets of data should not produce the same digest. A digest of a short set of data should produce the same size as a digest of a long set of data, so it should be of a fixed size. It should not be possible to produce a data set that has a desired or predefined hash, so the output must be original.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It should include private key encryption capabilities.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hashing algorithm is considered secure if the output is unique; two different sets of data should not produce the same digest. A digest of a short set of data should produce the same size as a digest of a long set of data, so it should be of a fixed size. It should not be possible to produce a data set that has a desired or predefined hash, so the output must be original.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Every unique input should render unique output.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hashing algorithm is considered secure if the output is unique; two different sets of data should not produce the same digest. A digest of a short set of data should produce the same size as a digest of a long set of data, so it should be of a fixed size. It should not be possible to produce a data set that has a desired or predefined hash, so the output must be original.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The output should always be of a fixed size.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hashing algorithm is considered secure if the output is unique; two different sets of data should not produce the same digest. A digest of a short set of data should produce the same size as a digest of a long set of data, so it should be of a fixed size. It should not be possible to produce a data set that has a desired or predefined hash, so the output must be original.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The output should be original.<br /></p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A hashing algorithm is considered secure if the output is unique; two different sets of data should not produce the same digest. A digest of a short set of data should produce the same size as a digest of a long set of data, so it should be of a fixed size. It should not be possible to produce a data set that has a desired or predefined hash, so the output must be original.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Salvadori wants to send a message halfway around the world via email. He ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Salvadori wants to send a message halfway around the world via email. He would like to convey the hash corresponding to the message over the phone to the recipient. Which of the following hash algorithms should Salvadori use? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ECC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">RACE Integrity Primitives Evaluation Message Digest (RipeMD), SHA-2, and Whirlpool are secure hash algorithms. RipeMD uses two different and independent parallel chains of computation, the results of which are then combined at the end of the process. SHA-2 has six variations; the most common are SHA-256, SHA-384, and SHA-512 (the last number indicates the length in bits of the digest that is generated). Whirlpool uses a block cipher and takes a message of any length less than 2256 bits and returns a 512-bit message digest.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MD5</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">RACE Integrity Primitives Evaluation Message Digest (RipeMD), SHA-2, and Whirlpool are secure hash algorithms. RipeMD uses two different and independent parallel chains of computation, the results of which are then combined at the end of the process. SHA-2 has six variations; the most common are SHA-256, SHA-384, and SHA-512 (the last number indicates the length in bits of the digest that is generated). Whirlpool uses a block cipher and takes a message of any length less than 2256 bits and returns a 512-bit message digest.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MDRipe</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">RACE Integrity Primitives Evaluation Message Digest (RipeMD), SHA-2, and Whirlpool are secure hash algorithms. RipeMD uses two different and independent parallel chains of computation, the results of which are then combined at the end of the process. SHA-2 has six variations; the most common are SHA-256, SHA-384, and SHA-512 (the last number indicates the length in bits of the digest that is generated). Whirlpool uses a block cipher and takes a message of any length less than 2256 bits and returns a 512-bit message digest.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RipeMD</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">RACE Integrity Primitives Evaluation Message Digest (RipeMD), SHA-2, and Whirlpool are secure hash algorithms. RipeMD uses two different and independent parallel chains of computation, the results of which are then combined at the end of the process. SHA-2 has six variations; the most common are SHA-256, SHA-384, and SHA-512 (the last number indicates the length in bits of the digest that is generated). Whirlpool uses a block cipher and takes a message of any length less than 2256 bits and returns a 512-bit message digest.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SHA-2</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">RACE Integrity Primitives Evaluation Message Digest (RipeMD), SHA-2, and Whirlpool are secure hash algorithms. RipeMD uses two different and independent parallel chains of computation, the results of which are then combined at the end of the process. SHA-2 has six variations; the most common are SHA-256, SHA-384, and SHA-512 (the last number indicates the length in bits of the digest that is generated). Whirlpool uses a block cipher and takes a message of any length less than 2256 bits and returns a 512-bit message digest.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SHA-4</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">RACE Integrity Primitives Evaluation Message Digest (RipeMD), SHA-2, and Whirlpool are secure hash algorithms. RipeMD uses two different and independent parallel chains of computation, the results of which are then combined at the end of the process. SHA-2 has six variations; the most common are SHA-256, SHA-384, and SHA-512 (the last number indicates the length in bits of the digest that is generated). Whirlpool uses a block cipher and takes a message of any length less than 2256 bits and returns a 512-bit message digest.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Whirlpool</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">RACE Integrity Primitives Evaluation Message Digest (RipeMD), SHA-2, and Whirlpool are secure hash algorithms. RipeMD uses two different and independent parallel chains of computation, the results of which are then combined at the end of the process. SHA-2 has six variations; the most common are SHA-256, SHA-384, and SHA-512 (the last number indicates the length in bits of the digest that is generated). Whirlpool uses a block cipher and takes a message of any length less than 2256 bits and returns a 512-bit message digest.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company is exploring a variety of symmetric key algorithms to use in an app...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company is exploring a variety of symmetric key algorithms to use in an app. Which of the following statements best describes a possible concern?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Both the encryption and decryption keys must be kept private.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Symmetric cryptographic algorithms use the same key to encrypt and decrypt the data. Data encrypted by user Alpha with a key can only be decrypted by user Beta using that same key. Thus, it is essential that the key be kept private (secret).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >If the public key encrypts, it should not be able to decrypt.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Symmetric cryptographic algorithms use the same key to encrypt and decrypt the data. Data encrypted by user Alpha with a key can only be decrypted by user Beta using that same key. Thus, it is essential that the key be kept private (secret).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The private and public keys must be kept secret/secure.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Symmetric cryptographic algorithms use the same key to encrypt and decrypt the data. Data encrypted by user Alpha with a key can only be decrypted by user Beta using that same key. Thus, it is essential that the key be kept private (secret).</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The key must be kept private.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Symmetric cryptographic algorithms use the same key to encrypt and decrypt the data. Data encrypted by user Alpha with a key can only be decrypted by user Beta using that same key. Thus, it is essential that the key be kept private (secret).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements properly expresses the characteristics of ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements properly expresses the characteristics of AES and Blowfish? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >AES is a stream cipher while Blowfish is a block cipher.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Advanced Encryption Standard (AES) and Blowfish are symmetric cryptographic algorithms. Symmetric encryption is also called private key cryptography. AES performs three steps on every block (128 bits) of plaintext. Within step 2, multiple rounds are performed depending on the key size. A 256-bit key, known as AES-256, uses 13 rounds. Blowfish is a block cipher algorithm that operates on 64-bit blocks and can have a key length from 32 to 448 bits.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >AES and Blowfish use private key cryptography.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Advanced Encryption Standard (AES) and Blowfish are symmetric cryptographic algorithms. Symmetric encryption is also called private key cryptography. AES performs three steps on every block (128 bits) of plaintext. Within step 2, multiple rounds are performed depending on the key size. A 256-bit key, known as AES-256, uses 13 rounds. Blowfish is a block cipher algorithm that operates on 64-bit blocks and can have a key length from 32 to 448 bits.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Blowfish is capable of using a 512-bit key.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Advanced Encryption Standard (AES) and Blowfish are symmetric cryptographic algorithms. Symmetric encryption is also called private key cryptography. AES performs three steps on every block (128 bits) of plaintext. Within step 2, multiple rounds are performed depending on the key size. A 256-bit key, known as AES-256, uses 13 rounds. Blowfish is a block cipher algorithm that operates on 64-bit blocks and can have a key length from 32 to 448 bits.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >AES is capable of using a 256-bit key.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Advanced Encryption Standard (AES) and Blowfish are symmetric cryptographic algorithms. Symmetric encryption is also called private key cryptography. AES performs three steps on every block (128 bits) of plaintext. Within step 2, multiple rounds are performed depending on the key size. A 256-bit key, known as AES-256, uses 13 rounds. Blowfish is a block cipher algorithm that operates on 64-bit blocks and can have a key length from 32 to 448 bits.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Blowfish operates on 64-bit blocks.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Advanced Encryption Standard (AES) and Blowfish are symmetric cryptographic algorithms. Symmetric encryption is also called private key cryptography. AES performs three steps on every block (128 bits) of plaintext. Within step 2, multiple rounds are performed depending on the key size. A 256-bit key, known as AES-256, uses 13 rounds. Blowfish is a block cipher algorithm that operates on 64-bit blocks and can have a key length from 32 to 448 bits.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Blowfish uses the 3DES cipher.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Advanced Encryption Standard (AES) and Blowfish are symmetric cryptographic algorithms. Symmetric encryption is also called private key cryptography. AES performs three steps on every block (128 bits) of plaintext. Within step 2, multiple rounds are performed depending on the key size. A 256-bit key, known as AES-256, uses 13 rounds. Blowfish is a block cipher algorithm that operates on 64-bit blocks and can have a key length from 32 to 448 bits.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Pasua encrypts a message using a public key and the recipient decrypts the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Pasua encrypts a message using a public key and the recipient decrypts the message using the corresponding private key. What conclusions can you draw based on these actions?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Private key cryptography was used.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Asymmetric cryptographic algorithms protect the confidentiality of data using two keys instead of only one.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A symmetric cryptographic algorithm was used.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Asymmetric cryptographic algorithms protect the confidentiality of data using two keys instead of only one.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >An asymmetric cryptographic algorithm was used.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Asymmetric cryptographic algorithms protect the confidentiality of data using two keys instead of only one.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Pasua needs to use his private key to encrypt a message.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Asymmetric cryptographic algorithms protect the confidentiality of data using two keys instead of only one.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You need to explain to the CEO of a company the differences between symmetric...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You need to explain to the CEO of a company the differences between symmetric and asymmetric cryptographic algorithms. Which one of the following statements are you most likely to convey?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Symmetric cryptographic algorithms use public key cryptography.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The difference in size necessary to produce the same level of security between RSA and elliptic curve cryptography (ECC) keys is significant. A 160-bit key in ECC produces the same level of security as a 1024 bit key in RSA. ECC has gained wide popularity. It is used by the U.S. government to protect internal communications.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ECC is among the better asymmetric cryptographic algorithms.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The difference in size necessary to produce the same level of security between RSA and elliptic curve cryptography (ECC) keys is significant. A 160-bit key in ECC produces the same level of security as a 1024 bit key in RSA. ECC has gained wide popularity. It is used by the U.S. government to protect internal communications.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RSA is a sound asymmetric algorithm for low-power devices.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The difference in size necessary to produce the same level of security between RSA and elliptic curve cryptography (ECC) keys is significant. A 160-bit key in ECC produces the same level of security as a 1024 bit key in RSA. ECC has gained wide popularity. It is used by the U.S. government to protect internal communications.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Symmetric cryptographic algorithms are more secure.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The difference in size necessary to produce the same level of security between RSA and elliptic curve cryptography (ECC) keys is significant. A 160-bit key in ECC produces the same level of security as a 1024 bit key in RSA. ECC has gained wide popularity. It is used by the U.S. government to protect internal communications.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Rico sends a message to Lola. However, based on how the message was sent, ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Rico sends a message to Lola. However, based on how the message was sent, Lola cannot verify it was sent from Rico, but she can verify it has not been altered. What could Rico have done that would have enabled Lola to verify the sender? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use her public key to encrypt the message instead of her private key.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A digital signature serves to confirm the identity of the person from whom the electronic message originated. To generate a digital signature, Rico would generate a digest on the message and encrypt the digest using his private key.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use his public key to encrypt the message instead of his private key.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A digital signature serves to confirm the identity of the person from whom the electronic message originated. To generate a digital signature, Rico would generate a digest on the message and encrypt the digest using his private key.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Generate a digital signature and attach it to the message.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A digital signature serves to confirm the identity of the person from whom the electronic message originated. To generate a digital signature, Rico would generate a digest on the message and encrypt the digest using his private key.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Generate a digest and encrypt it with his digital signature.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A digital signature serves to confirm the identity of the person from whom the electronic message originated. To generate a digital signature, Rico would generate a digest on the message and encrypt the digest using his private key.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Generate a digest and encrypt it with his private key.<br /></p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A digital signature serves to confirm the identity of the person from whom the electronic message originated. To generate a digital signature, Rico would generate a digest on the message and encrypt the digest using his private key.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements is true regarding hashing?]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements is true regarding hashing?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Hashing can be used to help verify the integrity of a message.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hashing protects the integrity of data, proving that no one has altered it, and is used primarily for comparison purposes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Hashing can be used to help encrypt a secure message digest.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hashing protects the integrity of data, proving that no one has altered it, and is used primarily for comparison purposes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ECC and RSA are examples of asymmetric hashing algorithms.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hashing protects the integrity of data, proving that no one has altered it, and is used primarily for comparison purposes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Hashing is used to help secure both private and public keys.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hashing protects the integrity of data, proving that no one has altered it, and is used primarily for comparison purposes.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which key combination would the recipient of a message use to confirm the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which key combination would the recipient of a message use to confirm the integrity of the message as well as the authenticity of the sender?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The sender's public key and the recipient's private key</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">To decrypt the message, confirm it has not been altered (integrity), and verify the sender, use the sender's public key along with the recipient's private key. If the message is successfully decrypted and the hash is a match, message integrity and the sender's authenticity are confirmed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The sender's public key and the recipient's public key</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">To decrypt the message, confirm it has not been altered (integrity), and verify the sender, use the sender's public key along with the recipient's private key. If the message is successfully decrypted and the hash is a match, message integrity and the sender's authenticity are confirmed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The sender's private key and the recipient's public key</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">To decrypt the message, confirm it has not been altered (integrity), and verify the sender, use the sender's public key along with the recipient's private key. If the message is successfully decrypted and the hash is a match, message integrity and the sender's authenticity are confirmed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The sender's private key and the recipient's private key</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">To decrypt the message, confirm it has not been altered (integrity), and verify the sender, use the sender's public key along with the recipient's private key. If the message is successfully decrypted and the hash is a match, message integrity and the sender's authenticity are confirmed.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following is a true statement regarding key exchange solutions?]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following is a true statement regarding key exchange solutions?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Perfect forward secrecy uses random and different keys for each session.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Public key systems that generate random public keys that are different for each session are called perfect forward secrecy. The value of this is that if the secret key is compromised, it cannot reveal the contents of more than one message.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DHE uses the same key until the user-defined expiration timer is exhausted.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Public key systems that generate random public keys that are different for each session are called perfect forward secrecy. The value of this is that if the secret key is compromised, it cannot reveal the contents of more than one message.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DH employs temporary keys that are used once and then they are discarded.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Public key systems that generate random public keys that are different for each session are called perfect forward secrecy. The value of this is that if the secret key is compromised, it cannot reveal the contents of more than one message.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ECDH uses elliptic curve cryptography with prime numbers to compute keys.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Public key systems that generate random public keys that are different for each session are called perfect forward secrecy. The value of this is that if the secret key is compromised, it cannot reveal the contents of more than one message.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Quinto wants to set up an encrypted folder on his computer running Microsoft ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Quinto wants to set up an encrypted folder on his computer running Microsoft Windows. Which of the following is Quinto most likely to use?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >GnuPG</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft's Encrypting File System (EFS) is a natively supported cryptography system for the Windows operating systems that use Windows NTFS.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >EFS</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft's Encrypting File System (EFS) is a natively supported cryptography system for the Windows operating systems that use Windows NTFS.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >TDE</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft's Encrypting File System (EFS) is a natively supported cryptography system for the Windows operating systems that use Windows NTFS.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >FDE</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft's Encrypting File System (EFS) is a natively supported cryptography system for the Windows operating systems that use Windows NTFS.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >FileVault</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft's Encrypting File System (EFS) is a natively supported cryptography system for the Windows operating systems that use Windows NTFS.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Weymouth works at a computer repair shop. A customer brings a hard drive ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Weymouth works at a computer repair shop. A customer brings a hard drive claiming their computer crashed and they would like to restore the information on the drive. Weymouth installs the drive in a computer case as a secondary drive but is not able to access the data. Which of the following is a probable cause? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >FDE</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Protecting the entire hard drive using cryptography is known as full-disk encryption (FDE) and protects all data on a hard drive, including the installed OS. One example of FDE software is included in Microsoft Windows and is known as BitLocker drive encryption software. BitLocker prevents attackers from accessing data by booting from another OS or placing the hard drive in another computer.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >BitLocker</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Protecting the entire hard drive using cryptography is known as full-disk encryption (FDE) and protects all data on a hard drive, including the installed OS. One example of FDE software is included in Microsoft Windows and is known as BitLocker drive encryption software. BitLocker prevents attackers from accessing data by booting from another OS or placing the hard drive in another computer.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Volume-level encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Protecting the entire hard drive using cryptography is known as full-disk encryption (FDE) and protects all data on a hard drive, including the installed OS. One example of FDE software is included in Microsoft Windows and is known as BitLocker drive encryption software. BitLocker prevents attackers from accessing data by booting from another OS or placing the hard drive in another computer.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Partition-level encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Protecting the entire hard drive using cryptography is known as full-disk encryption (FDE) and protects all data on a hard drive, including the installed OS. One example of FDE software is included in Microsoft Windows and is known as BitLocker drive encryption software. BitLocker prevents attackers from accessing data by booting from another OS or placing the hard drive in another computer.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MBR/GPT-level encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Protecting the entire hard drive using cryptography is known as full-disk encryption (FDE) and protects all data on a hard drive, including the installed OS. One example of FDE software is included in Microsoft Windows and is known as BitLocker drive encryption software. BitLocker prevents attackers from accessing data by booting from another OS or placing the hard drive in another computer.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[After a recent breach in your industry, you are asked to ensure the databases...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">After a recent breach in your industry, you are asked to ensure the databases your company uses are encrypted. They also request performance degradation be kept to a minimum. Which database encryption method are you most likely to implement?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Column-level encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Encryption is typically performed at the database file level (encrypting all the database files). It could also be carried out at the table, column, row, or cell level. However, the higher the level of granularity, the more significant the performance tax when using the database.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >File-level encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Encryption is typically performed at the database file level (encrypting all the database files). It could also be carried out at the table, column, row, or cell level. However, the higher the level of granularity, the more significant the performance tax when using the database.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Table-level encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Encryption is typically performed at the database file level (encrypting all the database files). It could also be carried out at the table, column, row, or cell level. However, the higher the level of granularity, the more significant the performance tax when using the database.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Record-level encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Encryption is typically performed at the database file level (encrypting all the database files). It could also be carried out at the table, column, row, or cell level. However, the higher the level of granularity, the more significant the performance tax when using the database.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Cell-level encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Encryption is typically performed at the database file level (encrypting all the database files). It could also be carried out at the table, column, row, or cell level. However, the higher the level of granularity, the more significant the performance tax when using the database.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following represents a true statement regarding software and ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following represents a true statement regarding software and hardware encryption? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The trusted execution environment is a very secure software model.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hardware encryption cannot be exploited like software encryption. Hardware encryption can be incorporated into a USB device or hard drive. Self-encrypting drives (SEDs) are hard drives that can protect all the data written to them. When a device with an SED is powered up, a successful authentication process is required before access is granted. Trusted execution environment (TEE) is a secure cryptoprocessor that is internal to the computer itself. A TEE protects the confidentiality and integrity of the code and data stored on it.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Hardware encryption cannot be exploited like software encryption.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hardware encryption cannot be exploited like software encryption. Hardware encryption can be incorporated into a USB device or hard drive. Self-encrypting drives (SEDs) are hard drives that can protect all the data written to them. When a device with an SED is powered up, a successful authentication process is required before access is granted. Trusted execution environment (TEE) is a secure cryptoprocessor that is internal to the computer itself. A TEE protects the confidentiality and integrity of the code and data stored on it.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SEDs require successful authentication before access is granted.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hardware encryption cannot be exploited like software encryption. Hardware encryption can be incorporated into a USB device or hard drive. Self-encrypting drives (SEDs) are hard drives that can protect all the data written to them. When a device with an SED is powered up, a successful authentication process is required before access is granted. Trusted execution environment (TEE) is a secure cryptoprocessor that is internal to the computer itself. A TEE protects the confidentiality and integrity of the code and data stored on it.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >TEE protects the confidentiality and integrity of its code and data.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hardware encryption cannot be exploited like software encryption. Hardware encryption can be incorporated into a USB device or hard drive. Self-encrypting drives (SEDs) are hard drives that can protect all the data written to them. When a device with an SED is powered up, a successful authentication process is required before access is granted. Trusted execution environment (TEE) is a secure cryptoprocessor that is internal to the computer itself. A TEE protects the confidentiality and integrity of the code and data stored on it.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >HSM is a software-based encryption engine with extremely secure keys.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Hardware encryption cannot be exploited like software encryption. Hardware encryption can be incorporated into a USB device or hard drive. Self-encrypting drives (SEDs) are hard drives that can protect all the data written to them. When a device with an SED is powered up, a successful authentication process is required before access is granted. Trusted execution environment (TEE) is a secure cryptoprocessor that is internal to the computer itself. A TEE protects the confidentiality and integrity of the code and data stored on it.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[How does Blockchain use cryptography to ensure the integrity of data?]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">How does Blockchain use cryptography to ensure the integrity of data?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It uses cryptographic hash algorithms to encrypt transactions.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Blockchain relies heavily on cryptographic hash algorithms, most notably SHA-256, to record its transactions. This makes it computationally infeasible to try to replace a block or insert a new block of information without the approval of all entities involved.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It uses cryptographic hash algorithms to record transactions.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Blockchain relies heavily on cryptographic hash algorithms, most notably SHA-256, to record its transactions. This makes it computationally infeasible to try to replace a block or insert a new block of information without the approval of all entities involved.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It uses symmetric cryptographic algorithms to record transactions.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Blockchain relies heavily on cryptographic hash algorithms, most notably SHA-256, to record its transactions. This makes it computationally infeasible to try to replace a block or insert a new block of information without the approval of all entities involved.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It uses asymmetric cryptographic algorithms to record transactions.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Blockchain relies heavily on cryptographic hash algorithms, most notably SHA-256, to record its transactions. This makes it computationally infeasible to try to replace a block or insert a new block of information without the approval of all entities involved.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements best describes a challenge, if any, ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements best describes a challenge, if any, associated with securing low-powered devices with very fast response times?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The response time of low-powered devices is inadequate.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Adding cryptography to low-power devices with near instantaneous response times can be difficult. To perform their computations, cryptographic algorithms require both time and energy, each of which are typically in short supply for low-power devices and applications needing ultra-fast response times.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Cryptographic algorithms require a lot of time and energy.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Adding cryptography to low-power devices with near instantaneous response times can be difficult. To perform their computations, cryptographic algorithms require both time and energy, each of which are typically in short supply for low-power devices and applications needing ultra-fast response times.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Due to their small size, it is considerably more expensive.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Adding cryptography to low-power devices with near instantaneous response times can be difficult. To perform their computations, cryptographic algorithms require both time and energy, each of which are typically in short supply for low-power devices and applications needing ultra-fast response times.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >There are no significant challenges securing low-powered devices.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Adding cryptography to low-power devices with near instantaneous response times can be difficult. To perform their computations, cryptographic algorithms require both time and energy, each of which are typically in short supply for low-power devices and applications needing ultra-fast response times.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Barrabi mined Bitcoin years ago that is now worth millions of dollars. He ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Barrabi mined Bitcoin years ago that is now worth millions of dollars. He encrypted the password but can't remember the key he used to encrypt it. Upon employing the services of Barnum, a skilled security professional, he was eventually able to determine the key. Which of the following best explains what Barnum did or used to determine the key?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >He used a reverse hashing algorithm.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sophisticated statistical tools exist that can be used to perform an analysis of the ciphertext in an attempt to discover a pattern in the ciphertexts, which then may be useful in revealing the plaintext or key. This is called a known ciphertext attack or ciphertext-only attack because all that is known is the ciphertext, but it can still reveal clues that may be mined.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >He performed a cyphertext attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sophisticated statistical tools exist that can be used to perform an analysis of the ciphertext in an attempt to discover a pattern in the ciphertexts, which then may be useful in revealing the plaintext or key. This is called a known ciphertext attack or ciphertext-only attack because all that is known is the ciphertext, but it can still reveal clues that may be mined.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >He performed a collision attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sophisticated statistical tools exist that can be used to perform an analysis of the ciphertext in an attempt to discover a pattern in the ciphertexts, which then may be useful in revealing the plaintext or key. This is called a known ciphertext attack or ciphertext-only attack because all that is known is the ciphertext, but it can still reveal clues that may be mined.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >He used a quantum computer.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Sophisticated statistical tools exist that can be used to perform an analysis of the ciphertext in an attempt to discover a pattern in the ciphertexts, which then may be useful in revealing the plaintext or key. This is called a known ciphertext attack or ciphertext-only attack because all that is known is the ciphertext, but it can still reveal clues that may be mined.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Cadence will attempt to find two different sets of input text that will yield...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Cadence will attempt to find two different sets of input text that will yield the same hash when using MD5. What type of attack is Cadence most likely to perform?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Birthday paradox</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Two files having the same digest is known as a collision. A collision attack is an attempt to find two input strings of a hash function that produce the same hash result.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Plaintext attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Two files having the same digest is known as a collision. A collision attack is an attempt to find two input strings of a hash function that produce the same hash result.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Collision attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Two files having the same digest is known as a collision. A collision attack is an attempt to find two input strings of a hash function that produce the same hash result.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Downgrade attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Two files having the same digest is known as a collision. A collision attack is an attempt to find two input strings of a hash function that produce the same hash result.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Misconfiguration attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Two files having the same digest is known as a collision. A collision attack is an attempt to find two input strings of a hash function that produce the same hash result.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An attacker is scanning wireless networks and discovers that one of them is ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An attacker is scanning wireless networks and discovers that one of them is set up to support the two most recent protocols. What type of attack is the malicious actor most likely to launch to try to breach the security settings of the wireless device?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Entropy attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a downgrade attack, an attacker forces the system to abandon the current higher-security mode of operation and instead "fall back" to implementing an older and less secure mode. This then allows the threat actor to attack the weaker mode.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Protocol attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a downgrade attack, an attacker forces the system to abandon the current higher-security mode of operation and instead "fall back" to implementing an older and less secure mode. This then allows the threat actor to attack the weaker mode.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Upgrade attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a downgrade attack, an attacker forces the system to abandon the current higher-security mode of operation and instead "fall back" to implementing an older and less secure mode. This then allows the threat actor to attack the weaker mode.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Downgrade attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In a downgrade attack, an attacker forces the system to abandon the current higher-security mode of operation and instead "fall back" to implementing an older and less secure mode. This then allows the threat actor to attack the weaker mode.</div>]]></text></feedback>
+</answer>
+</question>
+</quiz>

@@ -1,0 +1,33 @@
+# Moodle backups: large, may contain course data
+*.mbz
+reference/*.mbz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Django
+*.sqlite3
+db.sqlite3
+/media/
+/staticfiles/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Docker and tooling
+.claude/
+graphify-out/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

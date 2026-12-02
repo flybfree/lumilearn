@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/Default for IT243-M1-SPRING 2026/Chapter 13 - Public Key Infrastructure/All that Apply]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[PKI Purpose Scenario]]></text></name>
+<questiontext format="html"><text><![CDATA[A company with 5,000 employees needs secure communication without manually exchanging keys. What is the BEST solution?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Implement a Public Key Infrastructure (PKI)]]></text>
+<feedback format="html"><text><![CDATA[Correct. PKI provides scalable trust and key management.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Use shared passwords]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Use symmetric encryption only]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Email keys manually]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Asymmetric Key Functions]]></text></name>
+<questiontext format="html"><text><![CDATA[Which of the following are correct uses of asymmetric keys? (Select all that apply)]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[Encrypt with public key]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[Decrypt with private key]]></text>
+<feedback format="html"><text><![CDATA[Correct.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encrypt with private key for confidentiality]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Decrypt with public key for secrecy]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Digital Signature Scenario]]></text></name>
+<questiontext format="html"><text><![CDATA[A security analyst needs to verify that a message was not altered and confirm the sender. What should be used?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Digital signature]]></text>
+<feedback format="html"><text><![CDATA[Correct. Ensures integrity and authentication.]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Hash only]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Encryption only]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Certificate Contents]]></text></name>
+<questiontext format="html"><text><![CDATA[Which fields are found in a digital certificate? (Select all that apply)]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="25" format="html"><text><![CDATA[Public key]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[Issuer name]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[Validity period]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[Subject name]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Private key]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[RA Role Scenario]]></text></name>
+<questiontext format="html"><text><![CDATA[Before a certificate is issued, an employee’s identity must be verified. Which component performs this function?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Registration Authority (RA)]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Certificate Authority (CA)]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Repository]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Reasons for Certificate Revocation]]></text></name>
+<questiontext format="html"><text><![CDATA[Which situations require certificate revocation? (Select all that apply)]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[Private key compromise]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[Employee leaves organization]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[Incorrect certificate information]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Certificate nearing expiration]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[CRL vs OCSP]]></text></name>
+<questiontext format="html"><text><![CDATA[Which protocol provides real-time certificate status checking?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[OCSP]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[CRL]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[LDAP]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[DNS]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[TLS Handshake Steps]]></text></name>
+<questiontext format="html"><text><![CDATA[Which steps occur during a TLS handshake? (Select all that apply)]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="25" format="html"><text><![CDATA[Server sends certificate]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[Client validates certificate]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[Session key is generated]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[Session key encrypted with public key]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Database backup occurs]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Expired Certificate Impact]]></text></name>
+<questiontext format="html"><text><![CDATA[A company's website suddenly becomes inaccessible due to a certificate issue. What is the MOST likely cause?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Certificate expired]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Firewall misconfiguration]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Password reset]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Disk failure]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Defense in Depth PKI]]></text></name>
+<questiontext format="html"><text><![CDATA[Which practices improve PKI security? (Select all that apply)]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="25" format="html"><text><![CDATA[Offline root CA]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[Use of subordinate CAs]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[OCSP/CRL validation]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[M of N controls]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Sharing private keys]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Subject Name Mismatch]]></text></name>
+<questiontext format="html"><text><![CDATA[A browser shows a warning that a certificate does not match the website name. What is the issue?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Subject name mismatch]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Expired CRL]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Weak encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Broken hash]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Risks of CA Compromise]]></text></name>
+<questiontext format="html"><text><![CDATA[What are consequences of a CA compromise? (Select all that apply)]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[Fraudulent certificates issued]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[Trust chain invalidated]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[Need for reissuance]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Faster encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Wildcard Certificate Use]]></text></name>
+<questiontext format="html"><text><![CDATA[Which certificate type is BEST for securing *.company.com?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Wildcard certificate]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Root certificate]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Email certificate]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Code signing certificate]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[PKI Operational Issues]]></text></name>
+<questiontext format="html"><text><![CDATA[Which are common PKI operational issues? (Select all that apply)]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="25" format="html"><text><![CDATA[Expired certificates]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[Untrusted CA]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[Incorrect subject name]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="25" format="html"><text><![CDATA[Revocation failures]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Key Escrow Risk Scenario]]></text></name>
+<questiontext format="html"><text><![CDATA[A company stores encryption keys with a third party for recovery. What is a PRIMARY risk?]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[Unauthorized access to keys]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Improved performance]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Reduced storage]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[Faster encryption]]></text>
+<feedback format="html"><text></text></feedback>
+</answer>
+</question>
+</quiz>

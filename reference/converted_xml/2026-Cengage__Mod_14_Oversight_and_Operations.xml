@@ -1,0 +1,718 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/2026-Cengage/Mod_14_Oversight_and_Operations]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements best describes governance?]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements best describes governance?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It provides detailed mandatory steps that a user needs to follow to comply with a policy.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Governance refers to the structures, systems, and practices an organization has in place to assign decision-making responsibility, oversee implementation of policies, monitor and mitigate risks, and report on performance toward achieving intended results.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is the structures, systems, and practices put in place to assign, oversee, and report.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Governance refers to the structures, systems, and practices an organization has in place to assign decision-making responsibility, oversee implementation of policies, monitor and mitigate risks, and report on performance toward achieving intended results.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It specifies the uniform uses of specific technologies for secure configurations.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Governance refers to the structures, systems, and practices an organization has in place to assign decision-making responsibility, oversee implementation of policies, monitor and mitigate risks, and report on performance toward achieving intended results.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It relates to setting the tone to encourage employees to embrace good practices.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Governance refers to the structures, systems, and practices an organization has in place to assign decision-making responsibility, oversee implementation of policies, monitor and mitigate risks, and report on performance toward achieving intended results.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Publilius is the chief information security officer at an organization. He ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Publilius is the chief information security officer at an organization. He needs to fill a position relating to governance. When advertising the position, which of the following words is he most likely to include in the job posting? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Integrity</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Principles of good governance include integrity, accountability, leadership, transparency, and stewardship. Thus, it is quite possible Publilius would include any one or more of these words.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Accounting</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Principles of good governance include integrity, accountability, leadership, transparency, and stewardship. Thus, it is quite possible Publilius would include any one or more of these words.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Accountability</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Principles of good governance include integrity, accountability, leadership, transparency, and stewardship. Thus, it is quite possible Publilius would include any one or more of these words.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Confidentiality</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Principles of good governance include integrity, accountability, leadership, transparency, and stewardship. Thus, it is quite possible Publilius would include any one or more of these words.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Transparency</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Principles of good governance include integrity, accountability, leadership, transparency, and stewardship. Thus, it is quite possible Publilius would include any one or more of these words.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Guardianship</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Principles of good governance include integrity, accountability, leadership, transparency, and stewardship. Thus, it is quite possible Publilius would include any one or more of these words.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Controller</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Principles of good governance include integrity, accountability, leadership, transparency, and stewardship. Thus, it is quite possible Publilius would include any one or more of these words.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Idalia works at a government agency responsible for issuing certain security ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Idalia works at a government agency responsible for issuing certain security directives. In addition, there are other members of the office responsible for enforcing those directives. Which of the following best describes the type of entity where Idalia works?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Enforcement</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A regulatory agency is an external governance body responsible for distributing and enforcing government directives.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Compliance</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A regulatory agency is an external governance body responsible for distributing and enforcing government directives.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Regulatory</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A regulatory agency is an external governance body responsible for distributing and enforcing government directives.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Board</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A regulatory agency is an external governance body responsible for distributing and enforcing government directives.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A technician is adding a computer to the network. The technician issues the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A technician is adding a computer to the network. The technician issues the ping command to verify the newly installed system has connectivity with the printer. Which of the following statements is NOT true regarding the object, subject, and operation in the context of the actions just described?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The printer is the subject.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An object (printer) is a specific resource, such as a file or a hardware device; a subject (technician) is a user or a process functioning on behalf of the user that attempts to access an object; and an operation (ping) is the action that is taken by the subject over the object.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The ping command is the operation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An object (printer) is a specific resource, such as a file or a hardware device; a subject (technician) is a user or a process functioning on behalf of the user that attempts to access an object; and an operation (ping) is the action that is taken by the subject over the object.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The printer is the object.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An object (printer) is a specific resource, such as a file or a hardware device; a subject (technician) is a user or a process functioning on behalf of the user that attempts to access an object; and an operation (ping) is the action that is taken by the subject over the object.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The technician is the subject.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An object (printer) is a specific resource, such as a file or a hardware device; a subject (technician) is a user or a process functioning on behalf of the user that attempts to access an object; and an operation (ping) is the action that is taken by the subject over the object.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following governance roles, in relation to system and data ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following governance roles, in relation to system and data resources, determines the level of security needed for the data and delegates security duties as needed?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Controller</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The owner is the person responsible for the information. They determine the level of security needed for the data and delegates security duties as required. This person, for example, determines if a file can be read only by a specific group of individuals.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Processor</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The owner is the person responsible for the information. They determine the level of security needed for the data and delegates security duties as required. This person, for example, determines if a file can be read only by a specific group of individuals.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Custodian</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The owner is the person responsible for the information. They determine the level of security needed for the data and delegates security duties as required. This person, for example, determines if a file can be read only by a specific group of individuals.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Owner</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The owner is the person responsible for the information. They determine the level of security needed for the data and delegates security duties as required. This person, for example, determines if a file can be read only by a specific group of individuals.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A senior official at an organization is part of a team writing a set of ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A senior official at an organization is part of a team writing a set of documents that defines the organization's philosophy of how to safeguard its information. Which set of documents are they producing?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Requirements</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A set of management statements that defines an organization's philosophy of how to safeguard its information is a viable definition for a security policy. It outlines the principles that should be followed by its intended audience and addresses issues concerning the achievement of the overall purpose of the organization.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Procedures</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A set of management statements that defines an organization's philosophy of how to safeguard its information is a viable definition for a security policy. It outlines the principles that should be followed by its intended audience and addresses issues concerning the achievement of the overall purpose of the organization.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Policies</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A set of management statements that defines an organization's philosophy of how to safeguard its information is a viable definition for a security policy. It outlines the principles that should be followed by its intended audience and addresses issues concerning the achievement of the overall purpose of the organization.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Standards</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A set of management statements that defines an organization's philosophy of how to safeguard its information is a viable definition for a security policy. It outlines the principles that should be followed by its intended audience and addresses issues concerning the achievement of the overall purpose of the organization.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Guidelines</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A set of management statements that defines an organization's philosophy of how to safeguard its information is a viable definition for a security policy. It outlines the principles that should be followed by its intended audience and addresses issues concerning the achievement of the overall purpose of the organization.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Galina is implementing a series of changes that were ratified by the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Galina is implementing a series of changes that were ratified by the governance board in the organization where she works. Included in the changes is updating the password policy for all users. Which document is Galina most likely to use when implementing the change?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Requirements</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A procedure provides detailed mandatory steps that a user needs to follow to comply with a policy. Its goal is to inform employees how to carry out (implement) a policy. Procedures often contain written instructions in logically numbered steps and sometimes are in the form of a checklist.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Procedures</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A procedure provides detailed mandatory steps that a user needs to follow to comply with a policy. Its goal is to inform employees how to carry out (implement) a policy. Procedures often contain written instructions in logically numbered steps and sometimes are in the form of a checklist.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Guidelines</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A procedure provides detailed mandatory steps that a user needs to follow to comply with a policy. Its goal is to inform employees how to carry out (implement) a policy. Procedures often contain written instructions in logically numbered steps and sometimes are in the form of a checklist.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Standards</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A procedure provides detailed mandatory steps that a user needs to follow to comply with a policy. Its goal is to inform employees how to carry out (implement) a policy. Procedures often contain written instructions in logically numbered steps and sometimes are in the form of a checklist.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Policies</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A procedure provides detailed mandatory steps that a user needs to follow to comply with a policy. Its goal is to inform employees how to carry out (implement) a policy. Procedures often contain written instructions in logically numbered steps and sometimes are in the form of a checklist.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A recent college graduate was hired. Part of the onboarding process includes ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A recent college graduate was hired. Part of the onboarding process includes reading a series of documents. One of the documents states that vulnerability scans conducted after network changes may be performed by internal staff. Which of the following types of documents is the college graduate most likely to be reading?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Requirements</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A standard specifies the uniform uses of specific technologies or settings for secure configurations. An example of a standard as it relates to information security is the Payment Card Industry Data Security Standard (PCI DSS). One of the entries in the standard references vulnerability scans.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Procedures</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A standard specifies the uniform uses of specific technologies or settings for secure configurations. An example of a standard as it relates to information security is the Payment Card Industry Data Security Standard (PCI DSS). One of the entries in the standard references vulnerability scans.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Regulation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A standard specifies the uniform uses of specific technologies or settings for secure configurations. An example of a standard as it relates to information security is the Payment Card Industry Data Security Standard (PCI DSS). One of the entries in the standard references vulnerability scans.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Standards</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A standard specifies the uniform uses of specific technologies or settings for secure configurations. An example of a standard as it relates to information security is the Payment Card Industry Data Security Standard (PCI DSS). One of the entries in the standard references vulnerability scans.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Policies</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A standard specifies the uniform uses of specific technologies or settings for secure configurations. An example of a standard as it relates to information security is the Payment Card Industry Data Security Standard (PCI DSS). One of the entries in the standard references vulnerability scans.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following is likely to have the least severe of consequences if ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following is likely to have the least severe of consequences if not complied with?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Policies</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A guideline gives the user guidance and additional information to help conform to more specific requirements. However, a guideline is voluntary whereas policies, standards, requirements, and procedures are considered mandatory.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Guidelines</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A guideline gives the user guidance and additional information to help conform to more specific requirements. However, a guideline is voluntary whereas policies, standards, requirements, and procedures are considered mandatory.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Procedures</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A guideline gives the user guidance and additional information to help conform to more specific requirements. However, a guideline is voluntary whereas policies, standards, requirements, and procedures are considered mandatory.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Requirements</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A guideline gives the user guidance and additional information to help conform to more specific requirements. However, a guideline is voluntary whereas policies, standards, requirements, and procedures are considered mandatory.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Standards</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A guideline gives the user guidance and additional information to help conform to more specific requirements. However, a guideline is voluntary whereas policies, standards, requirements, and procedures are considered mandatory.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A clinic's network is breached, and patient data is stolen. Upon ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A clinic's network is breached, and patient data is stolen. Upon investigation, the authorities determined they had very poor security practices and levied a fine against them. Which of the following best describes how the clinic was in violation?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They did not follow the policies.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Compliance is the process of ensuring that an organization adheres to laws and regulations related to information security and user data privacy. It relies on penalties, including monetary, for noncompliance or not following compliance standards.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They did not follow the guidelines.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Compliance is the process of ensuring that an organization adheres to laws and regulations related to information security and user data privacy. It relies on penalties, including monetary, for noncompliance or not following compliance standards.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They did not meet the requirements.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Compliance is the process of ensuring that an organization adheres to laws and regulations related to information security and user data privacy. It relies on penalties, including monetary, for noncompliance or not following compliance standards.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They did not follow the proper procedures.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Compliance is the process of ensuring that an organization adheres to laws and regulations related to information security and user data privacy. It relies on penalties, including monetary, for noncompliance or not following compliance standards.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They did not meet the compliance standards.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Compliance is the process of ensuring that an organization adheres to laws and regulations related to information security and user data privacy. It relies on penalties, including monetary, for noncompliance or not following compliance standards.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements is true regarding internal compliance ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements is true regarding internal compliance monitoring?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It includes random manual spot checks to ensure compliance is always being observed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Instead of performing random manual spot checks, automation compliance tools provide organizations with a continual evaluation of workflows. These tools can also generate an internal compliance report that can be provided to an auditor that verifies compliance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Automation compliance tools should only be used as a supplemental aid when monitoring.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Instead of performing random manual spot checks, automation compliance tools provide organizations with a continual evaluation of workflows. These tools can also generate an internal compliance report that can be provided to an auditor that verifies compliance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Automation compliance tools collect and analyze data but are not intended to generate alerts.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Instead of performing random manual spot checks, automation compliance tools provide organizations with a continual evaluation of workflows. These tools can also generate an internal compliance report that can be provided to an auditor that verifies compliance.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Automation compliance tools can generate an internal compliance report for auditors.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Instead of performing random manual spot checks, automation compliance tools provide organizations with a continual evaluation of workflows. These tools can also generate an internal compliance report that can be provided to an auditor that verifies compliance.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You are hired by a company to examine the protections they have adopted. Upon...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You are hired by a company to examine the protections they have adopted. Upon completion, you write a report verifying their performance. The report also includes a statement indicating the company recognizes their responsibility in maintaining effective controls. Which of the following best describes the activity in which you are involved?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Verification of truth and authenticity.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">External compliance monitoring is performed by a third party. They examine the protections set by the organization and create an external compliance report. The reports serve as an official attestation (verification of its truth or authenticity) of compliance monitoring. Reports typically require a statement of the acknowledgment of the organization's responsibility for establishing and maintaining effective internal controls as they relate to compliance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Internal compliance monitoring.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">External compliance monitoring is performed by a third party. They examine the protections set by the organization and create an external compliance report. The reports serve as an official attestation (verification of its truth or authenticity) of compliance monitoring. Reports typically require a statement of the acknowledgment of the organization's responsibility for establishing and maintaining effective internal controls as they relate to compliance.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >External compliance monitoring.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">External compliance monitoring is performed by a third party. They examine the protections set by the organization and create an external compliance report. The reports serve as an official attestation (verification of its truth or authenticity) of compliance monitoring. Reports typically require a statement of the acknowledgment of the organization's responsibility for establishing and maintaining effective internal controls as they relate to compliance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Verifying their internal compliance monitoring efforts are compliant.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">External compliance monitoring is performed by a third party. They examine the protections set by the organization and create an external compliance report. The reports serve as an official attestation (verification of its truth or authenticity) of compliance monitoring. Reports typically require a statement of the acknowledgment of the organization's responsibility for establishing and maintaining effective internal controls as they relate to compliance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Auditing the results of their most recent internal compliance monitoring effort.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">External compliance monitoring is performed by a third party. They examine the protections set by the organization and create an external compliance report. The reports serve as an official attestation (verification of its truth or authenticity) of compliance monitoring. Reports typically require a statement of the acknowledgment of the organization's responsibility for establishing and maintaining effective internal controls as they relate to compliance.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Two cousins connect through a "get to know your friend" app that asks both ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Two cousins connect through a "get to know your friend" app that asks both cousins a series of questions about the other person. Person A answers the question about Person B and vice versa. They then indicate whether the question was answered correctly. The app also has multiple trackers as noted in the End User License Agreement. What type of data collection is the app most likely to be performing?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Secret</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A type of data collection is a concealed and questionable collection of user data. It is concealed because it is often collected in secret without the user's clear knowledge and express permission; it is questionable because there is not a clear business case for gathering it. Many organizations take advantage of the fact that every time a user interacts with technology, they leave behind a digital record of their activity. In the scenario the unsuspecting individuals may think the app is innocuous, but it is very likely collecting data above and beyond that which is shared between the two cousins, such as location information.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Questionable</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A type of data collection is a concealed and questionable collection of user data. It is concealed because it is often collected in secret without the user's clear knowledge and express permission; it is questionable because there is not a clear business case for gathering it. Many organizations take advantage of the fact that every time a user interacts with technology, they leave behind a digital record of their activity. In the scenario the unsuspecting individuals may think the app is innocuous, but it is very likely collecting data above and beyond that which is shared between the two cousins, such as location information.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Voluntary</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A type of data collection is a concealed and questionable collection of user data. It is concealed because it is often collected in secret without the user's clear knowledge and express permission; it is questionable because there is not a clear business case for gathering it. Many organizations take advantage of the fact that every time a user interacts with technology, they leave behind a digital record of their activity. In the scenario the unsuspecting individuals may think the app is innocuous, but it is very likely collecting data above and beyond that which is shared between the two cousins, such as location information.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Private</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A type of data collection is a concealed and questionable collection of user data. It is concealed because it is often collected in secret without the user's clear knowledge and express permission; it is questionable because there is not a clear business case for gathering it. Many organizations take advantage of the fact that every time a user interacts with technology, they leave behind a digital record of their activity. In the scenario the unsuspecting individuals may think the app is innocuous, but it is very likely collecting data above and beyond that which is shared between the two cousins, such as location information.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Public</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A type of data collection is a concealed and questionable collection of user data. It is concealed because it is often collected in secret without the user's clear knowledge and express permission; it is questionable because there is not a clear business case for gathering it. Many organizations take advantage of the fact that every time a user interacts with technology, they leave behind a digital record of their activity. In the scenario the unsuspecting individuals may think the app is innocuous, but it is very likely collecting data above and beyond that which is shared between the two cousins, such as location information.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Overt</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A type of data collection is a concealed and questionable collection of user data. It is concealed because it is often collected in secret without the user's clear knowledge and express permission; it is questionable because there is not a clear business case for gathering it. Many organizations take advantage of the fact that every time a user interacts with technology, they leave behind a digital record of their activity. In the scenario the unsuspecting individuals may think the app is innocuous, but it is very likely collecting data above and beyond that which is shared between the two cousins, such as location information.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements is true regarding current data protections ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements is true regarding current data protections when securing data privacy through compliance?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Different states have different privacy laws so that they are local/regional data protections.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The European Union has a "right to be forgotten" regulation but the United States does not. This is partly because the ownership or legal possession and control of the data has not been firmly established. Different states have passed privacy laws so that they are local/regional data protections, but these vary widely. This means that U.S. data protections primarily are those established as industry regulations that an organization follows to be in compliance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The "right to be forgotten" regulation in the U.S. requires data to be erased when requested.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The European Union has a "right to be forgotten" regulation but the United States does not. This is partly because the ownership or legal possession and control of the data has not been firmly established. Different states have passed privacy laws so that they are local/regional data protections, but these vary widely. This means that U.S. data protections primarily are those established as industry regulations that an organization follows to be in compliance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >All states must comply with national privacy and should not have local/regional data protections.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The European Union has a "right to be forgotten" regulation but the United States does not. This is partly because the ownership or legal possession and control of the data has not been firmly established. Different states have passed privacy laws so that they are local/regional data protections, but these vary widely. This means that U.S. data protections primarily are those established as industry regulations that an organization follows to be in compliance.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The way in which organizations should monitor collected data and its retention is usually arbitrary.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The European Union has a "right to be forgotten" regulation but the United States does not. This is partly because the ownership or legal possession and control of the data has not been firmly established. Different states have passed privacy laws so that they are local/regional data protections, but these vary widely. This means that U.S. data protections primarily are those established as industry regulations that an organization follows to be in compliance.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Omar works as a security defender at a security operations center. Which of ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Omar works as a security defender at a security operations center. Which of the following best describes or represents tasks Omar may need to perform? Select three.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Coordination</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In most organizations, information security defenders make up the security operations center (SOC). The members of a SOC team are responsible for multiple tasks, including proactive monitoring, incident response and recovery, remediation activities, compliance, and coordination.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Passive monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In most organizations, information security defenders make up the security operations center (SOC). The members of a SOC team are responsible for multiple tasks, including proactive monitoring, incident response and recovery, remediation activities, compliance, and coordination.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Proactive monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In most organizations, information security defenders make up the security operations center (SOC). The members of a SOC team are responsible for multiple tasks, including proactive monitoring, incident response and recovery, remediation activities, compliance, and coordination.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Penetration testing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In most organizations, information security defenders make up the security operations center (SOC). The members of a SOC team are responsible for multiple tasks, including proactive monitoring, incident response and recovery, remediation activities, compliance, and coordination.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Compliance</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In most organizations, information security defenders make up the security operations center (SOC). The members of a SOC team are responsible for multiple tasks, including proactive monitoring, incident response and recovery, remediation activities, compliance, and coordination.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Parisa is responsible for researching and deploying security automation ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Parisa is responsible for researching and deploying security automation software to help reduce the likelihood of false positives. Which of the following best describes how automation will help?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It will be able to generate more test data to fine tune the sensitivity of the software.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Finding the correlations from multiple external and internal data sources can result in more accurate results and reduces the likelihood of false positives. This data correlation analysis must also be able to scale (increase) to meet ever-increasing threats. Security automation facilitates this capability.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It will be able to analyze larger amounts of external data at a much faster rate.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Finding the correlations from multiple external and internal data sources can result in more accurate results and reduces the likelihood of false positives. This data correlation analysis must also be able to scale (increase) to meet ever-increasing threats. Security automation facilitates this capability.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It will be able to find correlations from external and internal data sources.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Finding the correlations from multiple external and internal data sources can result in more accurate results and reduces the likelihood of false positives. This data correlation analysis must also be able to scale (increase) to meet ever-increasing threats. Security automation facilitates this capability.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It will be able to analyze internal data at a much faster rate.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Finding the correlations from multiple external and internal data sources can result in more accurate results and reduces the likelihood of false positives. This data correlation analysis must also be able to scale (increase) to meet ever-increasing threats. Security automation facilitates this capability.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Quisha, an IT security manager, is a strong proponent of security automation....]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Quisha, an IT security manager, is a strong proponent of security automation. However, Quisha wants to temper reliance on automation by implementing certain controls. Which of the following best describes what Quisha is trying to prevent?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The generation of too much data</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If controls are not properly built in, automation can introduce an overreliance so that an issue with the automation could cause the entire process to abruptly cease (single point of failure).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Too much passive monitoring</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If controls are not properly built in, automation can introduce an overreliance so that an issue with the automation could cause the entire process to abruptly cease (single point of failure).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Too many false positives</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If controls are not properly built in, automation can introduce an overreliance so that an issue with the automation could cause the entire process to abruptly cease (single point of failure).</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A single point of failure</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If controls are not properly built in, automation can introduce an overreliance so that an issue with the automation could cause the entire process to abruptly cease (single point of failure).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A software developer implements an enhancement to one of the features for ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A software developer implements an enhancement to one of the features for which they are responsible. The changes are merged into the main branch, a build is created, and automated tests are executed to validate the changes. This activity represents what element of the automated software development process?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Continuous integration</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In the continuous integration process, developers merge their changes back to the main branch of code as often as possible. Changes are validated by creating a build and running automated tests against it so that any problems can easily be identified as coming from a smaller segment of code. Continuously integrating different changes from different developers prevents surprises on release day at the end of the project when all changes are merged.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Continuous delivery</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In the continuous integration process, developers merge their changes back to the main branch of code as often as possible. Changes are validated by creating a build and running automated tests against it so that any problems can easily be identified as coming from a smaller segment of code. Continuously integrating different changes from different developers prevents surprises on release day at the end of the project when all changes are merged.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Continuous deployment</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In the continuous integration process, developers merge their changes back to the main branch of code as often as possible. Changes are validated by creating a build and running automated tests against it so that any problems can easily be identified as coming from a smaller segment of code. Continuously integrating different changes from different developers prevents surprises on release day at the end of the project when all changes are merged.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Continuous testing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In the continuous integration process, developers merge their changes back to the main branch of code as often as possible. Changes are validated by creating a build and running automated tests against it so that any problems can easily be identified as coming from a smaller segment of code. Continuously integrating different changes from different developers prevents surprises on release day at the end of the project when all changes are merged.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >CDE</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In the continuous integration process, developers merge their changes back to the main branch of code as often as possible. Changes are validated by creating a build and running automated tests against it so that any problems can easily be identified as coming from a smaller segment of code. Continuously integrating different changes from different developers prevents surprises on release day at the end of the project when all changes are merged.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An investment firm is planning on writing an app to offer an interface that ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An investment firm is planning on writing an app to offer an interface that is more user friendly and intuitive. However, instead of rewriting their entire code base they want to access some of the capabilities of their legacy code base as well as the data feeds available on a subscription basis. How should they proceed?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They should use API integration as it will allow them to develop the app more rapidly.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Instead of writing all software code from scratch, they should rely on application programming interfaces (APIs). APIs provide direct access to data and an entry point to an application's functions allowing developers to create code much more rapidly. It also offers custom development kits for linking legacy applications with mobile and social applications.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They should scratch the legacy code and rewrite the entire code base using iPaaS.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Instead of writing all software code from scratch, they should rely on application programming interfaces (APIs). APIs provide direct access to data and an entry point to an application's functions allowing developers to create code much more rapidly. It also offers custom development kits for linking legacy applications with mobile and social applications.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They should use API integration because it will make it virtually impossible to steal access tokens.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Instead of writing all software code from scratch, they should rely on application programming interfaces (APIs). APIs provide direct access to data and an entry point to an application's functions allowing developers to create code much more rapidly. It also offers custom development kits for linking legacy applications with mobile and social applications.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They cannot use API integration because it has no provision to connect to legacy apps.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Instead of writing all software code from scratch, they should rely on application programming interfaces (APIs). APIs provide direct access to data and an entry point to an application's functions allowing developers to create code much more rapidly. It also offers custom development kits for linking legacy applications with mobile and social applications.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They should use API integration; it will take a lot longer, but security will be dramatically enhanced.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Instead of writing all software code from scratch, they should rely on application programming interfaces (APIs). APIs provide direct access to data and an entry point to an application's functions allowing developers to create code much more rapidly. It also offers custom development kits for linking legacy applications with mobile and social applications.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[You are a software test engineer at a company that develops enterprise backup...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">You are a software test engineer at a company that develops enterprise backup solutions. You need to write a few scripts to automate the iterative testing of the new features being introduced. Which of the following are you NOT likely to use? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >C++</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Shell, Perl, and Python are widely available scripting languages on most UNIX and Linux OSs, making both development and deployment of automation scripts a fast and easy process. Other common scripting languages include JavaScript, PHP, and Ruby.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Python</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Shell, Perl, and Python are widely available scripting languages on most UNIX and Linux OSs, making both development and deployment of automation scripts a fast and easy process. Other common scripting languages include JavaScript, PHP, and Ruby.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Shell</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Shell, Perl, and Python are widely available scripting languages on most UNIX and Linux OSs, making both development and deployment of automation scripts a fast and easy process. Other common scripting languages include JavaScript, PHP, and Ruby.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ruby</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Shell, Perl, and Python are widely available scripting languages on most UNIX and Linux OSs, making both development and deployment of automation scripts a fast and easy process. Other common scripting languages include JavaScript, PHP, and Ruby.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Java</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Shell, Perl, and Python are widely available scripting languages on most UNIX and Linux OSs, making both development and deployment of automation scripts a fast and easy process. Other common scripting languages include JavaScript, PHP, and Ruby.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Ukya is part of a team that develops automations to find deviations from ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Ukya is part of a team that develops automations to find deviations from desired baselines and automatically fix certain issues in a cloud environment. Which of the following best describes the type of system Ukya's team develops?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Cloud monitors</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security guardrails are automations that constantly watch cloud deployments, find deviations from desired baselines, and can even automatically remediate issues. Guardrails leverage cloud APIs and automation to build automated security without adding friction to slow down the development processes.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Guardrails</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security guardrails are automations that constantly watch cloud deployments, find deviations from desired baselines, and can even automatically remediate issues. Guardrails leverage cloud APIs and automation to build automated security without adding friction to slow down the development processes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Cloud watch</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security guardrails are automations that constantly watch cloud deployments, find deviations from desired baselines, and can even automatically remediate issues. Guardrails leverage cloud APIs and automation to build automated security without adding friction to slow down the development processes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Cloud safety shields</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Security guardrails are automations that constantly watch cloud deployments, find deviations from desired baselines, and can even automatically remediate issues. Guardrails leverage cloud APIs and automation to build automated security without adding friction to slow down the development processes.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An employee at a manufacturing facility gets promoted from supervisor to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An employee at a manufacturing facility gets promoted from supervisor to manager. Once the change is made in the system, the employee is automatically assigned the proper credentials and given more privileges relative to the resources they can access. Which of the following best describes the mechanism that facilitates this capability?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >User automation provisioning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Automated user provisioning automatically grants and manages users' access to the systems, applications, and resources of an organization by granting employees access based on their positions and permission levels (enabling services and access).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Managed privilege escalation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Automated user provisioning automatically grants and manages users' access to the systems, applications, and resources of an organization by granting employees access based on their positions and permission levels (enabling services and access).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Access control automation</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Automated user provisioning automatically grants and manages users' access to the systems, applications, and resources of an organization by granting employees access based on their positions and permission levels (enabling services and access).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Resource automation provisioning</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Automated user provisioning automatically grants and manages users' access to the systems, applications, and resources of an organization by granting employees access based on their positions and permission levels (enabling services and access).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Westin is a cloud engineer who needs to configure a cloud feature that ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Westin is a cloud engineer who needs to configure a cloud feature that controls inbound and outbound traffic at the network interface level. What should Westin configure?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Access control list</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In cloud computing, automated security groups function like a virtual firewall that allows control over all inbound and outbound traffic to a particular cloud resource. Security groups are associated with network interfaces so that any changes are reflected immediately and automatically upon configuring.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Security group</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In cloud computing, automated security groups function like a virtual firewall that allows control over all inbound and outbound traffic to a particular cloud resource. Security groups are associated with network interfaces so that any changes are reflected immediately and automatically upon configuring.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Network interface control</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In cloud computing, automated security groups function like a virtual firewall that allows control over all inbound and outbound traffic to a particular cloud resource. Security groups are associated with network interfaces so that any changes are reflected immediately and automatically upon configuring.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Network access control</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In cloud computing, automated security groups function like a virtual firewall that allows control over all inbound and outbound traffic to a particular cloud resource. Security groups are associated with network interfaces so that any changes are reflected immediately and automatically upon configuring.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A company is targeted in a distributed denial-of-service attack. However, ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A company is targeted in a distributed denial-of-service attack. However, they have systems in place that automatically detect, respond, and mitigate the negative effects of the attack. What type of platform has the company deployed?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Network access control</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">SOAR is a combination of software programs and tools that allow organizations to synthesize and automate a range of security operations, threat intelligence, and incident response in a single platform. When using a SOAR platform, it can automatically block the effects of various types of attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Orchestration</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">SOAR is a combination of software programs and tools that allow organizations to synthesize and automate a range of security operations, threat intelligence, and incident response in a single platform. When using a SOAR platform, it can automatically block the effects of various types of attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SOAR</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">SOAR is a combination of software programs and tools that allow organizations to synthesize and automate a range of security operations, threat intelligence, and incident response in a single platform. When using a SOAR platform, it can automatically block the effects of various types of attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Active firewall</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">SOAR is a combination of software programs and tools that allow organizations to synthesize and automate a range of security operations, threat intelligence, and incident response in a single platform. When using a SOAR platform, it can automatically block the effects of various types of attacks.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IDS</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">SOAR is a combination of software programs and tools that allow organizations to synthesize and automate a range of security operations, threat intelligence, and incident response in a single platform. When using a SOAR platform, it can automatically block the effects of various types of attacks.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security professional assumes the network is under siege and is searching ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security professional assumes the network is under siege and is searching for evidence to see if it has indeed been breached. What is the security professional doing?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Developing a use case for future reference</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat hunting combines a proactive, repetitive, and predominantly human identification of a cyber invasion to an IT network or endpoints. Threat hunting assumes that the network is already infected, and attackers are not trying to enter from the outside but are currently inside.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Responding to a known incident</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat hunting combines a proactive, repetitive, and predominantly human identification of a cyber invasion to an IT network or endpoints. Threat hunting assumes that the network is already infected, and attackers are not trying to enter from the outside but are currently inside.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Penetration testing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat hunting combines a proactive, repetitive, and predominantly human identification of a cyber invasion to an IT network or endpoints. Threat hunting assumes that the network is already infected, and attackers are not trying to enter from the outside but are currently inside.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Threat hunting</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Threat hunting combines a proactive, repetitive, and predominantly human identification of a cyber invasion to an IT network or endpoints. Threat hunting assumes that the network is already infected, and attackers are not trying to enter from the outside but are currently inside.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Zipporah develops a hypothesis and is threat hunting to see whether it is ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Zipporah develops a hypothesis and is threat hunting to see whether it is true. After testing the hypothesis, it is found to be false. If you were her manager, what would you tell her about the findings? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The threat for which she was hunting is not present.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">There is no indication of an infiltration. However, this means just that. Based on the specifics of the hypothesis being investigated, it only indicates that there is no indication of an active threat. There could be evidence elsewhere that must be uncovered.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >She should look for evidence of the threat elsewhere.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">There is no indication of an infiltration. However, this means just that. Based on the specifics of the hypothesis being investigated, it only indicates that there is no indication of an active threat. There could be evidence elsewhere that must be uncovered.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The threat has already been contained by members of the SOC.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">There is no indication of an infiltration. However, this means just that. Based on the specifics of the hypothesis being investigated, it only indicates that there is no indication of an active threat. There could be evidence elsewhere that must be uncovered.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >There is no indication of an infiltration based on the specifics of the hypothesis.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">There is no indication of an infiltration. However, this means just that. Based on the specifics of the hypothesis being investigated, it only indicates that there is no indication of an active threat. There could be evidence elsewhere that must be uncovered.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements are true when defining artificial ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements are true when defining artificial intelligence (AI) in a broader scope versus in isolation? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ML is a subset of AI and can create refined algorithms rather than being explicitly programmed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Machine learning (ML) is a subset of AI. It uses statistical techniques to give computer systems the ability to learn or progressively improve their performance using data rather than being explicitly programmed. An ML system can then create a refined algorithm for the next iteration. Data analytics examines large data sets to draw conclusions. Researchers create algorithms designed to learn patterns and correlations from historical data. Data analytics relies on human interaction to query data, identify trends, and test assumptions. Insights gained can then be used to anticipate future events.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Data analytics relies on human interaction to query data, identify trends, and test assumptions.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Machine learning (ML) is a subset of AI. It uses statistical techniques to give computer systems the ability to learn or progressively improve their performance using data rather than being explicitly programmed. An ML system can then create a refined algorithm for the next iteration. Data analytics examines large data sets to draw conclusions. Researchers create algorithms designed to learn patterns and correlations from historical data. Data analytics relies on human interaction to query data, identify trends, and test assumptions. Insights gained can then be used to anticipate future events.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Data analytics is a subset of ML; insights gained can then be used to anticipate future events.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Machine learning (ML) is a subset of AI. It uses statistical techniques to give computer systems the ability to learn or progressively improve their performance using data rather than being explicitly programmed. An ML system can then create a refined algorithm for the next iteration. Data analytics examines large data sets to draw conclusions. Researchers create algorithms designed to learn patterns and correlations from historical data. Data analytics relies on human interaction to query data, identify trends, and test assumptions. Insights gained can then be used to anticipate future events.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >AI is a subset of ML; it acts by itself based on acquired and derived information.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Machine learning (ML) is a subset of AI. It uses statistical techniques to give computer systems the ability to learn or progressively improve their performance using data rather than being explicitly programmed. An ML system can then create a refined algorithm for the next iteration. Data analytics examines large data sets to draw conclusions. Researchers create algorithms designed to learn patterns and correlations from historical data. Data analytics relies on human interaction to query data, identify trends, and test assumptions. Insights gained can then be used to anticipate future events.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A law firm encourages their paralegals to use AI to help improve the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A law firm encourages their paralegals to use AI to help improve the efficiency of their research. What type of AI system is the firm encouraging?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Autonomous intelligence</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assisted intelligence is a type of AI system that is widely available and improves what people and organizations are already doing.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Accelerated intelligence</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assisted intelligence is a type of AI system that is widely available and improves what people and organizations are already doing.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Augmented intelligence</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assisted intelligence is a type of AI system that is widely available and improves what people and organizations are already doing.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Automated intelligence</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assisted intelligence is a type of AI system that is widely available and improves what people and organizations are already doing.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Amplified intelligence</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assisted intelligence is a type of AI system that is widely available and improves what people and organizations are already doing.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Assisted intelligence</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Assisted intelligence is a type of AI system that is widely available and improves what people and organizations are already doing.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security firm is researching AI capabilities that can help address many of ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security firm is researching AI capabilities that can help address many of the challenges related to information security. What are some of the challenges they are seeking to mitigate, and/or how? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Reduction of a large number of end-devices</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the challenges AI could address include the large number of daily vulnerabilities including unknown zero-day vulnerabilities (not eliminate, but address), the massive amounts of security-related data that is generated hourly, the serious shortage of trained security personnel, and the large number of endpoint devices per organization (not necessarily reduce, but again deal with).</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Elimination of zero-day vulnerabilities</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the challenges AI could address include the large number of daily vulnerabilities including unknown zero-day vulnerabilities (not eliminate, but address), the massive amounts of security-related data that is generated hourly, the serious shortage of trained security personnel, and the large number of endpoint devices per organization (not necessarily reduce, but again deal with).</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Shortage of trained security professionals</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the challenges AI could address include the large number of daily vulnerabilities including unknown zero-day vulnerabilities (not eliminate, but address), the massive amounts of security-related data that is generated hourly, the serious shortage of trained security personnel, and the large number of endpoint devices per organization (not necessarily reduce, but again deal with).</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Amount of security-related data produced daily</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Some of the challenges AI could address include the large number of daily vulnerabilities including unknown zero-day vulnerabilities (not eliminate, but address), the massive amounts of security-related data that is generated hourly, the serious shortage of trained security personnel, and the large number of endpoint devices per organization (not necessarily reduce, but again deal with).</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[What are some of the risks or challenges associated with AI in cybersecurity?...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">What are some of the risks or challenges associated with AI in cybersecurity? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >AI tends to generate too many false negatives.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers can attempt to alter the training data that is used by ML to produce false negatives to cloak themselves. Attackers can use AI to break through defenses and develop mutating malware that changes its structure to avoid detection.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Attackers can use AI to develop mutating malware.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers can attempt to alter the training data that is used by ML to produce false negatives to cloak themselves. Attackers can use AI to break through defenses and develop mutating malware that changes its structure to avoid detection.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Malicious actor could try to alter the training data used by ML.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers can attempt to alter the training data that is used by ML to produce false negatives to cloak themselves. Attackers can use AI to break through defenses and develop mutating malware that changes its structure to avoid detection.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Attacker can use AI to crack all types of passwords and passphrases.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Attackers can attempt to alter the training data that is used by ML to produce false negatives to cloak themselves. Attackers can use AI to break through defenses and develop mutating malware that changes its structure to avoid detection.</div>]]></text></feedback>
+</answer>
+</question>
+</quiz>

@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+
+  <!-- Q1 Hub vs Switch -->
+  <question type="multichoice">
+    <name><text>Q01 - Hub behavior</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which statement best describes how a <strong>hub</strong> forwards traffic?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Hubs operate at OSI layer 1 and repeat incoming signals out all ports, creating security and bandwidth issues.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Sends received traffic out all other ports]]></text>
+      <feedback format="html"><text><![CDATA[Correct. A hub repeats signals to every port.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Forwards traffic only to the destination MAC address]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is switch behavior.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Routes packets between different IP networks]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is router behavior (layer 3).]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Blocks broadcast traffic from leaving the LAN]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Routers block broadcasts between networks; hubs do not.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q2 Switch layer -->
+  <question type="multichoice">
+    <name><text>Q02 - Switch OSI layer</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A typical Ethernet switch primarily operates at which OSI layer?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Switches filter/forward frames using MAC addresses (layer 2).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Layer 2]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Switches use MAC addresses at layer 2.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Layer 1]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Layer 1 is typical for hubs/repeaters.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Layer 3]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Routers primarily operate at layer 3.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Layer 7]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Layer 7 is application-level.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q3 MAC address table purpose -->
+  <question type="multichoice">
+    <name><text>Q03 - MAC address table</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the main purpose of a switch’s <strong>MAC address table</strong>?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The MAC address table maps MAC addresses to switch ports so frames can be forwarded only where needed.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Tracks which MAC addresses are reachable on which ports]]></text>
+      <feedback format="html"><text><![CDATA[Correct. The table maps MAC addresses to ports.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Translates IP addresses into MAC addresses]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is ARP’s role.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Stores DNS records for name resolution]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. DNS servers store DNS records.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Provides encryption keys for secure sessions]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Key management is not the MAC table’s job.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q4 Port mirroring -->
+  <question type="multichoice">
+    <name><text>Q04 - Port mirroring</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which switch feature copies traffic from one or more ports to a single monitoring port for analysis?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Port mirroring (port monitoring) enables packet capture on a switched network by duplicating traffic to a monitoring port.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Port mirroring]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Port mirroring duplicates traffic to a monitoring port.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Port security]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Port security restricts which MAC addresses can use a port.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[VLAN tagging]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. VLANs segment networks; they do not mirror traffic.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[NAT]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. NAT translates addresses; it does not mirror traffic.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q5 Port security -->
+  <question type="multichoice">
+    <name><text>Q05 - Port security function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What does <strong>port security</strong> on a switch primarily help you do?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Port security restricts which devices (MAC addresses) can connect to a given switch port and can shut the port on violations.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Restrict which MAC addresses can use a port]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Port security can bind ports to specific MAC addresses.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Encrypt web traffic between client and server]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is HTTPS/TLS.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Convert FQDNs to IP addresses]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. DNS does that.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Provide routing between VLANs]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Inter-VLAN routing requires a router or layer-3 switch.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q6 Collision domain -->
+  <question type="multichoice">
+    <name><text>Q06 - Collision domain</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>On a typical switch, each physical port represents which of the following?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Each switch port is its own collision domain, reducing collisions compared to a hub’s shared segment.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[A separate collision domain]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Switch ports isolate collision domains.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[A shared collision domain with all ports]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is hub behavior.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[A separate routed network]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Routing is layer 3 and requires a router/L3 device.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[An Internet-facing broadcast boundary]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Broadcast domains are defined by routers and VLANs.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q7 VLAN communication -->
+  <question type="multichoice">
+    <name><text>Q07 - VLAN communication rules</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>By default, systems in VLAN 10 and VLAN 20 on the same switch can communicate with each other:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>VLANs create communication boundaries. Inter-VLAN communication typically requires routing.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Only if a router (or layer-3 device) routes between VLANs]]></text>
+      <feedback format="html"><text><![CDATA[Correct. VLANs are separate; routing is required between them.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Always, because they share the same switch backplane]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. VLANs isolate traffic even on the same switch.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Only if port mirroring is enabled]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Port mirroring is for monitoring, not routing.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Only if a hub is used instead of a switch]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. A hub does not create VLAN boundaries.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q8 Router purpose -->
+  <question type="multichoice">
+    <name><text>Q08 - Router role</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the primary role of a router in a TCP/IP network?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Routers operate at layer 3 and forward packets between different networks using routing tables.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Route packets from one network to another using a routing table]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Routing uses layer-3 information and routing tables.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Repeat electrical signals to all ports]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That describes a hub/repeater.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Filter frames by MAC address only]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is primarily switch behavior.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Provide user authentication to browse websites]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is more typical of a proxy server.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q9 Broadcast domain -->
+  <question type="multichoice">
+    <name><text>Q09 - Broadcast domains</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Routers are strategically placed to create boundaries called:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Routers separate broadcast domains; broadcast traffic does not pass through routers by default.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Broadcast domains]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Routers break up broadcast domains.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Collision domains]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Switch ports separate collision domains.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[ARP caches]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. ARP caches store IP-to-MAC mappings.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[MAC tables]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. MAC tables are on switches.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q10 Load balancer goal -->
+  <question type="multichoice">
+    <name><text>Q10 - Load balancer purpose</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the primary purpose of a <strong>load balancer</strong>?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Load balancers distribute client requests across multiple backend nodes to improve performance and/or availability.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Distribute workload across multiple servers or devices]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Load balancing splits requests among multiple nodes.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Convert hostnames into IP addresses]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. DNS does name resolution.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Encrypt traffic end-to-end between client and server]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Encryption is provided by protocols like TLS/HTTPS.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Prevent all collisions on a shared Ethernet segment]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Collision domains are handled by switching, not load balancing.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q11 Round-robin -->
+  <question type="multichoice">
+    <name><text>Q11 - Round-robin load balancing</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which load-balancing method sends each new request to the next server in a fixed order?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Round-robin rotates requests evenly through a list of backend servers.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Round-robin]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Round-robin cycles through servers in order.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[ARP poisoning]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. ARP poisoning is an attack, not load balancing.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Port mirroring]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Port mirroring is for monitoring traffic.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[NAT]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. NAT translates addresses.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q12 Affinity -->
+  <question type="multichoice">
+    <name><text>Q12 - Load balancer affinity</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In load balancing, <strong>affinity</strong> (sometimes called stickiness) controls whether:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Affinity ties a client to a particular backend server so multiple requests from that client go to the same node.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Requests from a client continue to go to the same backend server]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Affinity keeps a client “stuck” to one server.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Traffic is encrypted using a shared session key]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That describes encryption/session behavior, not affinity.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[All clients must authenticate before accessing the network]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is authentication/AAA, not load balancer affinity.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Broadcast traffic is blocked from leaving a VLAN]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. VLAN boundaries and routing relate to broadcasts, not affinity.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q13 Active/Passive -->
+  <question type="multichoice">
+    <name><text>Q13 - Active/Passive vs Active/Active</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which statement correctly describes an <strong>active/passive</strong> load-balancing configuration?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Active/passive keeps one node handling traffic while another is on standby for failover.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[One node handles traffic while another waits to take over on failure]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Passive node stands by for failover.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[All nodes actively share the workload at the same time]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That describes active/active.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[DNS verifies that each server is up before returning its IP]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. DNS round-robin typically does not verify server health.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[A router rewrites MAC addresses to split traffic across links]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is not the definition of active/passive load balancing.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q14 DNS round-robin limitation -->
+  <question type="multichoice">
+    <name><text>Q14 - DNS round-robin drawback</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is a common drawback of <strong>DNS round-robin</strong> load balancing?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>DNS round-robin can rotate IP addresses without confirming that the corresponding servers are healthy.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[It typically does not verify that the selected server is actually up]]></text>
+      <feedback format="html"><text><![CDATA[Correct. DNS can return an IP even if that server is down.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[It requires a dedicated hardware appliance for each server]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. DNS round-robin is done via DNS records.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[It cannot be used with TCP-based applications]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. It can be used regardless of TCP/UDP; the drawback is health checking.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[It forces all clients to use the same backend server]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. It rotates answers; it does not force a single server.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q15 Firewall default deny -->
+  <question type="multichoice">
+    <name><text>Q15 - Firewall rule approach</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A common secure firewall configuration starts with:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>A typical best practice is “deny all” by default, then add specific allow rules as needed.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[A deny-all rule, then explicit allow rules]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Start by denying, then allow only required traffic.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[An allow-all rule, then explicit deny rules]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Allow-all is not the secure baseline approach described.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[MAC-table replication to all switches]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is unrelated to firewall rules.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[ARP cache poisoning detection only]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is not a firewall baseline rule approach.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q16 Proxy server role -->
+  <question type="multichoice">
+    <name><text>Q16 - Proxy server function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which statement best describes a <strong>proxy server</strong> in many organizations?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Proxies commonly make web requests on behalf of users and often filter and log outbound web activity.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Makes Internet requests on behalf of users and can filter/log websites]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Proxies commonly control outbound web access and log activity.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Provides layer-1 signal regeneration across long distances]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is repeater/hub behavior.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Creates collision domains to reduce collisions]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Switch ports create collision domains.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Converts IP addresses to MAC addresses for all hosts]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. ARP performs that conversion.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q17 Coax structure -->
+  <question type="multichoice">
+    <name><text>Q17 - Coaxial cable shielding</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Why is coaxial cable generally more resistant to electromagnetic interference than UTP?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Coax has shielding (braided wire/foil) around the insulated core, improving resistance to outside interference.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[It includes braided/foil shielding layers around the core]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Coax shielding reduces interference.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[It uses pulses of light instead of electricity]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That describes fiber-optic cable.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[It always uses RJ-45 connectors]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Coax commonly uses BNC/AUI-related connectors depending on type.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[It supports only multicast communication]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Cable type does not determine multicast capability.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q18 Thinnet facts -->
+  <question type="multichoice">
+    <name><text>Q18 - Thinnet characteristics</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which combination correctly describes <strong>thinnet</strong> coaxial cable?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Thinnet is RG-58, uses BNC connectors, and has a maximum segment length of about 185 meters.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[RG-58, BNC connector, 185 m maximum length]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Those are thinnet’s key characteristics.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[RG-8, AUI connector, 500 m maximum length]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That describes thicknet.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[CAT 5e, RJ-45 connector, 100 m maximum length]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That describes UTP Ethernet cabling.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Single-mode fiber, SC connector, 2 km maximum length]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That describes fiber optics.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q19 Thicknet facts -->
+  <question type="multichoice">
+    <name><text>Q19 - Thicknet characteristics</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which statement is true about <strong>thicknet</strong> coaxial cable?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Thicknet (RG-8) is thicker, supports up to ~500 meters per segment, and often uses AUI via a transceiver/drop cable.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[It can support longer distances (about 500 m) than thinnet]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Thicknet supports longer cable runs than thinnet.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[It uses RJ-45 connectors]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. RJ-45 is used for twisted-pair Ethernet.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[It is immune to electrical interference because it uses light]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That describes fiber-optic cabling.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[It has a maximum segment length of 100 m]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. 100 m is typical for UTP Ethernet, not thicknet.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q20 UTP max distance -->
+  <question type="multichoice">
+    <name><text>Q20 - UTP maximum distance</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the typical maximum distance for UTP Ethernet cabling as described in the notes?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>UTP has a typical maximum segment length of 100 meters.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[100 meters]]></text>
+      <feedback format="html"><text><![CDATA[Correct. UTP maximum distance is typically 100 m.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[185 meters]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. 185 m is associated with thinnet coax.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[500 meters]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. 500 m is associated with thicknet coax.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[2 kilometers]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. 2 km is associated with fiber-optic.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q21 RJ-45 vs RJ-11 -->
+  <question type="multichoice">
+    <name><text>Q21 - RJ-45 vs RJ-11</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which statement correctly distinguishes RJ-45 from RJ-11?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>RJ-45 is commonly used for Ethernet UTP and has 8 contacts; RJ-11 is a telephone connector with 4 contacts.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[RJ-45 typically has 8 contacts; RJ-11 typically has 4 contacts]]></text>
+      <feedback format="html"><text><![CDATA[Correct. RJ-45 is Ethernet (8), RJ-11 is telephone (4).]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[RJ-11 is used for fiber-optic connections; RJ-45 is used for coax]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Fiber uses connectors like SC/ST; coax commonly uses BNC/AUI-related.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[RJ-45 has 4 contacts; RJ-11 has 8 contacts]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That reverses them.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[RJ-45 is only used with thicknet]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. RJ-45 is used with twisted-pair Ethernet categories.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q22 Straight-through use -->
+  <question type="multichoice">
+    <name><text>Q22 - Straight-through cable use</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which scenario typically uses a <strong>straight-through</strong> Ethernet cable?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Straight-through cables are commonly used between dissimilar devices (e.g., computer to switch).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Connecting a computer to a switch]]></text>
+      <feedback format="html"><text><![CDATA[Correct. PC-to-switch commonly uses straight-through wiring.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Connecting two computers directly]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Similar devices typically require crossover (per the notes).]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Connecting one switch to another switch]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Similar devices often require crossover (per the notes).]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Connecting a router console port to a laptop via RJ-11]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Console cabling is a different type of connection.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q23 Crossover definition -->
+  <question type="multichoice">
+    <name><text>Q23 - Crossover wiring</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In the notes, an Ethernet <strong>crossover</strong> cable is created by swapping which pairs at one end?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The notes describe swapping wires 1&amp;2 with wires 3&amp;6 at one end to connect similar devices directly.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Swap wires 1 and 2 with wires 3 and 6]]></text>
+      <feedback format="html"><text><![CDATA[Correct. That wiring crosses transmit/receive pairs.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Swap wires 4 and 5 with wires 7 and 8]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. The notes specify swapping 1/2 with 3/6.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Swap all eight wires in reverse order]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Crossover uses a specific pair swap, not full reversal.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[No swap is required; crossover is identical to straight-through]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Crossover differs specifically to connect TX to RX.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q24 Fiber security -->
+  <question type="multichoice">
+    <name><text>Q24 - Most secure cabling</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which cable type is highlighted as the most secure choice for highly secure environments in the notes?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Fiber-optic is emphasized as more secure because it carries light (not electrical signals) and is more difficult to tap.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Fiber-optic]]></text>
+      <feedback format="html"><text><![CDATA[Correct. Fiber carries pulses of light and is resistant to electrical interference.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Unshielded twisted-pair (UTP)]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. The notes mention UTP can leak signals and is more susceptible to interference.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Thinnet coax]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Fiber is described as the most secure option.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Thicknet coax]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Fiber is the recommended secure medium.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q25 Fiber types -->
+  <question type="multichoice">
+    <name><text>Q25 - Single-mode vs multimode fiber</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which statement correctly matches fiber type to typical distance characteristics?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Single-mode fiber uses a single mode for longer distances; multimode uses multiple modes for shorter distances.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[SMF for long distances; MMF for shorter distances]]></text>
+      <feedback format="html"><text><![CDATA[Correct. That is the distinction described.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[MMF for long distances; SMF for shorter distances]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. This reverses the typical use described.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Both SMF and MMF are limited to 100 meters]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Fiber can support far longer distances than 100 m.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[SMF and MMF differ only by connector type (SC vs ST)]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Connector type is separate from single-mode vs multimode.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q26 Fiber connectors -->
+  <question type="multichoice">
+    <name><text>Q26 - Fiber connector types</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which connector types are emphasized as the two major fiber-optic connectors for the exam?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The notes emphasize ST and SC as key fiber connector types.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[ST and SC]]></text>
+      <feedback format="html"><text><![CDATA[Correct. ST (straight-tip) and SC (subscriber) are highlighted.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[RG-58 and RG-8]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Those are coax grades, not fiber connectors.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[RJ-45 and RJ-11]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Those are twisted-pair/telephone connectors, not fiber.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[BNC and AUI]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Those relate to coax connections.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q27 IP address bits -->
+  <question type="multichoice">
+    <name><text>Q27 - IPv4 address length</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An IPv4 address is how many bits long?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>IPv4 uses 32-bit addressing (four octets of 8 bits each).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[32 bits]]></text>
+      <feedback format="html"><text><![CDATA[Correct. IPv4 addresses are 32-bit values.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[16 bits]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. 16 bits would be only two octets.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[64 bits]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. IPv4 is 32-bit; IPv6 is 128-bit.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[128 bits]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. That is IPv6.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q28 Subnet mask meaning -->
+  <question type="multichoice">
+    <name><text>Q28 - Subnet mask function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What does a subnet mask help a host determine?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The subnet mask separates network ID bits from host ID bits so a host can determine local vs remote destinations.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Which portion of an IP address is the network ID versus host ID]]></text>
+      <feedback format="html"><text><![CDATA[Correct. That split enables local vs remote delivery decisions.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Which MAC address belongs to a given IP address]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. ARP handles IP-to-MAC resolution.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Which TCP ports are allowed by the firewall]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Firewall rules determine allowed ports.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Which encryption algorithm HTTPS will use]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. TLS negotiation determines encryption, not subnet masks.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q29 Default gateway -->
+  <question type="multichoice">
+    <name><text>Q29 - Default gateway</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is the <strong>default gateway</strong> on a host typically used for?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>The default gateway is the router IP address used to reach destinations outside the local network.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[Send traffic to other networks via a router]]></text>
+      <feedback format="html"><text><![CDATA[Correct. It is the router used for off-network destinations.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Identify the port number for a web server]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Web ports are TCP 80/443, not the gateway.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Provide DNS name resolution for FQDNs]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. DNS servers handle name resolution.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[Prevent MAC flooding attacks]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. Port security helps mitigate MAC flooding, not the gateway setting.]]></text></feedback>
+    </answer>
+  </question>
+
+  <!-- Q30 TCP handshake -->
+  <question type="multichoice">
+    <name><text>Q30 - TCP three-way handshake</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which sequence correctly lists the TCP three-way handshake?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>TCP establishes a connection using SYN, SYN/ACK, then ACK.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade><penalty>0.3333333</penalty>
+    <hidden>0</hidden><single>true</single><shuffleanswers>true</shuffleanswers><answernumbering>abc</answernumbering>
+
+    <answer fraction="100" format="html"><text><![CDATA[SYN → SYN/ACK → ACK]]></text>
+      <feedback format="html"><text><![CDATA[Correct. That is the standard TCP connection establishment.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[ACK → SYN → SYN/ACK]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. The initial packet is SYN.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[FIN → ACK → RST]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. FIN/ACK relate to teardown/reset, not establishment.]]></text></feedback>
+    </answer>
+    <answer fraction="0" format="html"><text><![CDATA[PSH → URG → ACK]]></text>
+      <feedback format="html"><text><![CDATA[Incorrect. PSH/URG are flags, not the standard handshake sequence.]]></text></feedback>
+    </answer>
+  </question>
+
+</quiz>
+

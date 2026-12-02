@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="category"><category><text><![CDATA[$course$/2026-Cengage/Mod_07_Identity_and_Access_Management_IAM_]]></text></category></question>
+<question type="multichoice">
+<name><text><![CDATA[Alexandria works at a secure installation that requires a special ID card ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Alexandria works at a secure installation that requires a special ID card with her picture to gain access. An officer at the gate needs to scan the ID card before allowing employees to enter the installation. One day she forgets her card. However, since the officer recognizes her, the officer lets her pass through the gate. Which of the following elements, if any, did the officer violate (not enforce)?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Someone you know</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The ID card represents something you have. It is an item that nobody else has in its specific incarnation. By allowing Alexandria to pass through the gate without the ability to scan the card the officer violated the element that would have proven that she is authorized to enter the installation via something she should have had. Scanning the card may be required to confirm she still has active clearance to enter the facility.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Something you have</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The ID card represents something you have. It is an item that nobody else has in its specific incarnation. By allowing Alexandria to pass through the gate without the ability to scan the card the officer violated the element that would have proven that she is authorized to enter the installation via something she should have had. Scanning the card may be required to confirm she still has active clearance to enter the facility.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Something you exhibit</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The ID card represents something you have. It is an item that nobody else has in its specific incarnation. By allowing Alexandria to pass through the gate without the ability to scan the card the officer violated the element that would have proven that she is authorized to enter the installation via something she should have had. Scanning the card may be required to confirm she still has active clearance to enter the facility.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Something you present</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The ID card represents something you have. It is an item that nobody else has in its specific incarnation. By allowing Alexandria to pass through the gate without the ability to scan the card the officer violated the element that would have proven that she is authorized to enter the installation via something she should have had. Scanning the card may be required to confirm she still has active clearance to enter the facility.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The officer did not violate any of these.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The ID card represents something you have. It is an item that nobody else has in its specific incarnation. By allowing Alexandria to pass through the gate without the ability to scan the card the officer violated the element that would have proven that she is authorized to enter the installation via something she should have had. Scanning the card may be required to confirm she still has active clearance to enter the facility.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Viraa works at a virology lab that requires her to place her hand on a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Viraa works at a virology lab that requires her to place her hand on a specialized "medical" device to scan certain genetic characteristics before being granted access. Which of the following is being used to prove her authenticity?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Something you exhibit</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The element "something you exhibit" is often linked to specialized attributes. It may include neurological traits that can be identified by specialized medical equipment.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Something you have</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The element "something you exhibit" is often linked to specialized attributes. It may include neurological traits that can be identified by specialized medical equipment.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Something you are</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The element "something you exhibit" is often linked to specialized attributes. It may include neurological traits that can be identified by specialized medical equipment.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Someone you are</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The element "something you exhibit" is often linked to specialized attributes. It may include neurological traits that can be identified by specialized medical equipment.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[The letter I in IAM deals with which of the following items? Select two.]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The letter <i>I</i> in IAM deals with which of the following items? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Availability</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The word <i>identity</i> in identity and access management (IAM) covers both identity proofing and authentication.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Accounting</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The word <i>identity</i> in identity and access management (IAM) covers both identity proofing and authentication.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Authentication</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The word <i>identity</i> in identity and access management (IAM) covers both identity proofing and authentication.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Authorization</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The word <i>identity</i> in identity and access management (IAM) covers both identity proofing and authentication.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Identity proofing</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The word <i>identity</i> in identity and access management (IAM) covers both identity proofing and authentication.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Divya logs in to her online bank account using a username and password, then ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Divya logs in to her online bank account using a username and password, then proceeds to transfer money from one bank account to another. What likely safeguards has the bank implemented to secure her login credentials?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The username and password are combined and then a hash is created.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The server converts the password to a scrambled set of characters to be stored. The scrambling is performed by a one-way hash algorithm that creates a message digest of the password. The reason the original unscrambled password is not stored by the server is for security; an attacker who could steal the list of unscrambled passwords would then have access to all accounts.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A digest of the current password Divya set is stored for comparison.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The server converts the password to a scrambled set of characters to be stored. The scrambling is performed by a one-way hash algorithm that creates a message digest of the password. The reason the original unscrambled password is not stored by the server is for security; an attacker who could steal the list of unscrambled passwords would then have access to all accounts.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The password is encrypted with a strong encryption algorithm.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The server converts the password to a scrambled set of characters to be stored. The scrambling is performed by a one-way hash algorithm that creates a message digest of the password. The reason the original unscrambled password is not stored by the server is for security; an attacker who could steal the list of unscrambled passwords would then have access to all accounts.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It uses the PIN as the private key to encrypt the password.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The server converts the password to a scrambled set of characters to be stored. The scrambling is performed by a one-way hash algorithm that creates a message digest of the password. The reason the original unscrambled password is not stored by the server is for security; an attacker who could steal the list of unscrambled passwords would then have access to all accounts.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The password is stored in plaintext in a very secure repository.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The server converts the password to a scrambled set of characters to be stored. The scrambling is performed by a one-way hash algorithm that creates a message digest of the password. The reason the original unscrambled password is not stored by the server is for security; an attacker who could steal the list of unscrambled passwords would then have access to all accounts.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security professional is analyzing passwords. What two observations (select...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security professional is analyzing passwords. What two observations (select two) can the analyst make regarding the following password: L0nd0nbr1dge!3<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The variety of character sets indicates the user employed a good password policy.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The password uses a combination of appending and replacing so it is following a predictable pattern. Appending is adding letters, punctuation, and a number in that order. Examples of replacing include using a zero instead of the letter <i>o</i> and using a 1 instead of the letter <i>L</i>. Password cracking programs look for these patterns, so the password is relatively weak.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It exhibits characteristics of predictable patterns found among passwords.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The password uses a combination of appending and replacing so it is following a predictable pattern. Appending is adding letters, punctuation, and a number in that order. Examples of replacing include using a zero instead of the letter <i>o</i> and using a 1 instead of the letter <i>L</i>. Password cracking programs look for these patterns, so the password is relatively weak.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is a strong password because it contains at least eight characters.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The password uses a combination of appending and replacing so it is following a predictable pattern. Appending is adding letters, punctuation, and a number in that order. Examples of replacing include using a zero instead of the letter <i>o</i> and using a 1 instead of the letter <i>L</i>. Password cracking programs look for these patterns, so the password is relatively weak.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is a relatively weak password.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The password uses a combination of appending and replacing so it is following a predictable pattern. Appending is adding letters, punctuation, and a number in that order. Examples of replacing include using a zero instead of the letter <i>o</i> and using a 1 instead of the letter <i>L</i>. Password cracking programs look for these patterns, so the password is relatively weak.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following are likely reasons why Attaqui, a threat actor, ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following are likely reasons why Attaqui, a threat actor, prefers to use password spraying attacks when targeting accounts? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is less likely to raise any alarms.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A password spraying attack takes one or a small number of commonly used passwords and then uses this same password when trying to log in to several different user accounts. Because this targeted guess is spread across many different accounts, it is less likely to raise any alarms or lock out the user account from too many failed password attempts.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is a high-outcome attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A password spraying attack takes one or a small number of commonly used passwords and then uses this same password when trying to log in to several different user accounts. Because this targeted guess is spread across many different accounts, it is less likely to raise any alarms or lock out the user account from too many failed password attempts.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It will not lock out the user account.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A password spraying attack takes one or a small number of commonly used passwords and then uses this same password when trying to log in to several different user accounts. Because this targeted guess is spread across many different accounts, it is less likely to raise any alarms or lock out the user account from too many failed password attempts.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It does not require a lot of processing power.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A password spraying attack takes one or a small number of commonly used passwords and then uses this same password when trying to log in to several different user accounts. Because this targeted guess is spread across many different accounts, it is less likely to raise any alarms or lock out the user account from too many failed password attempts.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It typically has a considerable degree of success.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A password spraying attack takes one or a small number of commonly used passwords and then uses this same password when trying to log in to several different user accounts. Because this targeted guess is spread across many different accounts, it is less likely to raise any alarms or lock out the user account from too many failed password attempts.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following describes true statements regarding the process of ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following describes true statements regarding the process of uncovering passwords using a high-outcome password cracker?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The notion of high outcome is only possible when passwords are stored in plaintext.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Password crackers do not "unravel" a digest to determine the underlying password; instead, they compare digests created from their known passwords to the digests in the stolen password file of unknown user passwords. When the digests match, the password has been "cracked."</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It applies reverse-engineering techniques to uncover passwords based on entries in digest files.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Password crackers do not "unravel" a digest to determine the underlying password; instead, they compare digests created from their known passwords to the digests in the stolen password file of unknown user passwords. When the digests match, the password has been "cracked."</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It uses an online brute-force approach to cycle through combinations of characters to find a match.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Password crackers do not "unravel" a digest to determine the underlying password; instead, they compare digests created from their known passwords to the digests in the stolen password file of unknown user passwords. When the digests match, the password has been "cracked."</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It compares an existing database of hashes with hashes in the stolen password file.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Password crackers do not "unravel" a digest to determine the underlying password; instead, they compare digests created from their known passwords to the digests in the stolen password file of unknown user passwords. When the digests match, the password has been "cracked."</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A threat actor is building a computer for use in brute-force attacks. Which ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A threat actor is building a computer for use in brute-force attacks. Which of the following is the attacker most likely to consider highly desirable?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A system with a hard drive with a lot of storage capacity.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Graphics processing units (GPUs) are very good at performing video processing, which involves the repetitive work of performing the same function over and over on large groups of pixels on the screen. This makes GPUs superior to central processing units (CPUs) at repetitive tasks like breaking passwords.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A system with multiple powerful GPUs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Graphics processing units (GPUs) are very good at performing video processing, which involves the repetitive work of performing the same function over and over on large groups of pixels on the screen. This makes GPUs superior to central processing units (CPUs) at repetitive tasks like breaking passwords.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A system with multiple powerful CPUs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Graphics processing units (GPUs) are very good at performing video processing, which involves the repetitive work of performing the same function over and over on large groups of pixels on the screen. This makes GPUs superior to central processing units (CPUs) at repetitive tasks like breaking passwords.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A system with a very fast internet connection.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Graphics processing units (GPUs) are very good at performing video processing, which involves the repetitive work of performing the same function over and over on large groups of pixels on the screen. This makes GPUs superior to central processing units (CPUs) at repetitive tasks like breaking passwords.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements accurately describes the differences or ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements accurately describes the differences or similarities between a brute-force attack and a dictionary attack? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dictionary attacks are successful due to poor password policies.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A variation of an offline brute-force attack is a dictionary attack. Instead of using a wide range of candidate digests, a dictionary attack uses common dictionary words and phrases as candidates and then compares them against those in a stolen digest file. Dictionary attacks are successful because users often create passwords from simple dictionary words made possible by using a poor password policy.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Brute force is an offline attack whereas a dictionary attack is an online attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A variation of an offline brute-force attack is a dictionary attack. Instead of using a wide range of candidate digests, a dictionary attack uses common dictionary words and phrases as candidates and then compares them against those in a stolen digest file. Dictionary attacks are successful because users often create passwords from simple dictionary words made possible by using a poor password policy.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A dictionary attack compares plaintext whereas a brute-force attack compares hash values.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A variation of an offline brute-force attack is a dictionary attack. Instead of using a wide range of candidate digests, a dictionary attack uses common dictionary words and phrases as candidates and then compares them against those in a stolen digest file. Dictionary attacks are successful because users often create passwords from simple dictionary words made possible by using a poor password policy.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A dictionary attack uses a much wider range of candidate digests than a dictionary attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A variation of an offline brute-force attack is a dictionary attack. Instead of using a wide range of candidate digests, a dictionary attack uses common dictionary words and phrases as candidates and then compares them against those in a stolen digest file. Dictionary attacks are successful because users often create passwords from simple dictionary words made possible by using a poor password policy.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A dictionary attack is a variation of an offline brute-force attack.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A variation of an offline brute-force attack is a dictionary attack. Instead of using a wide range of candidate digests, a dictionary attack uses common dictionary words and phrases as candidates and then compares them against those in a stolen digest file. Dictionary attacks are successful because users often create passwords from simple dictionary words made possible by using a poor password policy.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A calculating attacker manages to obtain the password digest from a ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A calculating attacker manages to obtain the password digest from a department store. The attacker then proceeds to engage in a type of attack known as credential stuffing. How can you protect yourself against this type of attack?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Do not use a password that contains characters or patterns similar to the username.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Since most users repeat their passwords on multiple accounts, attackers do not have to limit their attacks to only the site from which the password digest was stolen. They could inject the username and password on any site, hoping the user had repeated the same credentials elsewhere. This type of attack is known as credential stuffing. To prevent being victimized from credential stuffing, do not use the same password on multiple accounts.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Do not use a password that can be uncovered by a mask based on statistical analysis.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Since most users repeat their passwords on multiple accounts, attackers do not have to limit their attacks to only the site from which the password digest was stolen. They could inject the username and password on any site, hoping the user had repeated the same credentials elsewhere. This type of attack is known as credential stuffing. To prevent being victimized from credential stuffing, do not use the same password on multiple accounts.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Change your password at least once a month.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Since most users repeat their passwords on multiple accounts, attackers do not have to limit their attacks to only the site from which the password digest was stolen. They could inject the username and password on any site, hoping the user had repeated the same credentials elsewhere. This type of attack is known as credential stuffing. To prevent being victimized from credential stuffing, do not use the same password on multiple accounts.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Do not use the same password on multiple accounts.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Since most users repeat their passwords on multiple accounts, attackers do not have to limit their attacks to only the site from which the password digest was stolen. They could inject the username and password on any site, hoping the user had repeated the same credentials elsewhere. This type of attack is known as credential stuffing. To prevent being victimized from credential stuffing, do not use the same password on multiple accounts.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security team at a research company determines they are going to use the ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security team at a research company determines they are going to use the following mask because it provides the highest probability of success: u?l?l?l?l?d?d?d? Which of the following is the research team most likely trying to achieve?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To conduct and research a rule attack based on the mask.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A rule attack conducts a statistical analysis on the stolen passwords. The results of this analysis are then used to create a mask of the format of the candidate password. The mask in the question tells the password cracking program to use an uppercase letter for the first position, a lowercase letter for the next four positions, and digits for the remaining three positions. Using a mask significantly reduces the time needed to crack a password. Note that a rule attack conducts a statistical analysis on passwords in a plaintext file to then create a mask.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To determine the type of characters in a password digest.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A rule attack conducts a statistical analysis on the stolen passwords. The results of this analysis are then used to create a mask of the format of the candidate password. The mask in the question tells the password cracking program to use an uppercase letter for the first position, a lowercase letter for the next four positions, and digits for the remaining three positions. Using a mask significantly reduces the time needed to crack a password. Note that a rule attack conducts a statistical analysis on passwords in a plaintext file to then create a mask.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To determine the most common password(s) based on the mask.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A rule attack conducts a statistical analysis on the stolen passwords. The results of this analysis are then used to create a mask of the format of the candidate password. The mask in the question tells the password cracking program to use an uppercase letter for the first position, a lowercase letter for the next four positions, and digits for the remaining three positions. Using a mask significantly reduces the time needed to crack a password. Note that a rule attack conducts a statistical analysis on passwords in a plaintext file to then create a mask.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >To determine the most common length of passwords in a password digest.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A rule attack conducts a statistical analysis on the stolen passwords. The results of this analysis are then used to create a mask of the format of the candidate password. The mask in the question tells the password cracking program to use an uppercase letter for the first position, a lowercase letter for the next four positions, and digits for the remaining three positions. Using a mask significantly reduces the time needed to crack a password. Note that a rule attack conducts a statistical analysis on passwords in a plaintext file to then create a mask.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Shivo's login credentials to log into work have been stolen. As a result, he ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Shivo's login credentials to log into work have been stolen. As a result, he is continuously receiving SMS text messages from the MFA app on his phone. Shivo thinks it might be an MFA fatigue attack but is not sure. What should he do?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Contact the help desk.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In an MFA (multifactor authentication) fatigue attack, a threat actor runs a script that attempts to log in repeatedly with stolen credentials, generating a seemingly endless stream of MFA push notifications sent to the user's smartphone. In many cases, the target will simply accept the MFA push notification to stop being bothered. In the scenario, the best option is to contact the help desk. If he tries to log in, an MFA push notification will be sent. If he accepts it, he may be accepting one generated by the threat actor, which would then grant them access.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Ignore the messages.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In an MFA (multifactor authentication) fatigue attack, a threat actor runs a script that attempts to log in repeatedly with stolen credentials, generating a seemingly endless stream of MFA push notifications sent to the user's smartphone. In many cases, the target will simply accept the MFA push notification to stop being bothered. In the scenario, the best option is to contact the help desk. If he tries to log in, an MFA push notification will be sent. If he accepts it, he may be accepting one generated by the threat actor, which would then grant them access.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Login to his account and change the password immediately.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In an MFA (multifactor authentication) fatigue attack, a threat actor runs a script that attempts to log in repeatedly with stolen credentials, generating a seemingly endless stream of MFA push notifications sent to the user's smartphone. In many cases, the target will simply accept the MFA push notification to stop being bothered. In the scenario, the best option is to contact the help desk. If he tries to log in, an MFA push notification will be sent. If he accepts it, he may be accepting one generated by the threat actor, which would then grant them access.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Accept the MFA push notification and then change the password.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In an MFA (multifactor authentication) fatigue attack, a threat actor runs a script that attempts to log in repeatedly with stolen credentials, generating a seemingly endless stream of MFA push notifications sent to the user's smartphone. In many cases, the target will simply accept the MFA push notification to stop being bothered. In the scenario, the best option is to contact the help desk. If he tries to log in, an MFA push notification will be sent. If he accepts it, he may be accepting one generated by the threat actor, which would then grant them access.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A mid-sized company requires users to log in using an OTP sent to their ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A mid-sized company requires users to log in using an OTP sent to their smartphone in an SMS text. However, their plan is to replace the current system of authentication and provide everyone with a security key. What would motivate the company to take this action?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because it requires a physical connection and does not rely on wireless technology.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Because security keys do not transmit OTPs or authentication codes, many security professionals recommend that users consider security keys for authentication. Despite its convenience, using a SMS text sent to a smartphone for authentication is not considered a secure option. An SMS text can be "phished" (a user is tricked into providing the code to an attacker through a phishing attack) and SMS texts can be intercepted.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because security keys are based on something that you know.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Because security keys do not transmit OTPs or authentication codes, many security professionals recommend that users consider security keys for authentication. Despite its convenience, using a SMS text sent to a smartphone for authentication is not considered a secure option. An SMS text can be "phished" (a user is tricked into providing the code to an attacker through a phishing attack) and SMS texts can be intercepted.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because security keys do not generate OTPs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Because security keys do not transmit OTPs or authentication codes, many security professionals recommend that users consider security keys for authentication. Despite its convenience, using a SMS text sent to a smartphone for authentication is not considered a secure option. An SMS text can be "phished" (a user is tricked into providing the code to an attacker through a phishing attack) and SMS texts can be intercepted.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The authentication codes transmitted by a security key are more secure than OTPs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Because security keys do not transmit OTPs or authentication codes, many security professionals recommend that users consider security keys for authentication. Despite its convenience, using a SMS text sent to a smartphone for authentication is not considered a secure option. An SMS text can be "phished" (a user is tricked into providing the code to an attacker through a phishing attack) and SMS texts can be intercepted.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements are true regarding physiological ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements are true regarding physiological biometrics? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >In some cases, retinal patterns may change during a person's lifetime.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Even though retinal patterns may be altered in cases of diabetes, glaucoma, or retinal degenerative disorders, the retina generally remains unchanged throughout a person's lifetime. Cognitive biometrics is easier for users to remember because it is based on their life experiences. This also makes it more difficult for an attacker to imitate.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Speech detection is an effective physiological biometric form of authentication.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Even though retinal patterns may be altered in cases of diabetes, glaucoma, or retinal degenerative disorders, the retina generally remains unchanged throughout a person's lifetime. Cognitive biometrics is easier for users to remember because it is based on their life experiences. This also makes it more difficult for an attacker to imitate.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is more difficult to imitate cognitive biometrics than physiological biometrics.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Even though retinal patterns may be altered in cases of diabetes, glaucoma, or retinal degenerative disorders, the retina generally remains unchanged throughout a person's lifetime. Cognitive biometrics is easier for users to remember because it is based on their life experiences. This also makes it more difficult for an attacker to imitate.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Biometric identifiers require specialized scanners.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Even though retinal patterns may be altered in cases of diabetes, glaucoma, or retinal degenerative disorders, the retina generally remains unchanged throughout a person's lifetime. Cognitive biometrics is easier for users to remember because it is based on their life experiences. This also makes it more difficult for an attacker to imitate.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Due to the uniqueness of fingerprints, they cannot be spoofed.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Even though retinal patterns may be altered in cases of diabetes, glaucoma, or retinal degenerative disorders, the retina generally remains unchanged throughout a person's lifetime. Cognitive biometrics is easier for users to remember because it is based on their life experiences. This also makes it more difficult for an attacker to imitate.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Windows Picture Touch is a very promising physiological biometric technology.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Even though retinal patterns may be altered in cases of diabetes, glaucoma, or retinal degenerative disorders, the retina generally remains unchanged throughout a person's lifetime. Cognitive biometrics is easier for users to remember because it is based on their life experiences. This also makes it more difficult for an attacker to imitate.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Navana is responsible for implementing a cognitive biometric system to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Navana is responsible for implementing a cognitive biometric system to authenticate users at her company. Which one of the following elements will employees need to possess to log in successfully?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Something you have</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Biometrics is a category of authentication that depends on the features and characteristics of an individual. This type of authentication, something you are, involves physiological biometrics and cognitive biometrics.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Something you can do</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Biometrics is a category of authentication that depends on the features and characteristics of an individual. This type of authentication, something you are, involves physiological biometrics and cognitive biometrics.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Something you know</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Biometrics is a category of authentication that depends on the features and characteristics of an individual. This type of authentication, something you are, involves physiological biometrics and cognitive biometrics.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Something you are</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Biometrics is a category of authentication that depends on the features and characteristics of an individual. This type of authentication, something you are, involves physiological biometrics and cognitive biometrics.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An experienced threat actor manages to steal a password digest with 4 million...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An experienced threat actor manages to steal a password digest with 4 million entries. Their plan is to use a methodical series of password attack tools to try to crack as many passwords as possible but none of the passwords are available in plaintext. Which of the following will most likely be the next attack tool they will use?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Mask attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A common sequence of password attack tools includes (1) custom wordlist, (2) custom wordlist using rule attack, (3) dictionary attack, (4) dictionary attack using rules, (5) updated custom wordlist using rules, (6) hybrid attack, (7) mask attack, and (8) brute-force attack. If a sample of the passwords in plaintext form cannot be examined, most attacks will skip to step 3. This will result in enough cracked passwords so that rules can be developed for the next step.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Hybrid attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A common sequence of password attack tools includes (1) custom wordlist, (2) custom wordlist using rule attack, (3) dictionary attack, (4) dictionary attack using rules, (5) updated custom wordlist using rules, (6) hybrid attack, (7) mask attack, and (8) brute-force attack. If a sample of the passwords in plaintext form cannot be examined, most attacks will skip to step 3. This will result in enough cracked passwords so that rules can be developed for the next step.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Brute-force attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A common sequence of password attack tools includes (1) custom wordlist, (2) custom wordlist using rule attack, (3) dictionary attack, (4) dictionary attack using rules, (5) updated custom wordlist using rules, (6) hybrid attack, (7) mask attack, and (8) brute-force attack. If a sample of the passwords in plaintext form cannot be examined, most attacks will skip to step 3. This will result in enough cracked passwords so that rules can be developed for the next step.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dictionary attack</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A common sequence of password attack tools includes (1) custom wordlist, (2) custom wordlist using rule attack, (3) dictionary attack, (4) dictionary attack using rules, (5) updated custom wordlist using rules, (6) hybrid attack, (7) mask attack, and (8) brute-force attack. If a sample of the passwords in plaintext form cannot be examined, most attacks will skip to step 3. This will result in enough cracked passwords so that rules can be developed for the next step.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[How is a TOTP different from an HOTP? Select two.]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">How is a TOTP different from an HOTP? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The timer interval in a TOTP is configurable but on an HOTP it resets on an hourly basis.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A time-based one-time password (TOTP) changes after a set period, such as every 30 to 60 seconds (this code is valid for only the brief period that it is displayed on the token). An HMAC-based one-time password (HOTP) is "event-driven" and changes when a specific event occurs, such as when a user enters a personal identification number on the token's keypad, which triggers the token to create a random code. While windowed tokens have some advantages, such as creating dynamic OTPs, they do require the most steps to complete the authentication process.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >An HOTP changes when a specific event occurs.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A time-based one-time password (TOTP) changes after a set period, such as every 30 to 60 seconds (this code is valid for only the brief period that it is displayed on the token). An HMAC-based one-time password (HOTP) is "event-driven" and changes when a specific event occurs, such as when a user enters a personal identification number on the token's keypad, which triggers the token to create a random code. While windowed tokens have some advantages, such as creating dynamic OTPs, they do require the most steps to complete the authentication process.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A TOTP uses a software token whereas an HOTP uses a hardware token.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A time-based one-time password (TOTP) changes after a set period, such as every 30 to 60 seconds (this code is valid for only the brief period that it is displayed on the token). An HMAC-based one-time password (HOTP) is "event-driven" and changes when a specific event occurs, such as when a user enters a personal identification number on the token's keypad, which triggers the token to create a random code. While windowed tokens have some advantages, such as creating dynamic OTPs, they do require the most steps to complete the authentication process.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >They both require the most steps to complete the authentication process.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A time-based one-time password (TOTP) changes after a set period, such as every 30 to 60 seconds (this code is valid for only the brief period that it is displayed on the token). An HMAC-based one-time password (HOTP) is "event-driven" and changes when a specific event occurs, such as when a user enters a personal identification number on the token's keypad, which triggers the token to create a random code. While windowed tokens have some advantages, such as creating dynamic OTPs, they do require the most steps to complete the authentication process.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >A TOTP is more secure than an HOTP.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A time-based one-time password (TOTP) changes after a set period, such as every 30 to 60 seconds (this code is valid for only the brief period that it is displayed on the token). An HMAC-based one-time password (HOTP) is "event-driven" and changes when a specific event occurs, such as when a user enters a personal identification number on the token's keypad, which triggers the token to create a random code. While windowed tokens have some advantages, such as creating dynamic OTPs, they do require the most steps to complete the authentication process.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Pooma is researching the viability of implementing keystroke dynamics to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Pooma is researching the viability of implementing keystroke dynamics to authenticate users. She writes a report highlighting some of the benefits. Which of the following statements is she most likely to include in the report as well as consider in the implementation plan? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The required security key is linked to the keyboard, making security breaches extremely difficult.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Keystroke dynamics is a type of behavioral biometrics that recognizes a user's unique typing rhythm. It requires no specialized hardware and because the user does not have to take any additional steps beyond entering a username and password, some security experts predict that keystroke dynamics will become more widespread soon.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It only requires a specialized keyboard that is not too expensive.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Keystroke dynamics is a type of behavioral biometrics that recognizes a user's unique typing rhythm. It requires no specialized hardware and because the user does not have to take any additional steps beyond entering a username and password, some security experts predict that keystroke dynamics will become more widespread soon.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >No additional steps are required beyond entering the username and password.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Keystroke dynamics is a type of behavioral biometrics that recognizes a user's unique typing rhythm. It requires no specialized hardware and because the user does not have to take any additional steps beyond entering a username and password, some security experts predict that keystroke dynamics will become more widespread soon.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It requires no specialized hardware.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Keystroke dynamics is a type of behavioral biometrics that recognizes a user's unique typing rhythm. It requires no specialized hardware and because the user does not have to take any additional steps beyond entering a username and password, some security experts predict that keystroke dynamics will become more widespread soon.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is widely used and very effective.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Keystroke dynamics is a type of behavioral biometrics that recognizes a user's unique typing rhythm. It requires no specialized hardware and because the user does not have to take any additional steps beyond entering a username and password, some security experts predict that keystroke dynamics will become more widespread soon.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security engineer needs to implement password authentication on a highly ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security engineer needs to implement password authentication on a highly specialized system. A requirement is that if two different users specify the same password, the stored digests will not be the same. How can this be accomplished?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a different asymmetrical encryption key for each user.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Salting consists of a random string used in hash algorithms. Passwords can be protected by adding this random string to the user's plaintext password before it is hashed. Salts make dictionary attacks and brute-force attacks for cracking many passwords much more difficult.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use SHA instead of MD5 as the hashing algorithm to create the digest.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Salting consists of a random string used in hash algorithms. Passwords can be protected by adding this random string to the user's plaintext password before it is hashed. Salts make dictionary attacks and brute-force attacks for cracking many passwords much more difficult.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Implement salting to make dictionary and brute-force attacks more difficult.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Salting consists of a random string used in hash algorithms. Passwords can be protected by adding this random string to the user's plaintext password before it is hashed. Salts make dictionary attacks and brute-force attacks for cracking many passwords much more difficult.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use peppering techniques that slightly modify the password hashing function.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Salting consists of a random string used in hash algorithms. Passwords can be protected by adding this random string to the user's plaintext password before it is hashed. Salts make dictionary attacks and brute-force attacks for cracking many passwords much more difficult.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A security audit firm recommends using a technology that will help protect ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A security audit firm recommends using a technology that will help protect password digests at a corporation. Their recommendation will dramatically reduce the efficiency of password cracking endeavors should the password digest ever be stolen. Which of the following reflects what the security audit firm may have recommended? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Password vaulting</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Key stretching is a more secure approach for creating password digests. It uses a specialized password hash algorithm that is intentionally designed to be slower. This would limit the ability of an attacker to crack passwords because it requires significantly more time to create each candidate digest, thus slowing down the entire cracking process. Argon2 is a key stretching algorithm that can be configured based on several different parameters.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Bincrypt</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Key stretching is a more secure approach for creating password digests. It uses a specialized password hash algorithm that is intentionally designed to be slower. This would limit the ability of an attacker to crack passwords because it requires significantly more time to create each candidate digest, thus slowing down the entire cracking process. Argon2 is a key stretching algorithm that can be configured based on several different parameters.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Argon2</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Key stretching is a more secure approach for creating password digests. It uses a specialized password hash algorithm that is intentionally designed to be slower. This would limit the ability of an attacker to crack passwords because it requires significantly more time to create each candidate digest, thus slowing down the entire cracking process. Argon2 is a key stretching algorithm that can be configured based on several different parameters.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >SAML encryption</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Key stretching is a more secure approach for creating password digests. It uses a specialized password hash algorithm that is intentionally designed to be slower. This would limit the ability of an attacker to crack passwords because it requires significantly more time to create each candidate digest, thus slowing down the entire cracking process. Argon2 is a key stretching algorithm that can be configured based on several different parameters.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Key stretching</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Key stretching is a more secure approach for creating password digests. It uses a specialized password hash algorithm that is intentionally designed to be slower. This would limit the ability of an attacker to crack passwords because it requires significantly more time to create each candidate digest, thus slowing down the entire cracking process. Argon2 is a key stretching algorithm that can be configured based on several different parameters.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A large company wants to manage passwords in such a way to, among other ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A large company wants to manage passwords in such a way to, among other things, require users to log a valid reason for accessing specific resources. In addition, they want to revoke access to those resources after a user session to safeguard privileged accounts. Which of the following should the company implement?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Password keys</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Enterprise-level password vaulting stores user password credentials in a highly protected database (vault) in the network. In addition, it can also require users to document a valid reason for accessing a particular resource and revoke access after a user session to safeguard privileged accounts from unauthorized access and misuse.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Password vaulting</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Enterprise-level password vaulting stores user password credentials in a highly protected database (vault) in the network. In addition, it can also require users to document a valid reason for accessing a particular resource and revoke access after a user session to safeguard privileged accounts from unauthorized access and misuse.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Password manager</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Enterprise-level password vaulting stores user password credentials in a highly protected database (vault) in the network. In addition, it can also require users to document a valid reason for accessing a particular resource and revoke access after a user session to safeguard privileged accounts from unauthorized access and misuse.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Dynamic passwords</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Enterprise-level password vaulting stores user password credentials in a highly protected database (vault) in the network. In addition, it can also require users to document a valid reason for accessing a particular resource and revoke access after a user session to safeguard privileged accounts from unauthorized access and misuse.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Conrad stores multiple passwords in a user vault file that is protected by ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Conrad stores multiple passwords in a user vault file that is protected by one strong password. Features include enhanced encryption and requiring a secret key file to be present when entering the master password to open the vault. Which of the following is Conrad using?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Password manager</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A user password manager is a software application or online website that stores user passwords along with login information. Users can create and store multiple strong passwords in a single user "vault" file that is protected by one strong master password. Some password managers require that a secret key file be present when entering the master password to open the vault so that even if the vault file was stolen, it still could not be opened.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Password vault</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A user password manager is a software application or online website that stores user passwords along with login information. Users can create and store multiple strong passwords in a single user "vault" file that is protected by one strong master password. Some password managers require that a secret key file be present when entering the master password to open the vault so that even if the vault file was stolen, it still could not be opened.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Password crypt</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A user password manager is a software application or online website that stores user passwords along with login information. Users can create and store multiple strong passwords in a single user "vault" file that is protected by one strong master password. Some password managers require that a secret key file be present when entering the master password to open the vault so that even if the vault file was stolen, it still could not be opened.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Password key</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A user password manager is a software application or online website that stores user passwords along with login information. Users can create and store multiple strong passwords in a single user "vault" file that is protected by one strong master password. Some password managers require that a secret key file be present when entering the master password to open the vault so that even if the vault file was stolen, it still could not be opened.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[An organization has been using a password management system/vault for their ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An organization has been using a password management system/vault for their employees. However, they are concerned because they believe it is susceptible to malware. Which of the following is a possible solution to help minimize the concern?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a strengthening strategy called peppering.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A weakness of vaults is that they are software based and could be susceptible to malware. More secure hardware-based solutions are also available in which to store passwords. They are called hardware password keys. Just as a security key can be used by itself for MFA, a password key can also be used as a separate storage facility for passwords. Password keys often serve as a hardware-based password manager, MFA security key, and file encryption device.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a secure software password manager.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A weakness of vaults is that they are software based and could be susceptible to malware. More secure hardware-based solutions are also available in which to store passwords. They are called hardware password keys. Just as a security key can be used by itself for MFA, a password key can also be used as a separate storage facility for passwords. Password keys often serve as a hardware-based password manager, MFA security key, and file encryption device.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a hardened password vault.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A weakness of vaults is that they are software based and could be susceptible to malware. More secure hardware-based solutions are also available in which to store passwords. They are called hardware password keys. Just as a security key can be used by itself for MFA, a password key can also be used as a separate storage facility for passwords. Password keys often serve as a hardware-based password manager, MFA security key, and file encryption device.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Use a hardware password key.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A weakness of vaults is that they are software based and could be susceptible to malware. More secure hardware-based solutions are also available in which to store passwords. They are called hardware password keys. Just as a security key can be used by itself for MFA, a password key can also be used as a separate storage facility for passwords. Password keys often serve as a hardware-based password manager, MFA security key, and file encryption device.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following areas should Jochebed's company address to ensure they...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following areas should Jochebed's company address to ensure they are following sound practices relative to passwords? Select all that apply.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Age</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Provisioning (initially setting up user accounts) should include policies that address password best practices such as minimum password length, password age, and reuse.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Reuse</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Provisioning (initially setting up user accounts) should include policies that address password best practices such as minimum password length, password age, and reuse.</div>]]></text></feedback>
+</answer>
+<answer fraction="33.3333" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Length</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Provisioning (initially setting up user accounts) should include policies that address password best practices such as minimum password length, password age, and reuse.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Expiration</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Provisioning (initially setting up user accounts) should include policies that address password best practices such as minimum password length, password age, and reuse.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >At least eight characters with a high degree of complexity</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Provisioning (initially setting up user accounts) should include policies that address password best practices such as minimum password length, password age, and reuse.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Yvon logs into a B2B system that uses SAML as one of its components to ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Yvon logs into a B2B system that uses SAML as one of its components to authenticate users. Which of the following is used to digitally sign Yvon's username?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Secure hashing algorithm</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In one of the steps in the authentication process, the identity provider generates a Security Assertion Markup Language (SAML) response that contains the authenticated user's username, which is then digitally signed using asymmetric cryptography.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Asymmetric hashing algorithm</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In one of the steps in the authentication process, the identity provider generates a Security Assertion Markup Language (SAML) response that contains the authenticated user's username, which is then digitally signed using asymmetric cryptography.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Symmetric cryptography</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In one of the steps in the authentication process, the identity provider generates a Security Assertion Markup Language (SAML) response that contains the authenticated user's username, which is then digitally signed using asymmetric cryptography.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Asymmetric cryptography</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">In one of the steps in the authentication process, the identity provider generates a Security Assertion Markup Language (SAML) response that contains the authenticated user's username, which is then digitally signed using asymmetric cryptography.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Zarak is researching methods of authentication that do not rely on passwords....]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Zarak is researching methods of authentication that do not rely on passwords. He comes across a novel alternative called passkeys. Which of the following accurately describes its characteristics? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is a new generation of TPM.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Passkeys refer to various methods for storing authenticating information in hardware. They are also completely resistant to credential phishing, credential stuffing, and similar attacks. Passkeys combine multiple authentication factors into a single package that is managed by the device's OS.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It uses multifactor authentication.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Passkeys refer to various methods for storing authenticating information in hardware. They are also completely resistant to credential phishing, credential stuffing, and similar attacks. Passkeys combine multiple authentication factors into a single package that is managed by the device's OS.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It stores authentication information in hardware.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Passkeys refer to various methods for storing authenticating information in hardware. They are also completely resistant to credential phishing, credential stuffing, and similar attacks. Passkeys combine multiple authentication factors into a single package that is managed by the device's OS.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >It is a USB device that unlocks a specific piece of hardware.<br /></p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Passkeys refer to various methods for storing authenticating information in hardware. They are also completely resistant to credential phishing, credential stuffing, and similar attacks. Passkeys combine multiple authentication factors into a single package that is managed by the device's OS.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[A threat actor gains access to a system by compromising a user's account. The...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A threat actor gains access to a system by compromising a user's account. The threat actor is then able to execute programs with the permissions of the subject whose account was compromised. This represents a weakness of which access control scheme?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DAC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A weakness of Discretionary Access Control (DAC) is that a subject's permissions will be "inherited" by any programs that the subject executes. A threat actor can take advantage of this inheritance because users frequently have a high level of privileges. Malware that is downloaded onto a user's computer that uses the DAC scheme would then run at the same high level as the user's privileges.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A weakness of Discretionary Access Control (DAC) is that a subject's permissions will be "inherited" by any programs that the subject executes. A threat actor can take advantage of this inheritance because users frequently have a high level of privileges. Malware that is downloaded onto a user's computer that uses the DAC scheme would then run at the same high level as the user's privileges.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RBAC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A weakness of Discretionary Access Control (DAC) is that a subject's permissions will be "inherited" by any programs that the subject executes. A threat actor can take advantage of this inheritance because users frequently have a high level of privileges. Malware that is downloaded onto a user's computer that uses the DAC scheme would then run at the same high level as the user's privileges.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ABAC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">A weakness of Discretionary Access Control (DAC) is that a subject's permissions will be "inherited" by any programs that the subject executes. A threat actor can take advantage of this inheritance because users frequently have a high level of privileges. Malware that is downloaded onto a user's computer that uses the DAC scheme would then run at the same high level as the user's privileges.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[If MAC is more restrictive than DAC, why does Windows include the use of DAC ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">If MAC is more restrictive than DAC, why does Windows include the use of DAC when granting access?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because Windows' version of DAC includes SIDs and integrity levels on every object.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft Windows uses a MAC implementation called Mandatory Integrity Control (MIC) that ensures data integrity by controlling access to securable objects. MIC works in addition to Windows DAC: Windows first checks any requests against MIC and, if they pass, it then checks DAC.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because it first checks any requests against MIC and, if they pass, it then checks DAC.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft Windows uses a MAC implementation called Mandatory Integrity Control (MIC) that ensures data integrity by controlling access to securable objects. MIC works in addition to Windows DAC: Windows first checks any requests against MIC and, if they pass, it then checks DAC.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because it first checks any requests against MAC and, if they pass, it then checks DAC.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft Windows uses a MAC implementation called Mandatory Integrity Control (MIC) that ensures data integrity by controlling access to securable objects. MIC works in addition to Windows DAC: Windows first checks any requests against MIC and, if they pass, it then checks DAC.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because Windows assigns users, processes, and devices a privilege label in its DAC implementation.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft Windows uses a MAC implementation called Mandatory Integrity Control (MIC) that ensures data integrity by controlling access to securable objects. MIC works in addition to Windows DAC: Windows first checks any requests against MIC and, if they pass, it then checks DAC.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Because Windows uses a highly secure version of DAC that provides the needed level of protection.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Microsoft Windows uses a MAC implementation called Mandatory Integrity Control (MIC) that ensures data integrity by controlling access to securable objects. MIC works in addition to Windows DAC: Windows first checks any requests against MIC and, if they pass, it then checks DAC.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Which of the following statements accurately describes the differences or ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Which of the following statements accurately describes the differences or similarities between RB-RBAC and ABAC? Select two.<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>false</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >RB-RBAC rules can be formatted using an If-Then-Else structure.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Rule-Based Access Control scheme, also called the Rule-Based Role-Based Access Control (RB-RBAC) scheme, can dynamically assign roles to subjects based on a set of rules. Each resource object contains a set of access properties based on the rules. When a user attempts to access that resource, the system checks the rules contained in that object to determine if the access is permissible. Attribute-Based Access Control (ABAC) uses flexible policies that can combine attributes. These policies can take advantage of many different types of attributes, such as object, subject, and environment attributes.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >The RB-RBAC scheme can dynamically assign roles to subjects based on a set of rules.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Rule-Based Access Control scheme, also called the Rule-Based Role-Based Access Control (RB-RBAC) scheme, can dynamically assign roles to subjects based on a set of rules. Each resource object contains a set of access properties based on the rules. When a user attempts to access that resource, the system checks the rules contained in that object to determine if the access is permissible. Attribute-Based Access Control (ABAC) uses flexible policies that can combine attributes. These policies can take advantage of many different types of attributes, such as object, subject, and environment attributes.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >Both RBAC and RB-RBAC rules can be modified by users under very specific circumstances.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Rule-Based Access Control scheme, also called the Rule-Based Role-Based Access Control (RB-RBAC) scheme, can dynamically assign roles to subjects based on a set of rules. Each resource object contains a set of access properties based on the rules. When a user attempts to access that resource, the system checks the rules contained in that object to determine if the access is permissible. Attribute-Based Access Control (ABAC) uses flexible policies that can combine attributes. These policies can take advantage of many different types of attributes, such as object, subject, and environment attributes.</div>]]></text></feedback>
+</answer>
+<answer fraction="50" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ABAC uses flexible policies that can combine attributes.</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">The Rule-Based Access Control scheme, also called the Rule-Based Role-Based Access Control (RB-RBAC) scheme, can dynamically assign roles to subjects based on a set of rules. Each resource object contains a set of access properties based on the rules. When a user attempts to access that resource, the system checks the rules contained in that object to determine if the access is permissible. Attribute-Based Access Control (ABAC) uses flexible policies that can combine attributes. These policies can take advantage of many different types of attributes, such as object, subject, and environment attributes.</div>]]></text></feedback>
+</answer>
+</question>
+<question type="multichoice">
+<name><text><![CDATA[Dex logs into a system that uses a rather inefficient mechanism to check ...]]></text></name>
+<questiontext format="html"><text><![CDATA[<div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">Dex logs into a system that uses a rather inefficient mechanism to check permissions. He issues a command to determine what files he can access and what operations he can perform on those files. What type of permission or authorization mechanism is most likely being used on the system?<br /><br /></div>]]></text></questiontext>
+<generalfeedback format="html"><text><![CDATA[]]></text></generalfeedback>
+<defaultgrade>1.0000000</defaultgrade>
+<penalty>0.3333333</penalty>
+<hidden>0</hidden>
+<single>true</single><shuffleanswers>true</shuffleanswers>
+<answernumbering>abc</answernumbering>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >IAM</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An access control list (ACL) is a set of permissions (authorizations) that is attached to an object. This list specifies who is allowed to access an object and what operations they can perform on it. When a user requests to perform an operation on an object, the system checks the ACL for an approved entry to decide if the operation is allowed. Using ACLs is not efficient because the ACL for each file, process, or resource must be checked every time the resource is accessed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >MAC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An access control list (ACL) is a set of permissions (authorizations) that is attached to an object. This list specifies who is allowed to access an object and what operations they can perform on it. When a user requests to perform an operation on an object, the system checks the ACL for an approved entry to decide if the operation is allowed. Using ACLs is not efficient because the ACL for each file, process, or resource must be checked every time the resource is accessed.</div>]]></text></feedback>
+</answer>
+<answer fraction="100" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ACL</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An access control list (ACL) is a set of permissions (authorizations) that is attached to an object. This list specifies who is allowed to access an object and what operations they can perform on it. When a user requests to perform an operation on an object, the system checks the ACL for an approved entry to decide if the operation is allowed. Using ACLs is not efficient because the ACL for each file, process, or resource must be checked every time the resource is accessed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >DAC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An access control list (ACL) is a set of permissions (authorizations) that is attached to an object. This list specifies who is allowed to access an object and what operations they can perform on it. When a user requests to perform an operation on an object, the system checks the ACL for an approved entry to decide if the operation is allowed. Using ACLs is not efficient because the ACL for each file, process, or resource must be checked every time the resource is accessed.</div>]]></text></feedback>
+</answer>
+<answer fraction="0" format="html"><text><![CDATA[<p style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal" >ABAC</p>]]></text>
+<feedback format="html"><text><![CDATA[Rationale: <div style="font-family: times new roman; font-size: 12pt; color: #000000; font-weight: normal">An access control list (ACL) is a set of permissions (authorizations) that is attached to an object. This list specifies who is allowed to access an object and what operations they can perform on it. When a user requests to perform an operation on an object, the system checks the ACL for an approved entry to decide if the operation is allowed. Using ACLs is not efficient because the ACL for each file, process, or resource must be checked every time the resource is accessed.</div>]]></text></feedback>
+</answer>
+</question>
+</quiz>
