@@ -115,7 +115,7 @@ lumilearn/
 ```
 
 ## Open items
-- Permission review: confirm that file downloads and every view check enrolment and role.
+- Permission review done 2026-12-02: access checks hold, and `tests/test_permissions.py` locks them in. Sign-in is throttled per email. Still open: the bootstrap admin uses a fixed public password until first sign-in, and `/admin/` is publicly reachable.
 - Full Docker Compose deployment and browser walk-through have not been tested.
 - Later idea: a class storage folder for file sharing (large files, software), possibly after phase 6.
 - The sample backup has no images or cloze, so those need generated fixtures.

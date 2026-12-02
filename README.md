@@ -68,5 +68,9 @@ docker compose exec web python manage.py createsuperuser
 ```
 
 The web service applies migrations and collects static files on startup. Postgres, uploaded media, and Caddy certificate data use named volumes.
+Sign-in is throttled: five failed attempts lock that email address for 15 minutes
+(`LOGIN_MAX_FAILURES`, `LOGIN_LOCKOUT_SECONDS`). The counter is held in memory by the
+single gunicorn worker, so configure a shared cache before adding workers.
+
 The attachment limit defaults to 100 MiB. Set `COURSE_UPLOAD_MAX_BYTES` to change it
 and leave room for multipart form overhead in Caddy's `COURSE_REQUEST_MAX_BYTES`.
