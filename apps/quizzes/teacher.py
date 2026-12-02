@@ -6,6 +6,7 @@ from django.contrib import messages
 from django.core.paginator import Paginator
 from django.db import transaction
 from django.db.models import Q
+from django.db.models.deletion import RestrictedError
 from django.http import HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -59,8 +60,10 @@ def bank_search(request, course):
 def dashboard(request, course_id):
     course = get_object_or_404(Course, pk=course_id)
     labels, page, category, query = bank_search(request, course)
+    paths = dict(labels)
     return render(request, "quizzes/dashboard.html", {
         "course": course, "quizzes": Quiz.objects.filter(course=course), "question_page": page, "banks": labels,
+        "bank_rows": [(question, paths.get(question.category_id)) for question in page],
         "category": category, "query": query,
     })
 
@@ -113,7 +116,31 @@ def question_editor(request, course_id, pk=None):
     return render(request, "quizzes/editor.html", {
         "title": "Edit question" if pk else "New question", "form": form, "formset": answers,
         "group": "Answers", "add_label": "Add answer", "question_editor": True, "course": course,
+        "question_id": pk,
     })
+
+
+@teacher_required
+@transaction.atomic
+def delete_question(request, course_id, pk):
+    questions = Question.objects.filter(course_id=course_id)
+    if request.method == "POST":
+        questions = questions.select_for_update()
+    question = get_object_or_404(questions, pk=pk)
+    filters = {key: request.GET[key] for key in ("category", "q", "page") if key in request.GET}
+    return_url = reverse("quizzes:dashboard", args=[course_id], query=filters)
+    quizzes = Quiz.objects.filter(quiz_questions__question=question)
+    if request.method == "POST" and not quizzes.exists():
+        try:
+            question.delete()
+        except RestrictedError:
+            pass
+        else:
+            messages.success(request, "Question deleted.")
+            return redirect(return_url)
+    return render(request, "quizzes/delete_question.html", {
+        "question": question, "quizzes": quizzes, "return_url": return_url,
+    }, status=409 if request.method == "POST" else 200)
 
 
 @teacher_required

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Delete question | LumiLearn{% endblock %}
+{% block content %}
+<h1>Delete question</h1>
+<p><strong>{{ question.name }}</strong></p>
+{% if quizzes %}
+  <p>Remove this question from the following quizzes before deleting it.</p>
+  <ul>{% for quiz in quizzes %}
+    <li><a href="{% url 'quizzes:edit' question.course_id quiz.pk %}">{{ quiz.title }}</a></li>
+  {% endfor %}</ul>
+  <p><a href="{{ return_url }}">Back to question bank</a></p>
+{% else %}
+  <p>This permanently removes the question from the bank. Saved attempts retain their question snapshots.</p>
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit">Delete question</button>
+    <a href="{{ return_url }}">Cancel</a>
+  </form>
+{% endif %}
+{% endblock %}

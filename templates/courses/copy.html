@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Copy course | LumiLearn{% endblock %}
+{% block content %}
+<h1>Copy {{ course.title }}</h1>
+<p>The new draft includes the course content, attachments, quizzes, and question banks. It starts with zero enrolments and quiz attempts.</p>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Copy course</button>
+  <a href="{% url 'courses:detail' course.pk %}">Cancel</a>
+</form>
+{% endblock %}

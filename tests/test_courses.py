@@ -4,6 +4,7 @@ from django.urls import reverse
 
 from apps.accounts.models import User
 from apps.courses.models import ContentBlock, Course, Enrolment, Section
+from apps.quizzes.models import Answer, Attempt, Question, QuestionCategory, Quiz, QuizQuestion
 
 
 pytestmark = pytest.mark.django_db
@@ -19,6 +20,54 @@ def teacher(client):
 @pytest.fixture
 def student():
     return User.objects.create_user("student@example.com", "Student", "student-password", is_active=True)
+
+
+def test_copy_course_resources_and_rename(client, teacher, student, settings, tmp_path):
+    settings.MEDIA_ROOT = tmp_path
+    course = Course.objects.create(title="Original", is_published=True)
+    course.students.add(student)
+    section = Section.objects.create(course=course, title="Day 1")
+    subsection = Section.objects.create(course=course, parent=section, title="Readings", is_visible=False)
+    bank = QuestionCategory.objects.create(course=course, name="Bank")
+    category = QuestionCategory.objects.create(course=course, parent=bank, name="Chapter")
+    question = Question.objects.create(
+        course=course, category=category, name="Question", text="Question?", question_type=Question.Type.SINGLE,
+    )
+    Answer.objects.create(question=question, text="Yes", fraction=1)
+    quiz = Quiz.objects.create(course=course, title="Quiz", pool_category=bank, pool_size=1)
+    QuizQuestion.objects.create(quiz=quiz, question=question)
+    ContentBlock.objects.create(section=subsection, block_type=ContentBlock.Type.QUIZ, quiz=quiz, quiz_heading_level=5)
+    attachment = ContentBlock.objects.create(
+        section=subsection, block_type=ContentBlock.Type.FILE, attachment=SimpleUploadedFile("notes.txt", b"Notes"),
+    )
+    copy_url = reverse("courses:copy", args=[course.pk])
+    assert b"Copy of Original" in client.get(copy_url).content
+    response = client.post(copy_url, {"title": "Duplicate"})
+    copied = Course.objects.get(title="Duplicate")
+    assert response.url == reverse("courses:detail", args=[copied.pk])
+    assert not copied.is_published and not copied.students.exists()
+    assert not Attempt.objects.filter(course=copied).exists()
+    copied_subsection = copied.sections.get(title="Readings")
+    assert copied_subsection.parent.course_id == copied.pk and not copied_subsection.is_visible
+    copied_quiz = copied_subsection.blocks.get(block_type=ContentBlock.Type.QUIZ)
+    assert copied_quiz.quiz_heading_level == 5
+    assert copied_quiz.quiz_id != quiz.pk and copied_quiz.quiz.course_id == copied.pk
+    assert copied_quiz.quiz.pool_category.course_id == copied.pk
+    copied_question = copied_quiz.quiz.quiz_questions.get().question
+    assert copied_question.pk != question.pk and copied_question.category.parent_id == copied_quiz.quiz.pool_category_id
+    assert copied_question.answers.get().text == "Yes"
+    copied_attachment = copied_subsection.blocks.get(block_type=ContentBlock.Type.FILE)
+    assert copied_attachment.attachment.name != attachment.attachment.name
+    with copied_attachment.attachment.open("rb") as file:
+        assert file.read() == b"Notes"
+
+    rename_url = reverse("courses:edit", args=[copied.pk])
+    assert client.post(rename_url, {"title": "Renamed copy"}).status_code == 302
+    copied.refresh_from_db()
+    course.refresh_from_db()
+    assert copied.title == "Renamed copy" and course.title == "Original"
+    client.force_login(student)
+    assert client.post(copy_url, {"title": "Student copy"}).status_code == 403
 
 
 def test_teacher_publishes_and_enrols_student(client, teacher, student):

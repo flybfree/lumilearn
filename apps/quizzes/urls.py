@@ -11,6 +11,7 @@ course_patterns = [
     path("questions/new/", teacher.question_editor, name="question_create"),
     path("questions/bank/", teacher.bank_questions, name="bank_questions"),
     path("questions/<int:pk>/edit/", teacher.question_editor, name="question_edit"),
+    path("questions/<int:pk>/delete/", teacher.delete_question, name="question_delete"),
     path("categories/new/", teacher.category_editor, name="category_create"),
     path("new/", teacher.quiz_editor, name="create"),
     path("<int:pk>/edit/", teacher.quiz_editor, name="edit"),

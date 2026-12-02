@@ -21,9 +21,11 @@
 </form>
 <p>{{ question_page.paginator.count }} question{{ question_page.paginator.count|pluralize }}</p>
 <ul>
-  {% for question in question_page %}
+  {% for question, bank_path in bank_rows %}
     <li><a href="{% url 'quizzes:question_edit' course.pk question.pk %}">{{ question.name }}</a>
-      · {{ question.get_question_type_display }}{% if question.category %} · {{ question.category }}{% endif %}</li>
+      · {{ question.get_question_type_display }}{% if bank_path %} · {{ bank_path }}{% endif %}
+      · <a href="{% url 'quizzes:question_delete' course.pk question.pk %}{% querystring %}" aria-label="Delete {{ question.name }}">Delete</a>
+    </li>
   {% empty %}<li>No questions match.</li>{% endfor %}
 </ul>
 {% if question_page.has_other_pages %}

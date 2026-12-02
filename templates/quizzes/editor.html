@@ -45,6 +45,7 @@
   </fieldset>
   <p><button type="submit">Save</button> <a href="{% url 'quizzes:dashboard' course.pk %}">Cancel</a></p>
 </form>
+{% if question_id %}<p><a href="{% url 'quizzes:question_delete' course.pk question_id %}">Delete question</a></p>{% endif %}
 <script src="{% static 'quizzes/editor.js' %}" defer></script>
 {% if quiz_editor %}<script src="{% static 'quizzes/bank-picker.js' %}" defer></script>{% endif %}
 {% endblock %}

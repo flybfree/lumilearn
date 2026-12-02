@@ -3,6 +3,8 @@ from dataclasses import dataclass, field
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from hashlib import sha256
 from html import unescape
+from functools import lru_cache
+from pathlib import PurePath
 import base64
 import re
 from urllib.parse import unquote
@@ -22,7 +24,6 @@ IMAGE_SIGNATURES = (
     (b"\x89PNG\r\n\x1a\n", "image/png"), (b"\xff\xd8\xff", "image/jpeg"),
     (b"GIF87a", "image/gif"), (b"GIF89a", "image/gif"),
 )
-DEFAULT_CATEGORY = ("Imported questions",)
 SUPPORTED_TYPES = {"multichoice", "truefalse", "multianswer", *STRUCTURED_TYPES}
 PRECISION = Decimal("0.0000001")
 
@@ -52,7 +53,7 @@ class ParsedQuestion:
 
     @property
     def identity(self):
-        return self.name, self.text
+        return self.source, self.category, self.name, self.text
 
     @property
     def bank(self):
@@ -223,7 +224,7 @@ def parse_files(files):
             raise ImportError(f"{name} is not valid XML (line {exc.lineno}).") from exc
         if root.getroottree().docinfo.doctype or root.tag != "quiz":
             raise ImportError(f"{name} must be Moodle XML with a quiz root and no document type declaration.")
-        category = DEFAULT_CATEGORY
+        category = ()
         for node in root.findall("question"):
             kind = node.get("type", "")
             if kind == "category":
@@ -232,7 +233,7 @@ def parse_files(files):
                     components = components[1:]
                 if len(components) > 30 or any(len(component) > 200 for component in components):
                     raise ImportError(f"{name} exceeds the category limit of 30 levels and 200 characters per name.")
-                category = tuple(components) or DEFAULT_CATEGORY
+                category = tuple(components)
                 continue
             title = node.findtext("name/text", "").strip() or "Unnamed question"
             if kind not in SUPPORTED_TYPES:
@@ -246,28 +247,74 @@ def parse_files(files):
 
 
 def existing_questions(course):
+    categories = {
+        category.pk: category for category in QuestionCategory.objects.filter(course=course)
+    }
+
+    @lru_cache(maxsize=None)
+    def imported_path(pk):
+        category = categories.get(pk)
+        if not category:
+            return None
+        if category.parent_id is None:
+            return (category.import_filename, ()) if category.import_filename else None
+        parent = imported_path(category.parent_id)
+        if parent:
+            return parent[0], (*parent[1], category.name)
+        return None
+
     existing = defaultdict(list)
     for question in Question.objects.filter(course=course).only("name", "text", "category").order_by("pk"):
-        existing[question.name, question.text].append(question)
+        path = imported_path(question.category_id)
+        if path:
+            existing[(*path, question.name, question.text)].append(question)
     return existing
+
+
+def bank_labels(bank, course):
+    roots = list(QuestionCategory.objects.filter(course=course, parent__isnull=True))
+    existing = {root.import_filename: root.name for root in roots if root.import_filename}
+    used = {root.name.casefold() for root in roots}
+    labels = {}
+    for source in dict.fromkeys(question.source for question in bank.questions):
+        if source in existing:
+            labels[source] = existing[source]
+            continue
+        base = " ".join(PurePath(source).stem.replace("_", " ").split()) or "Question bank"
+        label = base[:200]
+        number = 2
+        while label.casefold() in used:
+            suffix = f" ({number})"
+            label = base[:200 - len(suffix)] + suffix
+            number += 1
+        used.add(label.casefold())
+        labels[source] = label
+    return labels
 
 
 def preview_rows(bank, course):
     existing = existing_questions(course)
+    labels = bank_labels(bank, course)
     seen = set()
     rows = []
     for question in bank.questions:
         duplicate = bool(existing.get(question.identity)) or question.identity in seen
-        rows.append((question, duplicate))
+        rows.append((question, labels[question.source], duplicate))
         seen.add(question.identity)
     return rows
 
 
-def category_for(path, cache, course):
-    if path not in cache:
-        parent = category_for(path[:-1], cache, course) if len(path) > 1 else None
-        cache[path], _ = QuestionCategory.objects.get_or_create(name=path[-1], parent=parent, course=course)
-    return cache[path]
+def category_for(source, path, cache, course, labels):
+    key = (source, path)
+    if key not in cache:
+        if path:
+            parent = category_for(source, path[:-1], cache, course, labels)
+            cache[key], _ = QuestionCategory.objects.get_or_create(name=path[-1], parent=parent, course=course)
+        else:
+            cache[key], _ = QuestionCategory.objects.get_or_create(
+                course=course, import_filename=source, defaults={"name": labels[source]},
+            )
+    return cache[key]
 
 
 @transaction.atomic
@@ -276,6 +323,7 @@ def import_bank(bank, policy, course):
         with connection.cursor() as cursor:
             cursor.execute("SELECT pg_advisory_xact_lock(%s)", [int.from_bytes(b"LumiBank", "big")])
     existing = existing_questions(course)
+    labels = bank_labels(bank, course)
     categories = {}
     counts = Counter()
     for digest, (mime_type, data) in bank.assets.items():
@@ -285,10 +333,9 @@ def import_bank(bank, policy, course):
         if duplicates and policy == "skip":
             counts["duplicates_skipped"] += 1
             continue
-        category = category_for(item.category, categories, course)
-        match = next((question for question in duplicates if question.category_id == category.pk), None)
-        if policy == "replace" and match:
-            question = Question.objects.select_for_update().get(pk=match.pk)
+        category = category_for(item.source, item.category, categories, course, labels)
+        if policy == "replace" and duplicates:
+            question = Question.objects.select_for_update().get(pk=duplicates[0].pk)
             counts["replaced"] += 1
         else:
             question = Question(name=item.name, category=category, course=course)

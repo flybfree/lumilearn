@@ -1,11 +1,18 @@
 {% extends "base.html" %}
 {% block title %}Courses | LumiLearn{% endblock %}
 {% block content %}
-<h1>Courses</h1>
-{% if user.role == 'teacher' %}<p><a href="{% url 'courses:create' %}">New course</a></p>{% endif %}
-<ul>
+<div class="page-heading">
+  <h1>Courses</h1>
+  {% if user.role == 'teacher' %}
+    <div class="page-actions">
+      <a href="{% url 'courses:lesson_upload' %}">Import lesson plan</a>
+      <a class="primary-action" href="{% url 'courses:create' %}">New course</a>
+    </div>
+  {% endif %}
+</div>
+<ul class="course-grid">
   {% for course in courses %}
-    <li><a href="{% url 'courses:detail' course.pk %}">{{ course.title }}</a>
+    <li class="course-card"><a href="{% url 'courses:detail' course.pk %}">{{ course.title }}</a>
       {% if user.role == 'teacher' %}
         {% if course.is_published %}
           <span class="visibility-status is-published">Published</span>
@@ -15,7 +22,7 @@
       {% endif %}
     </li>
   {% empty %}
-    <li>{% if user.role == 'teacher' %}No courses yet.{% else %}You have no published courses yet.{% endif %}</li>
+    <li class="empty-state">{% if user.role == 'teacher' %}No courses yet.{% else %}You have no published courses yet.{% endif %}</li>
   {% endfor %}
 </ul>
 {% endblock %}

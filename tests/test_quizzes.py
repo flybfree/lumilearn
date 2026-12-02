@@ -208,3 +208,28 @@ def test_quiz_selection_and_course_deletion_are_scoped(client, quiz_course):
     assert not Quiz.objects.filter(pk=block.quiz_id).exists()
     assert not Question.objects.filter(pk=question.pk).exists()
     assert not Attempt.objects.exists()
+
+
+def test_teacher_can_delete_unused_questions_and_keeps_attempt_snapshots(client, quiz_course):
+    block, student, question, _ = quiz_course
+    course = block.section.course
+    start(client, block)
+    attempt = Attempt.objects.get()
+    snapshot = attempt.questions.first().question_snapshot
+    endpoint = reverse("quizzes:question_delete", args=[course.pk, question.pk])
+    assert client.get(endpoint).status_code == 403
+    teacher = User.objects.create_superuser("teacher@example.com", "Teacher")
+    client.force_login(teacher)
+    other = Course.objects.create(title="Other")
+    assert client.post(reverse("quizzes:question_delete", args=[other.pk, question.pk])).status_code == 404
+    assert b"Remove this question" in client.get(endpoint).content
+    assert client.post(endpoint).status_code == 409
+    assert Question.objects.filter(pk=question.pk).exists()
+
+    QuizQuestion.objects.filter(question=question).delete()
+    assert b"permanently removes" in client.get(endpoint).content
+    assert Question.objects.filter(pk=question.pk).exists()
+    response = client.post(endpoint + "?q=Multiple&page=2")
+    assert response.status_code == 302 and "q=Multiple&page=2" in response.url
+    assert not Question.objects.filter(pk=question.pk).exists()
+    assert attempt.questions.first().question_snapshot == snapshot

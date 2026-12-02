@@ -1,9 +1,10 @@
 from pathlib import PurePosixPath
 
+from django.contrib import messages
 from django.contrib.auth.decorators import login_required, user_passes_test
 from django.core.exceptions import PermissionDenied
 from django.db import transaction
-from django.db.models import Max, Prefetch
+from django.db.models import Max, Prefetch, Q
 from django.http import FileResponse, Http404, HttpResponseBadRequest
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -11,7 +12,8 @@ from django.views.decorators.http import require_POST
 
 from apps.accounts.models import User
 
-from .forms import BlockForm, CourseForm, EnrolmentForm, SectionForm
+from .copying import copy_course
+from .forms import BlockForm, CopyCourseForm, CourseForm, EnrolmentForm, SectionForm
 from .models import ContentBlock, Course, Enrolment, Section, sanitize_text
 from .youtube import parse_video
 
@@ -48,14 +50,19 @@ def dashboard(request):
 
 @login_required
 def detail(request, course_id):
-    sections = Section.objects.all()
+    sections = Section.objects.filter(parent__isnull=True)
+    subsections = Section.objects.filter(parent__isnull=False)
     blocks = ContentBlock.objects.select_related("quiz")
     if not is_teacher(request.user):
         sections = sections.filter(is_visible=True)
+        subsections = subsections.filter(is_visible=True)
         blocks = blocks.filter(is_visible=True)
     course = get_object_or_404(
         visible_courses(request.user).prefetch_related(
-            Prefetch("sections", queryset=sections.prefetch_related(Prefetch("blocks", queryset=blocks))),
+            Prefetch("sections", queryset=sections.prefetch_related(
+                Prefetch("blocks", queryset=blocks),
+                Prefetch("subsections", queryset=subsections.prefetch_related(Prefetch("blocks", queryset=blocks))),
+            )),
         ),
         pk=course_id,
     )
@@ -75,8 +82,28 @@ def edit_course(request, course_id=None):
     if form.is_valid():
         course = form.save()
         return redirect("courses:detail", course_id=course.pk)
-    return edit_form(request, form, "Edit course" if course_id else "New course",
+    return edit_form(request, form, "Rename or publish course" if course_id else "New course",
                      reverse("courses:detail", args=[course_id]) if course_id else reverse("courses:dashboard"))
+
+
+@teacher_required
+def duplicate_course(request, course_id):
+    course = get_object_or_404(Course, pk=course_id)
+    form = CopyCourseForm(
+        request.POST if request.method == "POST" else None,
+        initial={"title": f"Copy of {course.title[:192]}"},
+    )
+    if form.is_valid():
+        try:
+            copied = copy_course(course.pk, form.cleaned_data["title"])
+        except Course.DoesNotExist as error:
+            raise Http404 from error
+        except OSError:
+            form.add_error(None, "An attachment could not be copied. Check the files in the source course and try again.")
+        else:
+            messages.success(request, "Course copied as a draft.")
+            return redirect("courses:detail", course_id=copied.pk)
+    return render(request, "courses/copy.html", {"course": course, "form": form})
 
 
 def next_position(items):
@@ -85,17 +112,19 @@ def next_position(items):
 
 @teacher_required
 @transaction.atomic
-def edit_section(request, course_id, section_id=None):
+def edit_section(request, course_id, section_id=None, parent_id=None):
     course = get_object_or_404(Course.objects.select_for_update(), pk=course_id)
-    section = get_object_or_404(course.sections, pk=section_id) if section_id else Section(course=course)
+    parent = get_object_or_404(course.sections, pk=parent_id, parent__isnull=True) if parent_id else None
+    section = get_object_or_404(course.sections, pk=section_id) if section_id else Section(course=course, parent=parent)
     form = SectionForm(request.POST if request.method == "POST" else None, instance=section)
     if form.is_valid():
         section = form.save(commit=False)
         if not section_id:
-            section.position = next_position(course.sections)
+            section.position = next_position(course.sections.filter(parent=parent))
         section.save()
         return redirect("courses:detail", course_id=course_id)
-    return edit_form(request, form, "Edit section" if section_id else "New section",
+    label = "subsection" if section.parent_id else "section"
+    return edit_form(request, form, f"{'Edit' if section_id else 'New'} {label}",
                      reverse("courses:detail", args=[course_id]))
 
 
@@ -179,9 +208,15 @@ def delete(request, course_id, section_id=None, block_id=None):
 @teacher_required
 @require_POST
 @transaction.atomic
-def reorder(request, course_id, section_id=None):
+def reorder(request, course_id, section_id=None, parent_id=None):
     course = get_object_or_404(Course.objects.select_for_update(), pk=course_id)
-    siblings = course.sections if section_id is None else get_object_or_404(course.sections, pk=section_id).blocks
+    if section_id is not None:
+        siblings = get_object_or_404(course.sections, pk=section_id).blocks.all()
+    elif parent_id is not None:
+        parent = get_object_or_404(course.sections, pk=parent_id, parent__isnull=True)
+        siblings = course.sections.filter(parent=parent)
+    else:
+        siblings = course.sections.filter(parent__isnull=True)
     items = {str(item.pk): item for item in siblings.all()}
     submitted = request.POST.getlist("item")
     if len(submitted) != len(items) or set(submitted) != items.keys():
@@ -220,7 +255,10 @@ def attachment(request, course_id, block_id):
         block_type=ContentBlock.Type.FILE,
     )
     if not is_teacher(request.user):
-        blocks = blocks.filter(is_visible=True, section__is_visible=True)
+        blocks = blocks.filter(
+            Q(section__parent__isnull=True) | Q(section__parent__is_visible=True),
+            is_visible=True, section__is_visible=True,
+        )
     block = get_object_or_404(blocks, pk=block_id)
     if not block.attachment:
         raise Http404

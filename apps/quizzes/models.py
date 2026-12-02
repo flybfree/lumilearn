@@ -12,6 +12,7 @@ class QuestionCategory(models.Model):
     course = models.ForeignKey("courses.Course", null=True, on_delete=models.CASCADE)
     name = models.CharField(max_length=200)
     parent = models.ForeignKey("self", null=True, blank=True, on_delete=models.CASCADE, related_name="children")
+    import_filename = models.CharField(max_length=255, blank=True, default="", editable=False)
 
     class Meta:
         ordering = ["name", "pk"]
@@ -20,6 +21,8 @@ class QuestionCategory(models.Model):
             models.UniqueConstraint(fields=["course", "name"], condition=models.Q(parent__isnull=True),
                                     name="unique_course_root_category"),
             models.UniqueConstraint(fields=["course", "parent", "name"], name="unique_course_nested_category"),
+            models.UniqueConstraint(fields=["course", "import_filename"], condition=~models.Q(import_filename=""),
+                                    name="unique_imported_bank_filename"),
         ]
 
     def clean(self):

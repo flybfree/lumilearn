@@ -62,10 +62,8 @@ def test_preview_import_duplicates_assets_and_bank_search(client):
     client.force_login(teacher)
     course = Course.objects.create(title="Networks")
     upload = reverse("moodle_xml:upload", args=[course.pk])
-    response = client.post(upload, {"files": [
-        SimpleUploadedFile("first.xml", XML), SimpleUploadedFile("second.xml", XML),
-    ]}, follow=True)
-    assert b"1 possible duplicates" in response.content
+    response = client.post(upload, {"files": SimpleUploadedFile("first.xml", XML)}, follow=True)
+    assert b"0 possible duplicates" in response.content
     assert b"Essay example" in response.content and b"answer letter" in response.content
     assert not Question.objects.exists()
     draft = ImportDraft.objects.get()
@@ -93,13 +91,44 @@ def test_preview_import_duplicates_assets_and_bank_search(client):
     response = client.get(bank_url, {"category": root.pk, "q": "sample"})
     assert response.json()["questions"] == [{
         "id": question.pk, "name": "Sample question", "type": "Multiple choice (multiple answers)",
-        "bank": "Networks / Chapter 1", "mark": "2.50",
+        "bank": "first / Networks / Chapter 1", "mark": "2.50",
     }]
     original_id = question.pk
-    update = parse_files([("update.xml", XML.replace(b"Feedback", b"Updated feedback"))])
+    update = parse_files([("first.xml", XML.replace(b"Feedback", b"Updated feedback"))])
     assert import_bank(update, "replace", course)["replaced"] == 1
     assert Question.objects.get().pk == original_id
     assert question.answers.first().feedback == "Updated feedback"
+
+
+def test_multi_file_upload_keeps_bank_labels_and_moodle_topics(client):
+    teacher = User.objects.create_superuser("teacher@example.com", "Teacher")
+    client.force_login(teacher)
+    course = Course.objects.create(title="Networking")
+    upload = reverse("moodle_xml:upload", args=[course.pk])
+    files = [
+        SimpleUploadedFile("Core_topics.xml", XML),
+        SimpleUploadedFile("Review_topics.xml", XML),
+    ]
+    preview = client.post(upload, {"files": files}, follow=True)
+    assert b"Core topics" in preview.content and b"Review topics" in preview.content
+    assert b"0 possible duplicates" in preview.content
+    draft = ImportDraft.objects.get()
+    assert client.post(reverse("moodle_xml:commit", args=[course.pk, draft.pk]), {
+        "duplicates": "skip",
+    }).status_code == 302
+    roots = list(QuestionCategory.objects.filter(course=course, parent=None))
+    assert [(root.name, root.import_filename) for root in roots] == [
+        ("Core topics", "Core_topics.xml"), ("Review topics", "Review_topics.xml"),
+    ]
+    bank_url = reverse("quizzes:bank_questions", args=[course.pk])
+    for root in roots:
+        result = client.get(bank_url, {"category": root.pk}).json()
+        assert [q["bank"] for q in result["questions"]] == [f"{root.name} / Networks / Chapter 1"]
+    assert Question.objects.filter(course=course).count() == 2
+    assert import_bank(parse_files([("Core_topics.xml", XML)]), "skip", course)["duplicates_skipped"] == 1
+    changed_topic = XML.replace(b"/Chapter 1", b"/Chapter 2")
+    assert import_bank(parse_files([("Core_topics.xml", changed_topic)]), "skip", course)["imported"] == 1
+    assert QuestionCategory.objects.filter(course=course, parent=None).count() == 2
 
 
 def test_import_rejects_document_types_and_checks_preview_ownership(client):

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Preview lesson plan | LumiLearn{% endblock %}
+{% block content %}
+<p><a href="{% url 'courses:lesson_upload' %}">Choose a different file</a></p>
+<h1>Preview lesson plan</h1>
+<p>{{ draft.days|length }} day{{ draft.days|length|pluralize }} will be added to a new draft course.</p>
+{% if draft.repeats %}<p>Repeated day headings merged for day{{ draft.repeats|length|pluralize }} {{ draft.repeats|join:", " }}.</p>{% endif %}
+<form method="post" action="{% url 'courses:lesson_commit' draft.pk %}">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Create draft course</button>
+</form>
+{% for title, groups in days %}
+  <details{% if forloop.first %} open{% endif %}>
+    <summary>{{ title }}</summary>
+    {% for heading, entries in groups %}
+      <h2>{{ heading }}</h2>
+      {% if entries %}
+        <ul>{% for entry in entries %}<li>{{ entry.text }}</li>{% endfor %}</ul>
+      {% else %}<p>Empty subsection</p>{% endif %}
+    {% endfor %}
+  </details>
+{% endfor %}
+{% endblock %}

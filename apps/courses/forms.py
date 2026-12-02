@@ -12,6 +12,10 @@ class CourseForm(forms.ModelForm):
         fields = ["title", "is_published"]
 
 
+class CopyCourseForm(forms.Form):
+    title = forms.CharField(max_length=200, label="New course title")
+
+
 class SectionForm(forms.ModelForm):
     class Meta:
         model = Section

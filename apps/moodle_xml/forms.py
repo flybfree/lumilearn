@@ -22,6 +22,8 @@ class XMLFilesField(forms.FileField):
         files = [clean_file(upload) for upload in data]
         if any(not upload.name.lower().endswith(".xml") for upload in files):
             raise forms.ValidationError("Choose files with the .xml extension.")
+        if len({upload.name for upload in files}) != len(files):
+            raise forms.ValidationError("Give each XML file in the upload a distinct filename.")
         if any(upload.size > MAX_FILE_BYTES for upload in files):
             raise forms.ValidationError("Each XML file must be 8 MiB or less.")
         if sum(upload.size for upload in files) > MAX_BATCH_BYTES:
@@ -39,8 +41,8 @@ class ImportBanksForm(forms.Form):
         choices=[
             ("skip", "Skip duplicates"),
             ("copy", "Import all copies"),
-            ("replace", "Replace matching questions in the same category"),
+            ("replace", "Replace matching questions"),
         ],
         initial="skip",
-        help_text="When replacing, matches in a different category are imported into the category in the file.",
+        help_text="Duplicate checks apply within the same bank and topic. Reimporting the same filename targets that bank.",
     )

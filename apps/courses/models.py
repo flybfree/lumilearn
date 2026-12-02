@@ -29,6 +29,15 @@ class Course(models.Model):
         return self.title
 
 
+class LessonPlanDraft(models.Model):
+    id = models.UUIDField(primary_key=True, default=uuid4, editable=False)
+    teacher = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    title = models.CharField(max_length=200)
+    days = models.JSONField()
+    repeats = models.JSONField(default=list)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+
 class Enrolment(models.Model):
     course = models.ForeignKey(Course, on_delete=models.CASCADE)
     student = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
@@ -41,12 +50,18 @@ class Enrolment(models.Model):
 
 class Section(models.Model):
     course = models.ForeignKey(Course, on_delete=models.CASCADE, related_name="sections")
+    parent = models.ForeignKey("self", null=True, blank=True, on_delete=models.CASCADE, related_name="subsections")
     title = models.CharField(max_length=200)
     is_visible = models.BooleanField(default=True)
     position = models.PositiveIntegerField(default=0, editable=False)
 
     class Meta:
         ordering = ["position", "pk"]
+
+    def clean(self):
+        super().clean()
+        if self.parent_id and (self.parent.course_id != self.course_id or self.parent.parent_id or self.parent_id == self.pk):
+            raise ValidationError({"parent": "Choose a top-level section in this course."})
 
 
 class ContentBlock(models.Model):

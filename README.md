@@ -20,7 +20,11 @@ assign students under Enrolments. Students see the course once it is published a
 account is active. Teachers can reorder sections and blocks with drag handles or the
 move buttons, then save each list's order.
 
-From a course, open **Quizzes and question banks**. Choose **Import question banks** to preview and import Moodle XML into that course, or
+From Courses, choose **Import lesson plan** to preview a Word `.docx` and create a
+draft course. The importer creates one section per day, with subsections for
+Objectives, Lecture Topics, Textbook Readings, and Assignments.
+
+From a course, open **Quizzes and question banks**. Choose **Import question banks** to preview and import Moodle XML into that course. Each distinct filename identifies a bank and preserves its Moodle categories underneath. Duplicate checks stay within the same bank and topic. You can also
 create questions by hand. In **New quiz**, filter by bank, select questions, and
 click **Add selected questions**. After saving, add the quiz to a course section
 with **Add quiz**. Quiz attempts are counted separately for each course. Timed

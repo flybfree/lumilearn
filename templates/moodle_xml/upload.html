@@ -4,6 +4,7 @@
 <p><a href="{% url 'quizzes:dashboard' course.pk %}">Back to quizzes</a></p>
 <h1>Import question banks for {{ course.title }}</h1>
 <p>Choose one or more Moodle XML files. The preview shows the questions, categories, and possible duplicates before anything is imported.</p>
+<p>Each filename labels a separate bank. Its Moodle topic categories stay underneath that bank.</p>
 <p>Supported types are multiple choice, true/false, short answer, numerical, matching, and Cloze. Select up to 60 files, with a combined limit of 32 MiB.</p>
 <form method="post" enctype="multipart/form-data">
   {% csrf_token %}

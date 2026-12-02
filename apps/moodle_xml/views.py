@@ -49,7 +49,8 @@ def preview_page(request, draft, form, bank):
     rows = preview_rows(bank, draft.course)
     return render(request, "moodle_xml/preview.html", {
         "draft": draft, "course": draft.course, "form": form, "rows": rows, "skipped": bank.skipped,
-        "warnings": bank.warnings, "duplicates": sum(duplicate for _, duplicate in rows),
+        "warnings": bank.warnings, "duplicates": sum(duplicate for _, _, duplicate in rows),
+        "banks": dict.fromkeys(label for _, label, _ in rows),
     })
 
 

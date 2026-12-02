@@ -6,7 +6,7 @@ from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.core.exceptions import PermissionDenied, ValidationError
 from django.db import transaction
-from django.db.models import F
+from django.db.models import F, Q
 from django.http import Http404, HttpResponseBadRequest, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.utils import timezone
@@ -29,6 +29,7 @@ def get_quiz_block(user, block_id):
         raise PermissionDenied
     return get_object_or_404(
         ContentBlock.objects.select_related("quiz", "section__course"),
+        Q(section__parent__isnull=True) | Q(section__parent__is_visible=True),
         pk=block_id, block_type=ContentBlock.Type.QUIZ, is_visible=True,
         section__is_visible=True, section__course__is_published=True, section__course__students=user,
         quiz__course_id=F("section__course_id"),

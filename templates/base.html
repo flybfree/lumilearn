@@ -9,9 +9,9 @@
   <title>{% block title %}LumiLearn{% endblock %}</title>
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <nav class="main-nav" aria-label="Main">
-      <span class="site-name">LumiLearn</span>
+      <span class="site-name"><span class="site-mark" aria-hidden="true">L</span> LumiLearn</span>
       {% if user.is_authenticated %}
         {% with route=request.resolver_match %}
           <a href="{% url 'home' %}"{% if route.url_name == 'home' or route.view_name == 'courses:dashboard' %} aria-current="page"{% elif route.namespace == 'courses' or route.namespace == 'quizzes' or route.namespace == 'moodle_xml' %} aria-current="location"{% endif %}>Courses</a>
@@ -28,7 +28,7 @@
   </header>
   <main>
     {% if messages %}
-      <ul aria-label="Messages">
+      <ul class="messages" aria-label="Messages">
         {% for message in messages %}<li>{{ message }}</li>{% endfor %}
       </ul>
     {% endif %}

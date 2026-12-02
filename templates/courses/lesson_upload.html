@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Import lesson plan | LumiLearn{% endblock %}
+{% block content %}
+<p><a href="{% url 'courses:dashboard' %}">Back to courses</a></p>
+<h1>Import lesson plan</h1>
+<p>Upload a Word lesson plan with headings such as Day 1 or Lesson 1. Each day or lesson becomes a section with Objectives, Lecture Topics, Textbook Readings, and Assignments.</p>
+<form method="post" enctype="multipart/form-data">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Preview lesson plan</button>
+</form>
+{% endblock %}

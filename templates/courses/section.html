@@ -1,0 +1,70 @@
+<section class="{% if section.parent_id %}course-subsection{% else %}course-section{% endif %}">
+  {% if section.parent_id %}
+    <h3 class="course-subsection-heading">{{ section.title }}</h3>
+  {% else %}
+    <h2 class="course-section-heading">{{ section.title }}</h2>
+  {% endif %}
+  {% if user.role == 'teacher' %}
+    {% if not section.is_visible %}<p><span class="visibility-status">Section hidden from students</span></p>{% endif %}
+    {% if order_form %}
+      {% include "courses/order_controls.html" with form_id=order_form item_id=section.pk item_type="section" %}
+    {% endif %}
+    <p>
+      <a href="{% url 'courses:section_edit' course.pk section.pk %}">Edit {% if section.parent_id %}subsection{% else %}section{% endif %}</a> ·
+      {% if not section.parent_id %}
+        <a href="{% url 'courses:subsection_create' course.pk section.pk %}">New subsection</a> ·
+      {% endif %}
+      <a href="{% url 'courses:section_delete' course.pk section.pk %}">Delete {% if section.parent_id %}subsection{% else %}section{% endif %}</a>
+    </p>
+    <p>
+      {% for value, label in block_types %}
+        <a href="{% url 'courses:block_create' course.pk section.pk value %}">Add {{ label|lower }}</a> ·
+      {% endfor %}
+      <a href="{% url 'courses:youtube_links' course.pk section.pk %}">Paste YouTube links</a>
+    </p>
+    {% if section.blocks.all|length > 1 %}
+    <form id="blocks-{{ section.pk }}" method="post" action="{% url 'courses:block_order' course.pk section.pk %}">
+      {% csrf_token %}<button type="submit">Save block order</button>
+    </form>
+    {% endif %}
+  {% endif %}
+  <div {% if user.role == 'teacher' and section.blocks.all|length > 1 %}data-order="blocks-{{ section.pk }}"{% endif %}>
+    {% for block in section.blocks.all %}
+      <article class="course-block">
+        {% if user.role == 'teacher' %}
+          {% if not block.is_visible %}<p><span class="visibility-status">Block hidden from students</span></p>{% endif %}
+          {% if section.blocks.all|length > 1 %}
+            {% with section_id=section.pk|stringformat:"s" %}
+              {% include "courses/order_controls.html" with form_id="blocks-"|add:section_id item_id=block.pk item_type="block" %}
+            {% endwith %}
+          {% endif %}
+          <p>
+            <a href="{% url 'courses:block_edit' course.pk section.pk block.pk %}">Edit {{ block.get_block_type_display|lower }}</a> ·
+            <a href="{% url 'courses:block_delete' course.pk section.pk block.pk %}">Delete {{ block.get_block_type_display|lower }}</a>
+          </p>
+        {% endif %}
+        {% include block.renderer %}
+      </article>
+    {% endfor %}
+  </div>
+  {% if not section.parent_id and section.subsections.all %}
+    {% with section_id=section.pk|stringformat:"s" %}
+      {% with subsections_form="subsections-"|add:section_id %}
+        {% if user.role == 'teacher' and section.subsections.all|length > 1 %}
+          <form id="{{ subsections_form }}" method="post" action="{% url 'courses:subsection_order' course.pk section.pk %}">
+            {% csrf_token %}<button type="submit">Save subsection order</button>
+          </form>
+          <div data-order="{{ subsections_form }}">
+            {% for child in section.subsections.all %}
+              {% include "courses/section.html" with section=child order_form=subsections_form %}
+            {% endfor %}
+          </div>
+        {% else %}
+          {% for child in section.subsections.all %}
+            {% include "courses/section.html" with section=child order_form=None %}
+          {% endfor %}
+        {% endif %}
+      {% endwith %}
+    {% endwith %}
+  {% endif %}
+</section>
