@@ -1,9 +1,9 @@
 {% with heading=block.quiz_heading_tag %}
 <{{ heading }} class="quiz-heading">
-  {% if user.role == 'teacher' %}
+  {% if show_teacher_tools %}
     <a href="{% url 'quizzes:edit' course.pk block.quiz_id %}">{{ block.quiz.title }}</a>
   {% else %}
-    <a href="{% url 'quizzes:landing' block.pk %}">{{ block.quiz.title }}</a>
+    <a href="{% url 'quizzes:landing' block.pk %}{% if student_preview %}?view=student{% endif %}">{{ block.quiz.title }}</a>
   {% endif %}
 </{{ heading }}>
 {% endwith %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Restore course | LumiLearn{% endblock %}
+{% block content %}
+<h1>Restore course</h1>
+<p>Restore creates a separate draft course. If you include students, their records are matched by email. New student accounts need an invitation to activate.</p>
+<form method="post" enctype="multipart/form-data">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Restore as draft</button>
+  <a href="{% url 'courses:detail' course.pk %}">Cancel</a>
+</form>
+{% endblock %}

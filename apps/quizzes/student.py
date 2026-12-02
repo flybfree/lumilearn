@@ -14,7 +14,7 @@ from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_POST
 
 from apps.accounts.models import User
-from apps.courses.access import managed_courses
+from apps.courses.access import is_teacher, managed_courses
 from apps.courses.models import ContentBlock
 
 from .assets import asset_urls, insert_assets
@@ -25,16 +25,20 @@ from .models import Attempt, Question, Quiz
 from .response_types import CHOICE, NUMBER, matching_option
 
 
+def visible_quiz_blocks(block_id):
+    return ContentBlock.objects.select_related("quiz", "section__course").filter(
+        Q(section__parent__isnull=True) | Q(section__parent__is_visible=True),
+        pk=block_id, block_type=ContentBlock.Type.QUIZ, is_visible=True,
+        section__is_visible=True,
+        quiz__course_id=F("section__course_id"),
+    )
+
+
 def get_quiz_block(user, block_id):
     if user.role != User.Role.STUDENT:
         raise PermissionDenied
-    return get_object_or_404(
-        ContentBlock.objects.select_related("quiz", "section__course"),
-        Q(section__parent__isnull=True) | Q(section__parent__is_visible=True),
-        pk=block_id, block_type=ContentBlock.Type.QUIZ, is_visible=True,
-        section__is_visible=True, section__course__is_published=True, section__course__students=user,
-        quiz__course_id=F("section__course_id"),
-    )
+    return get_object_or_404(visible_quiz_blocks(block_id), section__course__is_published=True,
+                            section__course__students=user)
 
 
 def get_student_attempt(request, block_id, attempt_id, lock=False):
@@ -58,6 +62,11 @@ def result_permissions(quiz, attempts):
 
 @login_required
 def landing(request, block_id):
+    if is_teacher(request.user) and request.GET.get("view") == "student":
+        block = get_object_or_404(visible_quiz_blocks(block_id), section__course__in=managed_courses(request.user))
+        return render(request, "quizzes/landing.html", {
+            "quiz_block": block, "quiz": block.quiz, "course": block.section.course, "student_preview": True,
+        })
     block = get_quiz_block(request.user, block_id)
     quiz, course = block.quiz, block.section.course
     related = attempts_for(quiz, course, request.user)

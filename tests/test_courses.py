@@ -40,6 +40,30 @@ def test_only_admin_can_delete_a_course_from_its_confirmation_page(client, teach
     assert User.objects.filter(pk__in=[instructor.pk, student.pk]).count() == 2
 
 
+def test_student_preview_filters_content_and_controls_for_assigned_teachers(client, teacher):
+    course = Course.objects.create(title="Draft course")
+    section = Section.objects.create(course=course, title="Visible section")
+    Section.objects.create(course=course, parent=section, title="Hidden subsection", is_visible=False)
+    ContentBlock.objects.create(section=section, block_type=ContentBlock.Type.TEXT, text="Hidden block", is_visible=False)
+    quiz = Quiz.objects.create(course=course, title="Visible quiz")
+    block = ContentBlock.objects.create(section=section, block_type=ContentBlock.Type.QUIZ, quiz=quiz)
+    url = reverse("courses:detail", args=[course.pk])
+    preview_url = url + "?view=student"
+    assert b"View as student" in client.get(url).content
+    assert client.get(preview_url).status_code == 200
+    instructor = User.objects.create_user("other@example.com", "Instructor", role=User.Role.TEACHER, is_active=True)
+    client.force_login(instructor)
+    assert client.get(preview_url).status_code == 404
+    course.teachers.add(instructor)
+    preview = client.get(preview_url).content
+    landing = reverse("quizzes:landing", args=[block.pk]) + "?view=student"
+    assert b"Back to teacher view" in preview and b"Visible section" in preview and landing.encode() in preview
+    assert b"Hidden subsection" not in preview and b"Hidden block" not in preview and b"New section" not in preview
+    assert b"Student preview" in client.get(landing).content
+    assert client.post(reverse("quizzes:start", args=[block.pk])).status_code == 403
+    assert b"Hidden subsection" in client.get(url).content
+
+
 def test_copy_course_resources_and_rename(client, teacher, student, settings, tmp_path):
     settings.MEDIA_ROOT = tmp_path
     course = Course.objects.create(title="Original", is_published=True)

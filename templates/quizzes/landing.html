@@ -1,14 +1,17 @@
 {% extends "base.html" %}
 {% block title %}{{ quiz.title }} | LumiLearn{% endblock %}
 {% block content %}
-<p><a href="{% url 'courses:detail' course.pk %}">{{ course.title }}</a></p>
+<p><a href="{% url 'courses:detail' course.pk %}{% if student_preview %}?view=student{% endif %}">{{ course.title }}</a></p>
 <h1>{{ quiz.title }}</h1>
 <ul>
   <li>Time limit {% if quiz.time_limit_minutes %}{{ quiz.time_limit_minutes }} minute{{ quiz.time_limit_minutes|pluralize }}{% else %}unlimited{% endif %}</li>
   <li>Attempts allowed {% if quiz.attempt_limit %}{{ quiz.attempt_limit }}{% else %}unlimited{% endif %}</li>
   <li>Navigation {{ quiz.get_navigation_display|lower }}{% if quiz.navigation == 'sequential' %} (pages cannot be revisited){% endif %}</li>
 </ul>
-{% if active %}
+{% if student_preview %}
+  <p>Student preview. Quiz attempts can only be started by enrolled students.</p>
+  <button type="button" disabled>Start quiz</button>
+{% elif active %}
   <p><a href="{% url 'quizzes:take' quiz_block.pk active.pk %}">Resume attempt</a></p>
 {% elif can_start %}
   <form method="post" action="{% url 'quizzes:start' quiz_block.pk %}">

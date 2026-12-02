@@ -3,8 +3,16 @@
 {% block title %}{{ course.title }} | LumiLearn{% endblock %}
 {% block content %}
 <div class="course-banner">
-<h1 class="course-title">{{ course.title }}</h1>
-{% if user.role == 'teacher' %}
+<div class="course-heading">
+  <h1 class="course-title">{{ course.title }}</h1>
+  {% if student_preview %}
+    <a class="primary-action" href="{% url 'courses:detail' course.pk %}">Back to teacher view</a>
+  {% elif show_teacher_tools %}
+    <a class="primary-action" href="{% url 'courses:detail' course.pk %}?view=student">View as student</a>
+  {% endif %}
+</div>
+{% if student_preview %}<p>Student preview</p>{% endif %}
+{% if show_teacher_tools %}
   {% if course.is_published %}
     <p><span class="visibility-status is-published">Published</span></p>
   {% else %}
@@ -12,8 +20,10 @@
   {% endif %}
   <p>
     <a href="{% url 'courses:edit' course.pk %}">Rename or publish course</a> ·
+    <a href="{% url 'courses:backup' course.pk %}">Back up course</a> ·
     {% if user.is_superuser %}
       <a href="{% url 'courses:copy' course.pk %}">Copy course</a> ·
+      <a href="{% url 'courses:restore' course.pk %}">Restore course</a> ·
       <a href="{% url 'courses:teachers' course.pk %}">Assign teachers</a> ·
     {% endif %}
     <a href="{% url 'courses:enrolments' course.pk %}">Enrolments</a> ·
@@ -29,7 +39,7 @@
   <script src="{% static 'courses/order.js' %}" defer></script>
 {% endif %}
 </div>
-<div {% if user.role == 'teacher' and course.sections.all|length > 1 %}data-order="section-order"{% endif %}>
+<div {% if show_teacher_tools and course.sections.all|length > 1 %}data-order="section-order"{% endif %}>
   {% for section in course.sections.all %}
     {% if course.sections.all|length > 1 %}
       {% include "courses/section.html" with order_form="section-order" %}

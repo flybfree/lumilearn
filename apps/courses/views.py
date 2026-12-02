@@ -32,10 +32,13 @@ def dashboard(request):
 
 @login_required
 def detail(request, course_id):
+    teacher = is_teacher(request.user)
+    student_preview = teacher and request.GET.get("view") == "student"
+    show_teacher_tools = teacher and not student_preview
     sections = Section.objects.filter(parent__isnull=True)
     subsections = Section.objects.filter(parent__isnull=False)
     blocks = ContentBlock.objects.select_related("quiz")
-    if not is_teacher(request.user):
+    if not show_teacher_tools:
         sections = sections.filter(is_visible=True)
         subsections = subsections.filter(is_visible=True)
         blocks = blocks.filter(is_visible=True)
@@ -48,7 +51,10 @@ def detail(request, course_id):
         ),
         pk=course_id,
     )
-    return render(request, "courses/detail.html", {"course": course, "block_types": BLOCK_LABELS.items()})
+    return render(request, "courses/detail.html", {
+        "course": course, "block_types": BLOCK_LABELS.items(),
+        "show_teacher_tools": show_teacher_tools, "student_preview": student_preview,
+    })
 
 
 def edit_form(request, form, title, cancel_url, **context):

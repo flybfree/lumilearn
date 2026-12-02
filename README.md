@@ -31,6 +31,12 @@ From Courses, choose **Import lesson plan** to preview a Word `.docx` and create
 draft course. The importer creates one section per day, with subsections for
 Objectives, Lecture Topics, Textbook Readings, and Assignments.
 
+Use **Back up course** on a course page to download course content and files.
+Administrators can use **Restore course** to create a separate draft from the ZIP.
+Check **Include students and completed quiz results** when exporting and again
+when restoring to carry over the student roster and results. Restored students are
+matched by email. New student accounts can be activated through a student invitation.
+
 From a course, open **Quizzes and question banks**. Choose **Import question banks** to preview and import Moodle XML into that course. Each distinct filename identifies a bank and preserves its Moodle categories underneath. Duplicate checks stay within the same bank and topic. You can also
 create questions by hand. In **New quiz**, filter by bank, select questions, and
 click **Add selected questions**. After saving, add the quiz to a course section

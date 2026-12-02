@@ -165,6 +165,8 @@ a[href]:hover {
 }
 
 .course-banner form, .course-banner p:last-child { margin-block-end: 0; }
+.course-heading { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .75rem; }
+.course-heading .course-title { min-inline-size: 0; }
 .course-section { margin-block: 1rem; }
 .course-section > h2:first-child { margin-block-start: 0; }
 .course-subsection { margin-block: 1rem; border-inline-start: .2rem solid #d9c9ef; padding-inline-start: 1rem; }
@@ -180,22 +182,22 @@ a[href]:hover {
 
 :is(.course-text, #rich-text) h3,
 h3.quiz-heading {
-    font-size: 1.5em;
+    font-size: 1.5rem;
 }
 
 :is(.course-text, #rich-text) h4,
 h4.quiz-heading {
-    font-size: 1.3em;
+    font-size: 1.3rem;
 }
 
 :is(.course-text, #rich-text) h5,
 h5.quiz-heading {
-    font-size: 1.15em;
+    font-size: 1.15rem;
 }
 
 :is(.course-text, #rich-text) h6,
 h6.quiz-heading {
-    font-size: 1.05em;
+    font-size: 1.05rem;
 }
 
 [data-bank-results] {

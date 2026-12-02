@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Back up course | LumiLearn{% endblock %}
+{% block content %}
+<h1>Back up {{ course.title }}</h1>
+<p>The backup includes sections, attachments, quizzes, and question banks.</p>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Download backup</button>
+  <a href="{% url 'courses:detail' course.pk %}">Cancel</a>
+</form>
+{% endblock %}
