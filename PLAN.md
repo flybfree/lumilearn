@@ -36,7 +36,6 @@ block_type: text | video | file | quiz
 - One `ContentBlock` table with per-type validation in `clean()` and a renderer registry.
 - `text`: HTML from a rich-text editor, sanitized with `nh3` on save.
 - `video`: YouTube video ID, optional start time and caption. The server renders `youtube-nocookie.com/embed/<id>`. Raw iframes are never accepted.
-  - The real course lists YouTube links as plain `https://youtu.be/...` lines in text, so the editor offers "turn pasted YouTube links into video blocks".
 - `file`: uploaded file, served through a permission-checked view (never raw public URLs). Real course files are mostly PowerPoint (16) and PDFs, so a modest upload limit (default 100 MB, configurable in Django and Caddy, with a clear error when exceeded) is enough. Large software installers are not hosted.
 - `quiz`: FK to a Quiz.
 - Draft support: `is_published` on the course, `is_visible` on sections and blocks.
@@ -116,7 +115,6 @@ lumilearn/
 ```
 
 ## Open items
-- Pasted YouTube links are not yet converted into video blocks (the editor pastes plain text only).
 - Permission review: confirm that file downloads and every view check enrolment and role.
 - Full Docker Compose deployment and browser walk-through have not been tested.
 - Later idea: a class storage folder for file sharing (large files, software), possibly after phase 6.
