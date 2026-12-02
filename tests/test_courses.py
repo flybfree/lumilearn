@@ -1,0 +1,140 @@
+import pytest
+from django.core.files.uploadedfile import SimpleUploadedFile
+from django.urls import reverse
+
+from apps.accounts.models import User
+from apps.courses.models import ContentBlock, Course, Enrolment, Section
+
+
+pytestmark = pytest.mark.django_db
+
+
+@pytest.fixture
+def teacher(client):
+    user = User.objects.create_superuser("teacher@example.com", "Teacher", "teacher-password")
+    client.force_login(user)
+    return user
+
+
+@pytest.fixture
+def student():
+    return User.objects.create_user("student@example.com", "Student", "student-password", is_active=True)
+
+
+def test_teacher_publishes_and_enrols_student(client, teacher, student):
+    assert client.post(reverse("courses:create"), {"title": "Networks"}).status_code == 302
+    course = Course.objects.get(title="Networks")
+    detail = reverse("courses:detail", args=[course.pk])
+    enrolments = reverse("courses:enrolments", args=[course.pk])
+    assert client.post(enrolments, {"student": student.pk}).status_code == 302
+    client.force_login(student)
+    assert b"Networks" not in client.get(reverse("home")).content
+    assert client.get(detail).status_code == 404
+    assert client.get(enrolments).status_code == 403
+
+    client.force_login(teacher)
+    assert client.post(reverse("courses:edit", args=[course.pk]), {
+        "title": course.title, "is_published": True,
+    }).status_code == 302
+    client.force_login(student)
+    assert b"Networks" in client.get(reverse("home")).content
+    assert client.get(detail).status_code == 200
+
+    client.force_login(teacher)
+    assert client.post(reverse("courses:remove_student", args=[course.pk, student.pk])).status_code == 302
+    client.force_login(student)
+    assert client.get(detail).status_code == 404
+
+
+def test_content_sanitization_youtube_and_reordering(client, teacher):
+    course = Course.objects.create(title="Networks")
+    create_section = reverse("courses:section_create", args=[course.pk])
+    for title in ["Routing", "Switching"]:
+        assert client.post(create_section, {"title": title, "is_visible": True}).status_code == 302
+    routing, switching = course.sections.all()
+    order_url = reverse("courses:section_order", args=[course.pk])
+    assert client.post(order_url, {"item": [switching.pk, routing.pk]}).status_code == 302
+    assert list(course.sections.values_list("title", flat=True)) == ["Switching", "Routing"]
+
+    create_text = reverse("courses:block_create", args=[course.pk, routing.pk, "text"])
+    assert client.post(create_text, {
+        "text": '<h3>Routing table</h3><h4>Entries</h4><h5>Routes</h5><h6>Metrics</h6>'
+                '<p onclick="bad()"><strong>Example</strong></p><iframe src="bad"></iframe>',
+        "is_visible": True,
+    }).status_code == 302
+    block = routing.blocks.get(block_type=ContentBlock.Type.TEXT)
+    assert block.text == (
+        "<h3>Routing table</h3><h4>Entries</h4><h5>Routes</h5><h6>Metrics</h6>"
+        "<p><strong>Example</strong></p>"
+    )
+    youtube = reverse("courses:youtube_links", args=[course.pk, routing.pk])
+    assert client.post(youtube, {"links": "https://youtu.be/abcDE123456\ninvalid"}).status_code == 200
+    assert routing.blocks.count() == 1
+    assert client.post(youtube, {"links": "https://youtu.be/abcDE123456?si=link"}).status_code == 302
+    video = routing.blocks.get(block_type=ContentBlock.Type.VIDEO)
+    block_order = reverse("courses:block_order", args=[course.pk, routing.pk])
+    assert client.post(block_order, {"item": [video.pk, video.pk]}).status_code == 400
+    assert client.post(block_order, {"item": [video.pk, block.pk]}).status_code == 302
+    detail = client.get(reverse("courses:detail", args=[course.pk])).content
+    assert f'form="blocks-{routing.pk}"'.encode() in detail
+    embed = b"https://www.youtube-nocookie.com/embed/abcDE123456"
+    assert detail.index(embed) < detail.index(b"Routing table")
+
+
+def test_private_attachment_access_and_upload_limit(client, teacher, student, settings, tmp_path):
+    settings.MEDIA_ROOT = tmp_path
+    settings.COURSE_UPLOAD_MAX_BYTES = 4
+    course = Course.objects.create(title="Networks", is_published=True)
+    section = Section.objects.create(course=course, title="Notes")
+    upload = reverse("courses:block_create", args=[course.pk, section.pk, "file"])
+    response = client.post(upload, {"attachment": SimpleUploadedFile("notes.pdf", b"12345")})
+    assert b"exceeds the upload limit" in response.content
+    assert not section.blocks.exists()
+    assert client.post(upload, {
+        "attachment": SimpleUploadedFile("notes.pdf", b"1234"), "is_visible": True,
+    }).status_code == 302
+    block = section.blocks.get()
+    download = reverse("courses:attachment", args=[course.pk, block.pk])
+    client.force_login(student)
+    assert client.get(download).status_code == 404
+    Enrolment.objects.create(course=course, student=student)
+    response = client.get(download)
+    assert response.status_code == 200
+    assert response["Content-Disposition"] == 'attachment; filename="notes.pdf"'
+    assert b"".join(response.streaming_content) == b"1234"
+    assert client.get(f"/media/{block.attachment.name}").status_code == 404
+    section.is_visible = False
+    section.save()
+    assert client.get(download).status_code == 404
+    section.is_visible = True
+    section.save()
+    block.is_visible = False
+    block.save()
+    assert client.get(download).status_code == 404
+    client.force_login(teacher)
+    assert client.get(download).status_code == 200
+
+
+def test_youtube_links_work_in_both_video_forms(client, teacher):
+    course = Course.objects.create(title="Networks")
+    section = Section.objects.create(course=course, title="Videos")
+    create_url = reverse("courses:block_create", args=[course.pk, section.pk, "video"])
+    response = client.post(create_url, {
+        "video_id": "https://www.youtube.com/watch?v=abcDE123456&t=1m30s",
+        "is_visible": True,
+    })
+    assert response.status_code == 302
+    block = section.blocks.get()
+    assert (block.video_id, block.start_seconds) == ("abcDE123456", 90)
+
+    paste_url = reverse("courses:youtube_links", args=[course.pk, section.pk])
+    response = client.post(paste_url, {"links": "https://example.com/watch?v=abcDE123456"})
+    assert b"these lines: 1" in response.content
+    assert section.blocks.count() == 1
+    response = client.post(paste_url, {
+        "links": "https://youtube.com/shorts/abCde123456\nhttps://youtu.be/abcde123456?t=45",
+    })
+    assert response.status_code == 302
+    assert list(section.blocks.values_list("video_id", "start_seconds")) == [
+        ("abcDE123456", 90), ("abCde123456", 0), ("abcde123456", 45),
+    ]

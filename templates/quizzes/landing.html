@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}{{ quiz.title }} | LumiLearn{% endblock %}
+{% block content %}
+<p><a href="{% url 'courses:detail' course.pk %}">{{ course.title }}</a></p>
+<h1>{{ quiz.title }}</h1>
+<ul>
+  <li>Time limit {% if quiz.time_limit_minutes %}{{ quiz.time_limit_minutes }} minute{{ quiz.time_limit_minutes|pluralize }}{% else %}unlimited{% endif %}</li>
+  <li>Attempts allowed {% if quiz.attempt_limit %}{{ quiz.attempt_limit }}{% else %}unlimited{% endif %}</li>
+  <li>Navigation {{ quiz.get_navigation_display|lower }}{% if quiz.navigation == 'sequential' %} (pages cannot be revisited){% endif %}</li>
+</ul>
+{% if active %}
+  <p><a href="{% url 'quizzes:take' quiz_block.pk active.pk %}">Resume attempt</a></p>
+{% elif can_start %}
+  <form method="post" action="{% url 'quizzes:start' quiz_block.pk %}">
+    {% csrf_token %}<button type="submit">Start quiz</button>
+  </form>
+{% else %}<p>You have used all available attempts.</p>{% endif %}
+{% if attempts %}
+  <h2>Attempts</h2>
+  <ul>{% for attempt in attempts %}
+    <li>
+      {% if attempt.status == 'open' %}
+        Attempt {{ attempt.number }} · {{ attempt.get_status_display }}
+      {% else %}
+        <a href="{% url 'quizzes:review' quiz_block.pk attempt.pk %}">Attempt {{ attempt.number }}</a> · {{ attempt.get_status_display }}
+        {% if score_allowed %} · {{ attempt.score }} / {{ attempt.max_score }}{% endif %}
+      {% endif %}
+    </li>
+  {% endfor %}</ul>
+  {% if best %}<p>Best score {{ best.score }} / {{ best.max_score }}</p>{% endif %}
+  {% if counted %}<p>Counted score ({{ quiz.get_grading_method_display|lower }}) {{ counted.score }} / {{ counted.max_score }}</p>{% endif %}
+{% endif %}
+{% endblock %}

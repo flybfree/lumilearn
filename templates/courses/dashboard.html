@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Courses | LumiLearn{% endblock %}
+{% block content %}
+<h1>Courses</h1>
+{% if user.role == 'teacher' %}<p><a href="{% url 'courses:create' %}">New course</a></p>{% endif %}
+<ul>
+  {% for course in courses %}
+    <li><a href="{% url 'courses:detail' course.pk %}">{{ course.title }}</a>
+      {% if user.role == 'teacher' %}
+        {% if course.is_published %}
+          <span class="visibility-status is-published">Published</span>
+        {% else %}
+          <span class="visibility-status">Draft</span>
+        {% endif %}
+      {% endif %}
+    </li>
+  {% empty %}
+    <li>{% if user.role == 'teacher' %}No courses yet.{% else %}You have no published courses yet.{% endif %}</li>
+  {% endfor %}
+</ul>
+{% endblock %}

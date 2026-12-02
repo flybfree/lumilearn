@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}{{ title }} | LumiLearn{% endblock %}
+{% block content %}
+<h1>{{ title }}</h1>
+<form method="post">
+  {% csrf_token %}
+  {% if question_editor %}<p data-question-instructions hidden></p>{% endif %}
+  {{ form.as_p }}
+  {% if quiz_editor %}
+    <fieldset data-bank-picker data-bank-url="{% url 'quizzes:bank_questions' course.pk %}">
+      <legend>Add from question bank</legend>
+      <label>Bank {% include "quizzes/bank_options.html" %}</label>
+      <label>Search questions <input type="search" data-bank-search maxlength="100"></label>
+      <button type="button" data-bank-filter>Search</button>
+      <p role="status" data-bank-status></p>
+      <ul data-bank-results tabindex="0" aria-label="Matching questions"></ul>
+      <p>
+        <button type="button" data-bank-prev disabled>Previous</button>
+        <button type="button" data-bank-next disabled>Next</button>
+        <button type="button" data-bank-add disabled>Add selected questions</button>
+      </p>
+      <p><a href="{% url 'moodle_xml:upload' course.pk %}">Import question banks</a></p>
+    </fieldset>
+  {% endif %}
+  <fieldset data-inline-forms{% if question_editor %} data-answer-forms{% endif %}>
+    <legend>{{ group }}</legend>
+    {% if question_editor %}
+      <p>Use 1 for full credit, 0 for no credit, and negative fractions for deductions.</p>
+    {% else %}
+      <p>Questions appear in position order unless question shuffling is enabled.</p>
+    {% endif %}
+    {{ formset.management_form }}
+    {{ formset.non_form_errors }}
+    <div data-rows>
+      {% for row in formset %}
+        <div>{% if quiz_editor %}<strong data-question-caption>{{ row.question_caption }}</strong>{% endif %}{{ row.as_p }}</div>
+      {% endfor %}
+    </div>
+    <template data-empty-form><div>
+      {% if quiz_editor %}<strong data-question-caption></strong>{% endif %}
+      {{ formset.empty_form.as_p }}
+    </div></template>
+    {% if question_editor %}<button type="button" data-add-row hidden>{{ add_label }}</button>{% endif %}
+  </fieldset>
+  <p><button type="submit">Save</button> <a href="{% url 'quizzes:dashboard' course.pk %}">Cancel</a></p>
+</form>
+<script src="{% static 'quizzes/editor.js' %}" defer></script>
+{% if quiz_editor %}<script src="{% static 'quizzes/bank-picker.js' %}" defer></script>{% endif %}
+{% endblock %}

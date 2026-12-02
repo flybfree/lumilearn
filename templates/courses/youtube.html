@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Paste YouTube links</h1>
+<form method="post">
+  {% csrf_token %}
+  {% if error %}<p role="alert">{{ error }}</p>{% endif %}
+  <p><label for="links">One YouTube link or video ID per line</label></p>
+  <textarea id="links" name="links" rows="8" cols="55" required>{{ links }}</textarea>
+  <p><button type="submit">Add video blocks</button> <a href="{% url 'courses:detail' course.pk %}">Cancel</a></p>
+</form>
+{% endblock %}

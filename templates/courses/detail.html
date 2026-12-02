@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}{{ course.title }} | LumiLearn{% endblock %}
+{% block content %}
+<h1 class="course-title">{{ course.title }}</h1>
+{% if user.role == 'teacher' %}
+  {% if course.is_published %}
+    <p><span class="visibility-status is-published">Published</span></p>
+  {% else %}
+    <p><span class="visibility-status">Draft · Hidden from students</span></p>
+  {% endif %}
+  <p>
+    <a href="{% url 'courses:edit' course.pk %}">Edit course</a> ·
+    <a href="{% url 'courses:enrolments' course.pk %}">Enrolments</a> ·
+    <a href="{% url 'quizzes:dashboard' course.pk %}">Quizzes and question banks</a> ·
+    <a href="{% url 'courses:section_create' course.pk %}">New section</a> ·
+    <a href="{% url 'courses:delete' course.pk %}">Delete course</a>
+  </p>
+  {% if course.sections.all|length > 1 %}
+    <form id="section-order" method="post" action="{% url 'courses:section_order' course.pk %}">
+      {% csrf_token %}<button type="submit">Save section order</button>
+    </form>
+  {% endif %}
+  <script src="{% static 'courses/order.js' %}" defer></script>
+{% endif %}
+<div {% if user.role == 'teacher' and course.sections.all|length > 1 %}data-order="section-order"{% endif %}>
+  {% for section in course.sections.all %}
+  <section>
+    <h2 class="course-section-heading">{{ section.title }}</h2>
+    {% if user.role == 'teacher' %}
+      {% if not section.is_visible %}<p><span class="visibility-status">Section hidden from students</span></p>{% endif %}
+      {% if course.sections.all|length > 1 %}
+        {% include "courses/order_controls.html" with form_id="section-order" item_id=section.pk item_type="section" %}
+      {% endif %}
+      <p>
+        <a href="{% url 'courses:section_edit' course.pk section.pk %}">Edit section</a> ·
+        <a href="{% url 'courses:section_delete' course.pk section.pk %}">Delete section</a>
+      </p>
+      <p>
+        {% for value, label in block_types %}
+          <a href="{% url 'courses:block_create' course.pk section.pk value %}">Add {{ label|lower }}</a> ·
+        {% endfor %}
+        <a href="{% url 'courses:youtube_links' course.pk section.pk %}">Paste YouTube links</a>
+      </p>
+      {% if section.blocks.all|length > 1 %}
+      <form id="blocks-{{ section.pk }}" method="post" action="{% url 'courses:block_order' course.pk section.pk %}">
+        {% csrf_token %}<button type="submit">Save block order</button>
+      </form>
+      {% endif %}
+    {% endif %}
+    <div {% if user.role == 'teacher' and section.blocks.all|length > 1 %}data-order="blocks-{{ section.pk }}"{% endif %}>
+      {% for block in section.blocks.all %}
+        <article>
+          {% if user.role == 'teacher' %}
+            {% if not block.is_visible %}<p><span class="visibility-status">Block hidden from students</span></p>{% endif %}
+            {% if section.blocks.all|length > 1 %}
+              {% with section_id=section.pk|stringformat:"s" %}
+                {% include "courses/order_controls.html" with form_id="blocks-"|add:section_id item_id=block.pk item_type="block" %}
+              {% endwith %}
+            {% endif %}
+            <p>
+              <a href="{% url 'courses:block_edit' course.pk section.pk block.pk %}">Edit {{ block.get_block_type_display|lower }}</a> ·
+              <a href="{% url 'courses:block_delete' course.pk section.pk block.pk %}">Delete {{ block.get_block_type_display|lower }}</a>
+            </p>
+          {% endif %}
+          {% include block.renderer %}
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

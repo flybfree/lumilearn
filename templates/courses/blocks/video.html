@@ -1,0 +1,6 @@
+<figure>
+  <iframe title="{{ block.caption|default:'YouTube video' }}" width="560" height="315"
+    src="https://www.youtube-nocookie.com/embed/{{ block.video_id }}{% if block.start_seconds %}?start={{ block.start_seconds }}{% endif %}"
+    referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+  {% if block.caption %}<figcaption>{{ block.caption }}</figcaption>{% endif %}
+</figure>

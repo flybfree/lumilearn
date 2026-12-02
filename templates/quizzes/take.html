@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}{{ quiz.title }} | LumiLearn{% endblock %}
+{% block content %}
+<h1>{{ quiz.title }}</h1>
+<p>Attempt {{ attempt.number }} · Page {{ page }} of {{ total_pages }}</p>
+{% if attempt.deadline_at %}
+  <p>Time remaining <time data-remaining="{{ seconds_remaining }}">{{ attempt.deadline_at|time:"H:i:s" }} deadline</time></p>
+{% endif %}
+<form method="post" action="{% url 'quizzes:save_page' quiz_block.pk attempt.pk %}"
+      data-autosave-url="{% url 'quizzes:autosave' quiz_block.pk attempt.pk %}">
+  {% csrf_token %}
+  <input type="hidden" name="page" value="{{ page }}">
+  <p role="status" data-save-status hx-params="question,answer,csrfmiddlewaretoken" hx-request='{"timeout":10000}'></p>
+  {% for question in questions %}
+    <fieldset data-question="{{ question.id }}">
+      <legend>Question {{ question.position }} · {{ question.mark }} points</legend>
+      <div class="course-text" hx-disable>{{ question.text|safe }}</div>
+      {% if question.parts %}
+        {% for part in question.parts %}
+          <p>
+            <label for="q{{ question.id }}-part-{{ forloop.counter }}" hx-disable>
+              {% if part.label %}{{ part.label|safe }}{% elif question.parts|length == 1 %}Answer{% else %}Blank {{ forloop.counter }}{% endif %}
+            </label>
+            {% if part.choices %}
+              <select id="q{{ question.id }}-part-{{ forloop.counter }}" name="answer-{{ question.id }}" data-part-response>
+                <option value="">Choose an answer</option>
+                {% for option in part.choices %}
+                  <option value="{{ option.id }}"{% if option.selected %} selected{% endif %}>{{ option.value }}</option>
+                {% endfor %}
+              </select>
+            {% else %}
+              <input id="q{{ question.id }}-part-{{ forloop.counter }}" name="answer-{{ question.id }}"
+                value="{{ part.value }}" maxlength="500" autocomplete="off" data-part-response
+                {% if part.numeric %}inputmode="decimal"{% endif %}>
+            {% endif %}
+          </p>
+        {% endfor %}
+      {% else %}
+      {% if question.multiple %}<p>Select all answers that apply.</p>{% endif %}
+      {% for option in question.options %}
+        <div class="quiz-option">
+          <input id="q{{ question.id }}-{{ forloop.counter }}" type="{% if question.multiple %}checkbox{% else %}radio{% endif %}"
+                 name="answer-{{ question.id }}" value="{{ option.id }}"{% if option.selected %} checked{% endif %}>
+          <label for="q{{ question.id }}-{{ forloop.counter }}" hx-disable>{{ option.letter }}. {{ option.text|safe }}</label>
+        </div>
+      {% endfor %}
+      {% if not question.multiple %}
+        <div class="quiz-option">
+          <input id="q{{ question.id }}-blank" type="radio" name="answer-{{ question.id }}" value="">
+          <label for="q{{ question.id }}-blank">No answer</label>
+        </div>
+      {% endif %}
+      {% endif %}
+    </fieldset>
+  {% endfor %}
+  <p><button type="submit" name="intent" value="save">Save answers</button>
+  {% if not sequential or page == total_pages %}
+    <button type="submit" name="intent" value="submit">Submit attempt</button>
+  {% endif %}</p>
+  {% if total_pages > 1 %}
+    {% if sequential %}
+      {% if page < total_pages %}
+        <button type="submit" name="intent" value="page-{{ page|add:1 }}">Next page</button>
+      {% endif %}
+    {% else %}
+      <nav aria-label="Quiz pages">
+      {% for number in pages %}
+        {% if number == page %}<span aria-current="page">{{ number }}</span>
+        {% else %}<button type="submit" name="intent" value="page-{{ number }}" aria-label="Page {{ number }}">{{ number }}</button>{% endif %}
+      {% endfor %}
+      </nav>
+    {% endif %}
+  {% endif %}
+</form>
+<script src="{% static 'quizzes/htmx-2.0.11.min.js' %}" defer></script>
+<script src="{% static 'quizzes/attempt.js' %}" defer></script>
+{% endblock %}

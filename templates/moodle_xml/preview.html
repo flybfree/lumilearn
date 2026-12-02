@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Question bank import preview | LumiLearn{% endblock %}
+{% block content %}
+<p><a href="{% url 'moodle_xml:upload' course.pk %}">Choose different files</a></p>
+<h1>Question bank import preview</h1>
+<p>{{ rows|length }} ready to review · {{ duplicates }} possible duplicates · {{ skipped|length }} skipped</p>
+{% if rows %}
+  <form method="post" action="{% url 'moodle_xml:commit' course.pk draft.pk %}">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Import questions</button>
+  </form>
+  <details>
+    <summary>Review questions and categories</summary>
+    <table>
+      <thead><tr><th scope="col">Question</th><th scope="col">Bank</th><th scope="col">File</th><th scope="col">Duplicate</th></tr></thead>
+      <tbody>{% for question, duplicate in rows %}
+        <tr><td>{{ question.name }}</td><td>{{ question.bank }}</td><td>{{ question.source }}</td>
+            <td>{% if duplicate %}Possible duplicate{% else %}—{% endif %}</td></tr>
+      {% endfor %}</tbody>
+    </table>
+  </details>
+{% endif %}
+{% if skipped %}
+  <details open>
+    <summary>Skipped questions ({{ skipped|length }})</summary>
+    <ul>{% for source, name, reason in skipped %}<li>{{ source }} · {{ name }} · {{ reason }}</li>{% endfor %}</ul>
+  </details>
+{% endif %}
+{% if warnings %}
+  <details>
+    <summary>Warnings ({{ warnings|length }})</summary>
+    <ul>{% for question, warning in warnings %}<li>{{ question }} · {{ warning }}</li>{% endfor %}</ul>
+  </details>
+{% endif %}
+{% endblock %}

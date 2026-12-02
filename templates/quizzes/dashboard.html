@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Quizzes | LumiLearn{% endblock %}
+{% block content %}
+<p><a href="{% url 'courses:detail' course.pk %}">{{ course.title }}</a></p>
+<h1>Quizzes and question banks</h1>
+<p><a href="{% url 'quizzes:create' course.pk %}">New quiz</a></p>
+<ul>
+  {% for quiz in quizzes %}
+    <li><a href="{% url 'quizzes:edit' course.pk quiz.pk %}">{{ quiz.title }}</a> ·
+        <a href="{% url 'quizzes:attempts' course.pk quiz.pk %}">Attempts</a></li>
+  {% empty %}<li>No quizzes yet. Add questions to the question bank first.</li>{% endfor %}
+</ul>
+<h2>Question bank</h2>
+<p><a href="{% url 'moodle_xml:upload' course.pk %}">Import question banks</a> ·
+   <a href="{% url 'quizzes:question_create' course.pk %}">New question</a> ·
+   <a href="{% url 'quizzes:category_create' course.pk %}">New category</a></p>
+<form method="get">
+  <label>Bank {% include "quizzes/bank_options.html" %}</label>
+  <label>Search questions <input type="search" name="q" maxlength="100" value="{{ query }}"></label>
+  <button type="submit">Filter</button>
+</form>
+<p>{{ question_page.paginator.count }} question{{ question_page.paginator.count|pluralize }}</p>
+<ul>
+  {% for question in question_page %}
+    <li><a href="{% url 'quizzes:question_edit' course.pk question.pk %}">{{ question.name }}</a>
+      · {{ question.get_question_type_display }}{% if question.category %} · {{ question.category }}{% endif %}</li>
+  {% empty %}<li>No questions match.</li>{% endfor %}
+</ul>
+{% if question_page.has_other_pages %}
+  <nav aria-label="Question bank pages">
+    {% if question_page.has_previous %}<a href="?category={{ category|urlencode }}&amp;q={{ query|urlencode }}&amp;page={{ question_page.previous_page_number }}">Previous</a>{% endif %}
+    <span>Page {{ question_page.number }} of {{ question_page.paginator.num_pages }}</span>
+    {% if question_page.has_next %}<a href="?category={{ category|urlencode }}&amp;q={{ query|urlencode }}&amp;page={{ question_page.next_page_number }}">Next</a>{% endif %}
+  </nav>
+{% endif %}
+{% endblock %}

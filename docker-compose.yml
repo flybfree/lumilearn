@@ -1,0 +1,73 @@
+services:
+  web:
+    build: .
+    env_file: ${LUMILEARN_ENV_FILE:-.env}
+    environment:
+      DJANGO_DEBUG: "0"
+      POSTGRES_HOST: db
+    depends_on:
+      db:
+        condition: service_healthy
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        python manage.py migrate --noinput
+        python manage.py collectstatic --noinput
+        exec gunicorn --bind 0.0.0.0:8000 config.wsgi:application
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - >-
+          import os, urllib.parse, urllib.request;
+          host = urllib.parse.urlsplit(os.environ["PUBLIC_BASE_URL"]).netloc;
+          request = urllib.request.Request("http://127.0.0.1:8000/login/",
+          headers={"Host": host, "X-Forwarded-Proto": "https"});
+          urllib.request.urlopen(request, timeout=3).close()
+      interval: 5s
+      timeout: 4s
+      retries: 12
+    volumes:
+      - media:/app/media
+      - staticfiles:/app/staticfiles
+    restart: unless-stopped
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    restart: unless-stopped
+  caddy:
+    image: caddy:2
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?Set SITE_ADDRESS in .env}
+      COURSE_REQUEST_MAX_BYTES: ${COURSE_REQUEST_MAX_BYTES:-105906176}
+    depends_on:
+      web:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - staticfiles:/srv:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    restart: unless-stopped
+volumes:
+  postgres:
+  media:
+  staticfiles:
+  caddy_data:
+  caddy_config:

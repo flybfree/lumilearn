@@ -1,0 +1,118 @@
+a[href] {
+    color: #174d9e;
+    text-decoration: underline;
+    text-underline-offset: .16em;
+}
+
+a[href]:visited {
+    color: #633487;
+}
+
+a[href]:hover {
+    text-decoration-thickness: .14em;
+}
+
+:where(a[href], button):focus-visible {
+    outline: 2px solid #174d9e;
+    outline-offset: 3px;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .5rem;
+    border-bottom: 1px solid #cbd5e1;
+    padding: .5rem 0;
+}
+
+.site-name {
+    font-weight: 700;
+    margin-inline-end: .5rem;
+}
+
+.main-nav > a {
+    padding: .35em .55em;
+    border-radius: .25rem;
+}
+
+.main-nav > a[aria-current] {
+    background: #174d9e;
+    color: #fff;
+    font-weight: 700;
+}
+
+.visibility-status {
+    display: inline-block;
+    padding: .15em .5em;
+    border: 1px solid #b8a478;
+    border-radius: .25rem;
+    background: #fff5dc;
+    color: #553601;
+    font-size: .875em;
+}
+
+.visibility-status.is-published {
+    border-color: #8baa97;
+    background: #e8f4eb;
+    color: #1c4c35;
+}
+
+.course-title {
+    margin-block: .7em .35em;
+    font-size: clamp(2.4rem, 5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+}
+
+.course-section-heading {
+    font-size: 1.85rem;
+    line-height: 1.2;
+}
+
+:is(.course-text, #rich-text) h3,
+h3.quiz-heading {
+    font-size: 1.5em;
+}
+
+:is(.course-text, #rich-text) h4,
+h4.quiz-heading {
+    font-size: 1.3em;
+}
+
+:is(.course-text, #rich-text) h5,
+h5.quiz-heading {
+    font-size: 1.15em;
+}
+
+:is(.course-text, #rich-text) h6,
+h6.quiz-heading {
+    font-size: 1.05em;
+}
+
+[data-bank-results] {
+    max-block-size: 19rem;
+    overflow: auto;
+    list-style: none;
+    padding-inline-start: 0;
+}
+
+[data-bank-results] label,
+.quiz-option {
+    display: block;
+    padding: .25em 0;
+}
+
+[data-rows] > div,
+[data-question] {
+    margin-block: .75rem;
+    padding: .75rem;
+    border: 1px solid #cbd5e1;
+}
+
+.course-text img,
+.quiz-option img {
+    max-inline-size: 100%;
+    height: auto;
+}

@@ -1,0 +1,11 @@
+<select name="category">
+  <option value="">All banks</option>
+  <option value="uncategorized"{% if category == "uncategorized" %} selected{% endif %}>Uncategorized</option>
+  {% for identifier, path in banks %}
+    {% if identifier|stringformat:"s" == category %}
+      <option value="{{ identifier }}" selected>{{ path }}</option>
+    {% else %}
+      <option value="{{ identifier }}">{{ path }}</option>
+    {% endif %}
+  {% endfor %}
+</select>

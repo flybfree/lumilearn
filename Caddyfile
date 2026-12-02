@@ -1,0 +1,17 @@
+{$SITE_ADDRESS} {
+	handle_path /static/* {
+		root * /srv
+		file_server
+	}
+
+	handle {
+		request_body {
+			max_size {$COURSE_REQUEST_MAX_BYTES:105906176}
+		}
+		reverse_proxy web:8000
+	}
+
+	handle_errors 413 {
+		respond "This upload exceeds the server request limit." 413
+	}
+}

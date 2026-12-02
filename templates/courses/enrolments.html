@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Enrolments for {{ course.title }}</h1>
+<p><a href="{% url 'courses:detail' course.pk %}">Back to course</a></p>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Enrol student</button>
+</form>
+<ul>
+  {% for student in students %}
+  <li>{{ student.name }} ({{ student.email }})
+    <form method="post" action="{% url 'courses:remove_student' course.pk student.pk %}">
+      {% csrf_token %}<button type="submit">Remove</button>
+    </form>
+  </li>
+  {% empty %}
+  <li>No students enrolled.</li>
+  {% endfor %}
+</ul>
+{% endblock %}

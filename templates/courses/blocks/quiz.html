@@ -1,0 +1,9 @@
+{% with heading=block.quiz_heading_tag %}
+<{{ heading }} class="quiz-heading">
+  {% if user.role == 'teacher' %}
+    <a href="{% url 'quizzes:edit' course.pk block.quiz_id %}">{{ block.quiz.title }}</a>
+  {% else %}
+    <a href="{% url 'quizzes:landing' block.pk %}">{{ block.quiz.title }}</a>
+  {% endif %}
+</{{ heading }}>
+{% endwith %}

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Quiz attempts | LumiLearn{% endblock %}
+{% block content %}
+<p><a href="{% url 'quizzes:dashboard' quiz.course_id %}">Back to quizzes</a></p>
+<h1>Attempts for {{ quiz.title }}</h1>
+<p><a href="{% url 'quizzes:attempts_csv' quiz.course_id quiz.pk %}">Download CSV</a></p>
+<table>
+  <thead><tr>
+    <th scope="col">Student</th><th scope="col">Course</th><th scope="col">Attempt</th><th scope="col">Status</th>
+    <th scope="col">Score</th><th scope="col">Time taken</th><th scope="col">Started</th><th scope="col">Actions</th>
+  </tr></thead>
+  <tbody>
+    {% for attempt in attempts %}
+    <tr>
+      <td>{{ attempt.student.name }}</td><td>{{ attempt.course.title }}</td><td>{{ attempt.number }}</td>
+      <td>{{ attempt.get_status_display }}</td>
+      <td>{% if attempt.score != None %}{{ attempt.score }} / {{ attempt.max_score }}{% else %}—{% endif %}</td>
+      <td>{{ attempt.elapsed|default_if_none:"—" }}</td><td>{{ attempt.started_at }}</td>
+      <td>
+        <a href="{% url 'quizzes:teacher_review' quiz.course_id attempt.pk %}">Review</a>
+        <form method="post" action="{% url 'quizzes:delete_attempt' quiz.course_id quiz.pk attempt.pk %}">
+          {% csrf_token %}<button type="submit">Delete attempt</button>
+        </form>
+      </td>
+    </tr>
+    {% empty %}<tr><td colspan="8">No attempts yet.</td></tr>{% endfor %}
+  </tbody>
+</table>
+{% endblock %}

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Attempt review | LumiLearn{% endblock %}
+{% block content %}
+{% if block_id %}
+  <p><a href="{% url 'quizzes:landing' block_id %}">Back to quiz</a></p>
+{% else %}
+  <p><a href="{% url 'quizzes:attempts' attempt.course_id attempt.quiz_id %}">Back to attempts</a></p>
+{% endif %}
+<h1>{{ attempt.quiz.title }} · Attempt {{ attempt.number }}</h1>
+{% if not block_id %}<p>{{ attempt.student.name }} · {{ attempt.course.title }}</p>{% endif %}
+<p>{{ attempt.get_status_display }}</p>
+{% if score_allowed and attempt.score != None %}<p>Score {{ attempt.score }} / {{ attempt.max_score }}</p>{% endif %}
+{% if questions %}
+  {% for question in questions %}
+    <section>
+      <h2>Question {{ question.position }}</h2>
+      <div class="course-text">{{ question.text|safe }}</div>
+      <p>Points {{ question.mark_awarded }} / {{ question.mark }}</p>
+      <ul>
+        {% for part in question.parts %}
+          <li>
+            {% if part.label %}{{ part.label|safe }}{% elif question.parts|length > 1 %}Blank {{ forloop.counter }}{% else %}Answer{% endif %}
+            <p>Your response {{ part.value|default:"Unanswered" }}</p>
+            {% if part.accepted %}<p>Answers with credit {{ part.accepted|join:", " }}</p>{% endif %}
+            {% if part.feedback %}<div>{{ part.feedback|safe }}</div>{% endif %}
+          </li>
+        {% endfor %}
+        {% for option in question.options %}
+          <li>
+            {{ option.letter }}. {{ option.text|safe }} · Credit {{ option.fraction }}
+            {% if option.selected %}<strong>Selected</strong>{% endif %}
+            {% if option.feedback %}<div>{{ option.feedback|safe }}</div>{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+      {% if question.general_feedback %}<div>{{ question.general_feedback|safe }}</div>{% endif %}
+    </section>
+  {% endfor %}
+{% elif not block_id and attempt.status == 'open' %}
+  <p>Review becomes available after submission or expiry.</p>
+{% elif block_id %}
+  <p>Question review is unavailable under the quiz feedback settings.</p>
+{% endif %}
+{% endblock %}
