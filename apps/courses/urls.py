@@ -14,6 +14,7 @@ urlpatterns = [
     path("<int:course_id>/", views.detail, name="detail"),
     path("<int:course_id>/edit/", views.edit_course, name="edit"),
     path("<int:course_id>/copy/", views.duplicate_course, name="copy"),
+    path("<int:course_id>/teachers/", views.course_teachers, name="teachers"),
     path("<int:course_id>/delete/", views.delete, name="delete"),
     path("<int:course_id>/enrolments/", views.enrolments, name="enrolments"),
     path("<int:course_id>/enrolments/<int:student_id>/remove/", views.remove_student, name="remove_student"),

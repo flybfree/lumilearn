@@ -22,6 +22,24 @@ def student():
     return User.objects.create_user("student@example.com", "Student", "student-password", is_active=True)
 
 
+def test_only_admin_can_delete_a_course_from_its_confirmation_page(client, teacher, student):
+    course = Course.objects.create(title="Draft class")
+    instructor = User.objects.create_user("regular@example.com", "Instructor", role=User.Role.TEACHER, is_active=True)
+    course.teachers.add(instructor)
+    course.students.add(student)
+    delete_url = reverse("courses:delete", args=[course.pk])
+    client.force_login(instructor)
+    assert delete_url.encode() not in client.get(reverse("home")).content
+    assert client.post(delete_url).status_code == 403
+    client.force_login(teacher)
+    assert delete_url.encode() in client.get(reverse("home")).content
+    assert b"permanently deletes" in client.get(delete_url).content
+    assert Course.objects.filter(pk=course.pk).exists()
+    assert client.post(delete_url).status_code == 302
+    assert not Course.objects.filter(pk=course.pk).exists()
+    assert User.objects.filter(pk__in=[instructor.pk, student.pk]).count() == 2
+
+
 def test_copy_course_resources_and_rename(client, teacher, student, settings, tmp_path):
     settings.MEDIA_ROOT = tmp_path
     course = Course.objects.create(title="Original", is_published=True)

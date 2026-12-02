@@ -21,6 +21,7 @@ class Course(models.Model):
     students = models.ManyToManyField(
         settings.AUTH_USER_MODEL, through="Enrolment", related_name="enrolled_courses",
     )
+    teachers = models.ManyToManyField(settings.AUTH_USER_MODEL, blank=True, related_name="teaching_courses")
 
     class Meta:
         ordering = ["title", "pk"]

@@ -12,11 +12,14 @@
   {% endif %}
   <p>
     <a href="{% url 'courses:edit' course.pk %}">Rename or publish course</a> ·
-    <a href="{% url 'courses:copy' course.pk %}">Copy course</a> ·
+    {% if user.is_superuser %}
+      <a href="{% url 'courses:copy' course.pk %}">Copy course</a> ·
+      <a href="{% url 'courses:teachers' course.pk %}">Assign teachers</a> ·
+    {% endif %}
     <a href="{% url 'courses:enrolments' course.pk %}">Enrolments</a> ·
     <a href="{% url 'quizzes:dashboard' course.pk %}">Quizzes and question banks</a> ·
-    <a href="{% url 'courses:section_create' course.pk %}">New section</a> ·
-    <a href="{% url 'courses:delete' course.pk %}">Delete course</a>
+    <a href="{% url 'courses:section_create' course.pk %}">New section</a>
+    {% if user.is_superuser %} · <a href="{% url 'courses:delete' course.pk %}">Delete course</a>{% endif %}
   </p>
   {% if course.sections.all|length > 1 %}
     <form id="section-order" method="post" action="{% url 'courses:section_order' course.pk %}">

@@ -7,11 +7,18 @@ Create and activate a Python 3.13 virtual environment, then run:
 ```sh
 python -m pip install -r requirements-dev.txt
 python manage.py migrate
-python manage.py createsuperuser
+python manage.py bootstrap_admin
 python manage.py runserver
 ```
 
-Open http://localhost:8000, sign in with the teacher account you just created, and open Students to invite a student. In development Django prints invitation emails to the server console. Open the invitation in a private browser window to test student sign-in separately.
+Open http://localhost:8000 and sign in as `admin@lumilearn.test` with the initial
+password `lumilearn`. Change the password at the first sign-in. Use this bootstrap
+command on a private local instance.
+
+Administrators can invite teachers under **Teachers**, then select **Assign
+teachers** on a course. Teachers can edit the courses they are assigned to. The
+**Students** page sends student invitations. In development Django prints
+invitation emails to the server console.
 
 Run the tests with `python -m pytest`.
 

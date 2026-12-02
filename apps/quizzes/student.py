@@ -14,6 +14,7 @@ from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_POST
 
 from apps.accounts.models import User
+from apps.courses.access import managed_courses
 from apps.courses.models import ContentBlock
 
 from .assets import asset_urls, insert_assets
@@ -278,6 +279,7 @@ def review(request, attempt_id, block_id=None, course_id=None):
         attempt = get_object_or_404(
             Attempt.objects.select_related("quiz", "student", "course"),
             pk=attempt_id, course_id=course_id, quiz__course_id=course_id,
+            course__in=managed_courses(request.user),
         )
         score_allowed, full = True, True
     else:

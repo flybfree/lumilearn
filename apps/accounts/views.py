@@ -4,10 +4,10 @@ from django import forms
 from django.conf import settings
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
-from django.contrib.auth.forms import SetPasswordForm
+from django.contrib.auth.forms import PasswordChangeForm, SetPasswordForm
 from django.contrib.auth.tokens import PasswordResetTokenGenerator
 from django.contrib.auth.password_validation import password_changed
-from django.contrib.auth.views import INTERNAL_RESET_SESSION_TOKEN, PasswordResetConfirmView
+from django.contrib.auth.views import INTERNAL_RESET_SESSION_TOKEN, PasswordChangeView, PasswordResetConfirmView
 from django.core.exceptions import PermissionDenied
 from django.core.mail import send_mail
 from django.db import IntegrityError, transaction
@@ -27,7 +27,8 @@ class InviteTokenGenerator(PasswordResetTokenGenerator):
     def check_token(self, user, token):
         return (
             user is not None
-            and user.role == User.Role.STUDENT
+            and user.role in User.Role.values
+            and not user.is_superuser
             and not user.is_active
             and user.email_verified_at is None
             and not user.has_usable_password()
@@ -76,23 +77,63 @@ def require_teacher(user):
         raise PermissionDenied
 
 
+def require_admin(user):
+    if not user.is_superuser:
+        raise PermissionDenied
+
+
+class AccountPasswordForm(PasswordChangeForm):
+    def clean(self):
+        data = super().clean()
+        if data.get("new_password2") and data.get("new_password2") == data.get("old_password"):
+            self.add_error("new_password2", "Choose a password different from your current password.")
+        return data
+
+    def save(self, commit=True):
+        user = super().save(commit=False)
+        user.must_change_password = False
+        if commit:
+            user.save(update_fields=["password", "must_change_password"])
+        return user
+
+
+class AccountPasswordView(PasswordChangeView):
+    form_class = AccountPasswordForm
+    template_name = "accounts/password.html"
+    success_url = reverse_lazy("home")
+
+    def form_valid(self, form):
+        messages.success(self.request, "Password changed.")
+        return super().form_valid(form)
+
+
 @login_required
 def students(request):
     require_teacher(request.user)
+    return invite_page(request, User.Role.STUDENT, "students", "resend_invite")
+
+
+@login_required
+def teachers(request):
+    require_admin(request.user)
+    return invite_page(request, User.Role.TEACHER, "teachers", "resend_teacher_invite")
+
+
+def invite_page(request, role, endpoint, resend_endpoint):
     form = InviteForm(request.POST if request.method == "POST" else None)
     if form.is_valid():
         try:
             with transaction.atomic():
-                student = User.objects.create_user(**form.cleaned_data)
+                account = User.objects.create_user(**form.cleaned_data, role=role)
         except IntegrityError:
             form.add_error("email", "This email address already has an account.")
         else:
-            send_invite(request, student)
-            return redirect("students")
+            send_invite(request, account)
+            return redirect(endpoint)
 
     return render(request, "accounts/students.html", {
-        "form": form,
-        "students": User.objects.filter(role=User.Role.STUDENT).order_by("name", "email"),
+        "form": form, "account_role": role, "resend_endpoint": resend_endpoint,
+        "accounts": User.objects.filter(role=role, is_superuser=False).order_by("name", "email"),
     })
 
 
@@ -100,13 +141,24 @@ def students(request):
 @require_POST
 def resend_invite(request, pk):
     require_teacher(request.user)
-    student = get_object_or_404(
-        User, pk=pk, role=User.Role.STUDENT, is_active=False, email_verified_at__isnull=True,
+    return resend_account_invite(request, pk, User.Role.STUDENT, "students")
+
+
+@login_required
+@require_POST
+def resend_teacher_invite(request, pk):
+    require_admin(request.user)
+    return resend_account_invite(request, pk, User.Role.TEACHER, "teachers")
+
+
+def resend_account_invite(request, pk, role, endpoint):
+    account = get_object_or_404(
+        User, pk=pk, role=role, is_superuser=False, is_active=False, email_verified_at__isnull=True,
     )
-    if student.has_usable_password():
+    if account.has_usable_password():
         raise PermissionDenied
-    send_invite(request, student)
-    return redirect("students")
+    send_invite(request, account)
+    return redirect(endpoint)
 
 
 class AcceptInviteView(PasswordResetConfirmView):
@@ -123,7 +175,8 @@ class AcceptInviteView(PasswordResetConfirmView):
             self.user.set_password(form.cleaned_data["new_password1"])
             updated = User.objects.filter(
                 pk=self.user.pk,
-                role=User.Role.STUDENT,
+                role=self.user.role,
+                is_superuser=False,
                 email=self.user.email,
                 password=original_password,
                 is_active=False,

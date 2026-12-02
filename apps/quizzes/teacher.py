@@ -13,7 +13,7 @@ from django.urls import reverse
 from django.utils import timezone
 from django.views.decorators.http import require_POST
 
-from apps.courses.views import teacher_required
+from apps.courses.access import course_teacher_required
 from apps.courses.models import Course
 
 from .engine import expire_attempt, pool_questions
@@ -56,7 +56,7 @@ def bank_search(request, course):
     return labels, page, category, query
 
 
-@teacher_required
+@course_teacher_required
 def dashboard(request, course_id):
     course = get_object_or_404(Course, pk=course_id)
     labels, page, category, query = bank_search(request, course)
@@ -68,7 +68,7 @@ def dashboard(request, course_id):
     })
 
 
-@teacher_required
+@course_teacher_required
 def bank_questions(request, course_id):
     course = get_object_or_404(Course, pk=course_id)
     labels, page, _, _ = bank_search(request, course)
@@ -86,7 +86,7 @@ def bank_questions(request, course_id):
     })
 
 
-@teacher_required
+@course_teacher_required
 @transaction.atomic
 def question_editor(request, course_id, pk=None):
     course = get_object_or_404(Course, pk=course_id)
@@ -120,7 +120,7 @@ def question_editor(request, course_id, pk=None):
     })
 
 
-@teacher_required
+@course_teacher_required
 @transaction.atomic
 def delete_question(request, course_id, pk):
     questions = Question.objects.filter(course_id=course_id)
@@ -143,7 +143,7 @@ def delete_question(request, course_id, pk):
     }, status=409 if request.method == "POST" else 200)
 
 
-@teacher_required
+@course_teacher_required
 @transaction.atomic
 def quiz_editor(request, course_id, pk=None):
     course = get_object_or_404(Course, pk=course_id)
@@ -176,7 +176,7 @@ def quiz_editor(request, course_id, pk=None):
     })
 
 
-@teacher_required
+@course_teacher_required
 def category_editor(request, course_id):
     course = get_object_or_404(Course, pk=course_id)
     form = CategoryForm(request.POST if request.method == "POST" else None, instance=QuestionCategory(course=course))
@@ -195,7 +195,7 @@ def report_attempts(quiz):
     return related.select_related("student", "course")
 
 
-@teacher_required
+@course_teacher_required
 def attempts(request, course_id, pk):
     quiz = get_object_or_404(Quiz, pk=pk, course_id=course_id)
     return render(request, "quizzes/attempts.html", {"quiz": quiz, "attempts": report_attempts(quiz)})
@@ -207,7 +207,7 @@ def spreadsheet_text(value):
     return value
 
 
-@teacher_required
+@course_teacher_required
 def export_attempts(request, course_id, pk):
     quiz = get_object_or_404(Quiz, pk=pk, course_id=course_id)
     response = HttpResponse(content_type="text/csv; charset=utf-8")
@@ -225,7 +225,7 @@ def export_attempts(request, course_id, pk):
     return response
 
 
-@teacher_required
+@course_teacher_required
 @require_POST
 @transaction.atomic
 def delete_attempt(request, course_id, pk, attempt_id):

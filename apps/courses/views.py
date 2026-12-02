@@ -1,8 +1,7 @@
 from pathlib import PurePosixPath
 
 from django.contrib import messages
-from django.contrib.auth.decorators import login_required, user_passes_test
-from django.core.exceptions import PermissionDenied
+from django.contrib.auth.decorators import login_required
 from django.db import transaction
 from django.db.models import Max, Prefetch, Q
 from django.http import FileResponse, Http404, HttpResponseBadRequest
@@ -12,8 +11,9 @@ from django.views.decorators.http import require_POST
 
 from apps.accounts.models import User
 
+from .access import administrator_check, administrator_required, course_teacher_required, is_teacher, visible_courses
 from .copying import copy_course
-from .forms import BlockForm, CopyCourseForm, CourseForm, EnrolmentForm, SectionForm
+from .forms import BlockForm, CopyCourseForm, CourseForm, CourseTeachersForm, EnrolmentForm, SectionForm
 from .models import ContentBlock, Course, Enrolment, Section, sanitize_text
 from .youtube import parse_video
 
@@ -21,30 +21,12 @@ from .youtube import parse_video
 BLOCK_LABELS = dict(ContentBlock.Type.choices)
 
 
-def is_teacher(user):
-    return user.role == User.Role.TEACHER
-
-
-def check_teacher(user):
-    if not is_teacher(user):
-        raise PermissionDenied
-    return True
-
-
-def teacher_required(view):
-    return login_required(user_passes_test(check_teacher)(view))
-
-
-def visible_courses(user):
-    if is_teacher(user):
-        return Course.objects.all()
-    return user.enrolled_courses.filter(is_published=True)
-
-
 @login_required
 def dashboard(request):
     return render(request, "courses/dashboard.html", {
-        "courses": visible_courses(request.user),
+        "courses": visible_courses(request.user).prefetch_related(
+            Prefetch("teachers", queryset=User.objects.filter(role=User.Role.TEACHER).only("name").order_by("name", "pk")),
+        ),
     })
 
 
@@ -75,7 +57,7 @@ def edit_form(request, form, title, cancel_url, **context):
     })
 
 
-@teacher_required
+@course_teacher_required
 def edit_course(request, course_id=None):
     course = get_object_or_404(Course, pk=course_id) if course_id else Course()
     form = CourseForm(request.POST if request.method == "POST" else None, instance=course)
@@ -86,7 +68,7 @@ def edit_course(request, course_id=None):
                      reverse("courses:detail", args=[course_id]) if course_id else reverse("courses:dashboard"))
 
 
-@teacher_required
+@administrator_required
 def duplicate_course(request, course_id):
     course = get_object_or_404(Course, pk=course_id)
     form = CopyCourseForm(
@@ -106,11 +88,26 @@ def duplicate_course(request, course_id):
     return render(request, "courses/copy.html", {"course": course, "form": form})
 
 
+@administrator_required
+@transaction.atomic
+def course_teachers(request, course_id):
+    course = get_object_or_404(Course.objects.select_for_update(), pk=course_id)
+    form = CourseTeachersForm(
+        request.POST if request.method == "POST" else None,
+        initial={"teachers": list(course.teachers.values_list("pk", flat=True))},
+    )
+    if form.is_valid():
+        course.teachers.set(form.cleaned_data["teachers"])
+        messages.success(request, "Teacher assignments saved.")
+        return redirect("courses:detail", course_id=course_id)
+    return render(request, "courses/teachers.html", {"course": course, "form": form})
+
+
 def next_position(items):
     return (items.aggregate(last=Max("position"))["last"] or 0) + 1
 
 
-@teacher_required
+@course_teacher_required
 @transaction.atomic
 def edit_section(request, course_id, section_id=None, parent_id=None):
     course = get_object_or_404(Course.objects.select_for_update(), pk=course_id)
@@ -128,7 +125,7 @@ def edit_section(request, course_id, section_id=None, parent_id=None):
                      reverse("courses:detail", args=[course_id]))
 
 
-@teacher_required
+@course_teacher_required
 @transaction.atomic
 def edit_block(request, course_id, section_id, block_id=None, block_type=None):
     course = get_object_or_404(Course.objects.select_for_update(), pk=course_id)
@@ -158,7 +155,7 @@ def edit_block(request, course_id, section_id, block_id=None, block_type=None):
                      cancel_url, block=block, editor_html=text)
 
 
-@teacher_required
+@course_teacher_required
 @transaction.atomic
 def youtube_links(request, course_id, section_id):
     course = get_object_or_404(Course.objects.select_for_update(), pk=course_id)
@@ -186,9 +183,11 @@ def youtube_links(request, course_id, section_id):
     })
 
 
-@teacher_required
+@course_teacher_required
 @transaction.atomic
 def delete(request, course_id, section_id=None, block_id=None):
+    if section_id is None:
+        administrator_check(request.user)
     course = get_object_or_404(Course.objects.select_for_update(), pk=course_id)
     item = course
     if section_id:
@@ -202,10 +201,11 @@ def delete(request, course_id, section_id=None, block_id=None):
         return redirect("courses:dashboard")
     return render(request, "courses/delete.html", {
         "course": course, "label": getattr(item, "title", None) or item.get_block_type_display(),
+        "deleting_course": section_id is None,
     })
 
 
-@teacher_required
+@course_teacher_required
 @require_POST
 @transaction.atomic
 def reorder(request, course_id, section_id=None, parent_id=None):
@@ -228,7 +228,7 @@ def reorder(request, course_id, section_id=None, parent_id=None):
     return redirect("courses:detail", course_id=course_id)
 
 
-@teacher_required
+@course_teacher_required
 def enrolments(request, course_id):
     course = get_object_or_404(Course, pk=course_id)
     form = EnrolmentForm(request.POST if request.method == "POST" else None, course=course)
@@ -240,7 +240,7 @@ def enrolments(request, course_id):
     })
 
 
-@teacher_required
+@course_teacher_required
 @require_POST
 def remove_student(request, course_id, student_id):
     enrolment = get_object_or_404(Enrolment, course_id=course_id, student_id=student_id)

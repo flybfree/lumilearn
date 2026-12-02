@@ -1,32 +1,32 @@
 {% extends "base.html" %}
-{% block title %}Students | LumiLearn{% endblock %}
+{% block title %}{{ account_role.label }} accounts | LumiLearn{% endblock %}
 {% block content %}
-<h1>Students</h1>
-<h2>Invite a student</h2>
+<h1>{{ account_role.label }} accounts</h1>
+<h2>Invite a {{ account_role }}</h2>
 <form method="post">
   {% csrf_token %}
   {{ form.as_p }}
   <button type="submit">Send invitation</button>
 </form>
-<h2>Student accounts</h2>
+<h2>Accounts</h2>
 <ul>
-  {% for student in students %}
+  {% for account in accounts %}
     <li>
-      {{ student.name }} ({{ student.email }})
-      {% if student.is_active %}
+      {{ account.name }} ({{ account.email }})
+      {% if account.is_active %}
         · Active
-      {% elif student.email_verified_at or student.has_usable_password %}
+      {% elif account.email_verified_at or account.has_usable_password %}
         · Inactive
       {% else %}
         · Pending
-        <form method="post" action="{% url 'resend_invite' student.pk %}">
+        <form method="post" action="{% url resend_endpoint account.pk %}">
           {% csrf_token %}
           <button type="submit">Resend invitation</button>
         </form>
       {% endif %}
     </li>
   {% empty %}
-    <li>No student accounts yet.</li>
+    <li>No {{ account_role }} accounts yet.</li>
   {% endfor %}
 </ul>
 {% endblock %}

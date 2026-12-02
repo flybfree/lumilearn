@@ -1,9 +1,12 @@
 {% extends "base.html" %}
 {% block content %}
 <h1>Delete {{ label }}?</h1>
+{% if deleting_course %}
+  <p>This permanently deletes the course, its content, question banks, quizzes, and quiz attempts. Teacher and student accounts remain available.</p>
+{% endif %}
 <form method="post">
   {% csrf_token %}
-  <button type="submit">Delete</button>
+  <button type="submit">{% if deleting_course %}Delete course{% else %}Delete{% endif %}</button>
   <a href="{% url 'courses:detail' course.pk %}">Cancel</a>
 </form>
 {% endblock %}

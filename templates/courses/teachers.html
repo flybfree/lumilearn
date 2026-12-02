@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Course teachers | LumiLearn{% endblock %}
+{% block content %}
+<p><a href="{% url 'courses:detail' course.pk %}">{{ course.title }}</a></p>
+<h1>Course teachers</h1>
+<p><a href="{% url 'teachers' %}">Invite a teacher</a> if their account hasn’t been created yet.</p>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Save teacher assignments</button>
+</form>
+{% endblock %}

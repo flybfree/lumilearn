@@ -13,12 +13,18 @@
     <nav class="main-nav" aria-label="Main">
       <span class="site-name"><span class="site-mark" aria-hidden="true">L</span> LumiLearn</span>
       {% if user.is_authenticated %}
+        {% if not user.must_change_password %}
         {% with route=request.resolver_match %}
           <a href="{% url 'home' %}"{% if route.url_name == 'home' or route.view_name == 'courses:dashboard' %} aria-current="page"{% elif route.namespace == 'courses' or route.namespace == 'quizzes' or route.namespace == 'moodle_xml' %} aria-current="location"{% endif %}>Courses</a>
           {% if user.role == 'teacher' %}
             <a href="{% url 'students' %}"{% if route.url_name == 'students' %} aria-current="page"{% endif %}>Students</a>
           {% endif %}
+          {% if user.is_superuser %}
+            <a href="{% url 'teachers' %}"{% if route.url_name == 'teachers' %} aria-current="page"{% endif %}>Teachers</a>
+          {% endif %}
+          <a href="{% url 'password_change' %}"{% if route.url_name == 'password_change' %} aria-current="page"{% endif %}>Change password</a>
         {% endwith %}
+        {% endif %}
         <form method="post" action="{% url 'logout' %}">
           {% csrf_token %}
           <button type="submit">Sign out</button>

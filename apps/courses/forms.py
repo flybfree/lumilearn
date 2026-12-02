@@ -16,6 +16,13 @@ class CopyCourseForm(forms.Form):
     title = forms.CharField(max_length=200, label="New course title")
 
 
+class CourseTeachersForm(forms.Form):
+    teachers = forms.ModelMultipleChoiceField(
+        queryset=User.objects.filter(role=User.Role.TEACHER, is_superuser=False).order_by("name", "email"),
+        required=False, widget=forms.CheckboxSelectMultiple,
+    )
+
+
 class SectionForm(forms.ModelForm):
     class Meta:
         model = Section

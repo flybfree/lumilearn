@@ -8,7 +8,7 @@ from django.utils import timezone
 from django.views.decorators.http import require_POST
 
 from apps.courses.models import Course
-from apps.courses.views import teacher_required
+from apps.courses.access import course_teacher_required
 
 from .forms import ImportBanksForm, UploadBanksForm
 from .importer import ImportError, import_bank, parse_files, preview_rows
@@ -26,7 +26,7 @@ def read_draft(draft):
     return parse_files([(item["name"], base64.b64decode(item["data"])) for item in draft.files])
 
 
-@teacher_required
+@course_teacher_required
 def upload(request, course_id):
     course = get_object_or_404(Course, pk=course_id)
     form = UploadBanksForm(request.POST or None, request.FILES or None)
@@ -54,13 +54,13 @@ def preview_page(request, draft, form, bank):
     })
 
 
-@teacher_required
+@course_teacher_required
 def preview(request, course_id, draft_id):
     draft = get_object_or_404(ImportDraft, pk=draft_id, course_id=course_id, teacher=request.user, created_at__gte=cutoff())
     return preview_page(request, draft, ImportBanksForm(), read_draft(draft))
 
 
-@teacher_required
+@course_teacher_required
 @require_POST
 @transaction.atomic
 def commit(request, course_id, draft_id):

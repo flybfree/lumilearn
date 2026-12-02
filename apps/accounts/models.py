@@ -43,6 +43,7 @@ class User(AbstractBaseUser, PermissionsMixin):
     role = models.CharField(max_length=7, choices=Role.choices, default=Role.STUDENT)
     is_active = models.BooleanField(default=False)
     is_staff = models.BooleanField(default=False)
+    must_change_password = models.BooleanField(default=False)
     email_verified_at = models.DateTimeField(null=True, blank=True, editable=False)
 
     USERNAME_FIELD = "email"

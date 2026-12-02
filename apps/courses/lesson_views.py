@@ -10,7 +10,7 @@ from django.views.decorators.http import require_POST
 
 from .lesson_plan import SUBSECTIONS, create_course_from_plan, parse_lesson_plan
 from .models import LessonPlanDraft
-from .views import teacher_required
+from .access import administrator_required
 
 
 class LessonPlanUploadForm(forms.Form):
@@ -36,7 +36,7 @@ def render_preview(request, draft, form):
     return render(request, "courses/lesson_preview.html", {"draft": draft, "days": days, "form": form})
 
 
-@teacher_required
+@administrator_required
 def upload(request):
     form = LessonPlanUploadForm(request.POST, request.FILES) if request.method == "POST" else LessonPlanUploadForm()
     if form.is_valid():
@@ -54,14 +54,14 @@ def upload(request):
     return render(request, "courses/lesson_upload.html", {"form": form})
 
 
-@teacher_required
+@administrator_required
 def preview(request, draft_id):
     draft = get_object_or_404(active_drafts(request), pk=draft_id)
     form = LessonPlanCourseForm(initial={"title": draft.title})
     return render_preview(request, draft, form)
 
 
-@teacher_required
+@administrator_required
 @require_POST
 @transaction.atomic
 def commit(request, draft_id):

@@ -151,6 +151,9 @@ a[href]:hover {
 }
 
 .course-card a { font-size: 1.25rem; font-weight: 700; overflow-wrap: anywhere; }
+.course-card a.course-delete-link { color: #9b253b; font-size: .9rem; font-weight: 600; }
+.course-instructors { margin: 0; color: var(--muted); font-size: .9rem; }
+.course-instructors strong { display: block; color: var(--ink); }
 .empty-state { color: var(--muted); }
 
 .course-banner {
