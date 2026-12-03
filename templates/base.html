@@ -5,6 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="same-origin">
+  <script src="{% static 'courses/appearance.js' %}"></script>
   <link rel="stylesheet" href="{% static 'lumilearn.css' %}">
   <title>{% block title %}LumiLearn{% endblock %}</title>
 </head>
@@ -25,6 +26,17 @@
           <a href="{% url 'password_change' %}"{% if route.url_name == 'password_change' %} aria-current="page"{% endif %}>Change password</a>
         {% endwith %}
         {% endif %}
+      {% endif %}
+      <label class="appearance" hidden>
+        Appearance
+        <select id="appearance-mode">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+          <option value="contrast">High contrast</option>
+        </select>
+      </label>
+      {% if user.is_authenticated %}
         <form method="post" action="{% url 'logout' %}">
           {% csrf_token %}
           <button type="submit">Sign out</button>

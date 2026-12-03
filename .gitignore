@@ -19,6 +19,7 @@ db.sqlite3
 
 # Secrets and local config
 .env
+.lumilearn/
 .env.*
 !.env.example
 

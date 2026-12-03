@@ -51,14 +51,15 @@ services:
     image: caddy:2
     environment:
       SITE_ADDRESS: ${SITE_ADDRESS:?Set SITE_ADDRESS in .env}
+      LUMILEARN_CADDY_TLS: ${LUMILEARN_CADDY_TLS:-}
       COURSE_REQUEST_MAX_BYTES: ${COURSE_REQUEST_MAX_BYTES:-105906176}
     depends_on:
       web:
         condition: service_healthy
     ports:
-      - "80:80"
-      - "443:443"
-      - "443:443/udp"
+      - "${LUMILEARN_BIND_IP:-0.0.0.0}:80:80"
+      - "${LUMILEARN_BIND_IP:-0.0.0.0}:443:443"
+      - "${LUMILEARN_BIND_IP:-0.0.0.0}:443:443/udp"
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - staticfiles:/srv:ro

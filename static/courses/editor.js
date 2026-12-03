@@ -84,7 +84,6 @@ if (source && initial) {
     editor.setAttribute("role", "textbox");
     editor.setAttribute("aria-label", "Text");
     editor.setAttribute("aria-multiline", "true");
-    editor.style.cssText = "border: 1px solid; min-height: 8rem; padding: .5rem; max-width: 45rem";
     editor.innerHTML = JSON.parse(initial.textContent);
     normalizeOutline(editor);
 

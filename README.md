@@ -60,6 +60,56 @@ the import preview.
 
 ## Docker Compose
 
+### Guided installation
+
+From a cloned checkout, run the installer for your platform. Install Docker
+Desktop with Linux containers on Windows, or Docker Engine with the Compose
+plugin on Linux. Start Docker before running the installer.
+
+**Windows PowerShell**
+
+```powershell
+.\install.ps1
+```
+
+If your local PowerShell policy blocks scripts, you can launch it with a
+process-only policy setting:
+`powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\install.ps1`.
+
+**Linux**
+
+```bash
+bash install.sh
+```
+
+The installer generates a private `.env` with unique secrets, starts the
+services, applies database migrations, and prompts for an administrator email
+and password. It binds to loopback by default and prints the HTTPS address.
+For unattended setup, use `-SkipAdmin` on Windows or `--skip-admin` on Linux.
+Create the administrator later with
+`docker compose exec web python manage.py createsuperuser`.
+
+For a LAN installation, provide the Docker host's private IPv4 address, for
+example `.\install.ps1 -LanAddress 192.168.1.50` or
+`bash install.sh --lan-address 192.168.1.50`. Allow TCP 443 from the intended
+network in the host firewall. Allow TCP 80 if HTTP-to-HTTPS redirects are needed.
+Use the address printed by the installer when sharing invitation links.
+
+The guided setup uses Caddy's local HTTPS authority. The installer saves its
+public root certificate to `.lumilearn/caddy-root.crt`. Trust that certificate
+on each device that will open LumiLearn. On Windows, an example for the current
+user is `Import-Certificate -FilePath .\.lumilearn\caddy-root.crt -CertStoreLocation Cert:\CurrentUser\Root`.
+On Linux, use your distribution's or browser's trust store. You can check the
+site from Linux without installing the root globally using
+`curl --cacert .lumilearn/caddy-root.crt https://localhost/login/`.
+
+Rerunning the installer uses the existing `.env`, database, and media volumes.
+Network options apply when creating the initial `.env`. To change an existing
+installation, edit its network settings and rerun the installer. SMTP is
+optional and can be configured separately for email delivery.
+
+### Manual deployment
+
 Copy `.env.example` to `.env` and set the public HTTPS hostname, Django secret key, database password, and SMTP settings. Point DNS at the VPS and make ports 80 and 443 available to Caddy.
 
 ```sh

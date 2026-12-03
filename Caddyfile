@@ -1,4 +1,6 @@
 {$SITE_ADDRESS} {
+	{$LUMILEARN_CADDY_TLS}
+
 	handle_path /static/* {
 		root * /srv
 		file_server
