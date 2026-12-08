@@ -9,7 +9,8 @@ from .youtube import parse_video
 class CourseForm(forms.ModelForm):
     class Meta:
         model = Course
-        fields = ["title", "is_published"]
+        fields = ["title", "course_code", "term", "section_code", "is_published"]
+        labels = {"course_code": "Course ID", "section_code": "Section ID"}
 
 
 class CopyCourseForm(forms.Form):

@@ -66,7 +66,7 @@ def test_student_preview_filters_content_and_controls_for_assigned_teachers(clie
 
 def test_copy_course_resources_and_rename(client, teacher, student, settings, tmp_path):
     settings.MEDIA_ROOT = tmp_path
-    course = Course.objects.create(title="Original", is_published=True)
+    course = Course.objects.create(title="Original", is_published=True, course_code="IT134", term="WIN26", section_code="M3")
     course.students.add(student)
     section = Section.objects.create(course=course, title="Day 1")
     subsection = Section.objects.create(course=course, parent=section, title="Readings", is_visible=False)
@@ -88,6 +88,7 @@ def test_copy_course_resources_and_rename(client, teacher, student, settings, tm
     copied = Course.objects.get(title="Duplicate")
     assert response.url == reverse("courses:detail", args=[copied.pk])
     assert not copied.is_published and not copied.students.exists()
+    assert (copied.course_code, copied.term, copied.section_code) == ("IT134", "WIN26", "M3")
     assert not Attempt.objects.filter(course=copied).exists()
     copied_subsection = copied.sections.get(title="Readings")
     assert copied_subsection.parent.course_id == copied.pk and not copied_subsection.is_visible
@@ -104,10 +105,14 @@ def test_copy_course_resources_and_rename(client, teacher, student, settings, tm
         assert file.read() == b"Notes"
 
     rename_url = reverse("courses:edit", args=[copied.pk])
-    assert client.post(rename_url, {"title": "Renamed copy"}).status_code == 302
+    assert client.post(rename_url, {
+        "title": "Renamed copy", "course_code": "IT134", "term": "SPR27", "section_code": "E2",
+    }).status_code == 302
     copied.refresh_from_db()
     course.refresh_from_db()
     assert copied.title == "Renamed copy" and course.title == "Original"
+    assert (copied.term, copied.section_code) == ("SPR27", "E2")
+    assert all(value in client.get(reverse("home")).content for value in (b"IT134", b"SPR27", b"E2"))
     client.force_login(student)
     assert client.post(copy_url, {"title": "Student copy"}).status_code == 403
 

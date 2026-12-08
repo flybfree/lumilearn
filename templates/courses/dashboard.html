@@ -14,6 +14,7 @@
 <ul class="course-grid">
   {% for course in courses %}
     <li class="course-card"><a href="{% url 'courses:detail' course.pk %}">{{ course.title }}</a>
+      {% include "courses/metadata.html" %}
       {% if user.role == 'teacher' %}
         {% if course.is_published %}
           <span class="visibility-status is-published">Published</span>

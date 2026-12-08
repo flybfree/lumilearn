@@ -70,7 +70,7 @@ def edit_course(request, course_id=None):
     if form.is_valid():
         course = form.save()
         return redirect("courses:detail", course_id=course.pk)
-    return edit_form(request, form, "Rename or publish course" if course_id else "New course",
+    return edit_form(request, form, "Edit course details" if course_id else "New course",
                      reverse("courses:detail", args=[course_id]) if course_id else reverse("courses:dashboard"))
 
 

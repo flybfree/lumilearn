@@ -241,6 +241,10 @@ a[href]:hover {
 .course-card a.course-delete-link { color: var(--danger); font-size: .9rem; font-weight: 600; }
 .course-instructors { margin: 0; color: var(--muted); font-size: .9rem; }
 .course-instructors strong { display: block; color: var(--ink); }
+.course-metadata { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin: 0 0 .25rem; font-size: .9rem; }
+.course-metadata > div { min-inline-size: 0; }
+.course-metadata dt { color: var(--muted); }
+.course-metadata dd { margin: 0; overflow-wrap: anywhere; }
 .empty-state { color: var(--muted); }
 
 .course-banner {

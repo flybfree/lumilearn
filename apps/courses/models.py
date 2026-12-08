@@ -17,6 +17,9 @@ def attachment_path(instance, filename):
 
 class Course(models.Model):
     title = models.CharField(max_length=200)
+    course_code = models.CharField("course ID", max_length=64, blank=True)
+    term = models.CharField(max_length=64, blank=True)
+    section_code = models.CharField("section ID", max_length=64, blank=True)
     is_published = models.BooleanField(default=False)
     students = models.ManyToManyField(
         settings.AUTH_USER_MODEL, through="Enrolment", related_name="enrolled_courses",

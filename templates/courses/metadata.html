@@ -1,0 +1,7 @@
+{% if course.course_code or course.term or course.section_code %}
+  <dl class="course-metadata">
+    {% if course.course_code %}<div><dt>Course ID</dt><dd>{{ course.course_code }}</dd></div>{% endif %}
+    {% if course.term %}<div><dt>Term</dt><dd>{{ course.term }}</dd></div>{% endif %}
+    {% if course.section_code %}<div><dt>Section ID</dt><dd>{{ course.section_code }}</dd></div>{% endif %}
+  </dl>
+{% endif %}

@@ -54,7 +54,8 @@ def backup(request, course_id, content_only=False):
             logger.exception("Could not create a course backup.")
             form.add_error(None, "An attachment could not be read. Check the course files and try again.")
         else:
-            filename = slugify(course.title) or f"course-{course.pk}"
+            parts = (course.course_code, course.term, course.section_code, course.title) if content_only else (course.title,)
+            filename = slugify(" ".join(parts))[:240].rstrip("-") or f"course-{course.pk}"
             response = FileResponse(contents, as_attachment=True, filename=f"{filename}.zip", content_type="application/zip")
             response["Cache-Control"] = "private, no-store"
             return response

@@ -24,6 +24,7 @@ from .models import ContentBlock, Course, Section, sanitize_text
 
 
 logger = logging.getLogger(__name__)
+COURSE_METADATA = ("course_code", "term", "section_code")
 MAX_ARCHIVE = 100 * 1024 * 1024
 MAX_EXPANDED = 512 * 1024 * 1024
 MAX_MANIFEST = 16 * 1024 * 1024
@@ -75,7 +76,10 @@ def backup_course(course_id, include_students=False):
                 "sections": course.sections.all(),
                 "blocks": ContentBlock.objects.filter(section__course=course),
             }
-            manifest = {"version": 1, "title": course.title}
+            manifest = {
+                "version": 1, "title": course.title,
+                **{field: getattr(course, field) for field in COURSE_METADATA},
+            }
             if include_students:
                 attempts = Attempt.objects.filter(course=course, status__in=[Attempt.Status.SUBMITTED, Attempt.Status.EXPIRED])
                 sources.update(attempts=attempts, results=QuestionAttempt.objects.filter(attempt__in=attempts))
@@ -191,7 +195,10 @@ def save_record(model, data, **overrides):
 
 def restore_content(archive, manifest, title, written_files, include_students):
     groups = {name: records(manifest, name) for name in CONTENT_GROUPS}
-    course = save_record(Course, {"title": title})
+    metadata = {field: manifest.get(field, "") for field in COURSE_METADATA}
+    if not all(isinstance(value, str) for value in metadata.values()):
+        raise ValueError("Invalid course metadata.")
+    course = save_record(Course, {"title": title, **metadata})
     categories = restore_tree(QuestionCategory, groups["categories"], course, 50)
     sections = restore_tree(Section, groups["sections"], course, 1)
     question_ids = {}

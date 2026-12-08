@@ -60,7 +60,8 @@ def copy_course(source_id, title):
     try:
         with transaction.atomic():
             source = Course.objects.select_for_update().get(pk=source_id)
-            course = Course.objects.create(title=title)
+            course = duplicate_row(source, title=title, is_published=False)
+            course.save()
             quiz_ids = copy_quizzes(source, course)
             section_ids = {}
             sections = list(source.sections.all())

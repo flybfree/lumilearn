@@ -18,7 +18,7 @@ def test_backup_restore_with_optional_students_and_results(client, settings, tmp
     admin = User.objects.create_superuser("admin@example.test", "Admin")
     instructor = User.objects.create_user("teacher@example.test", "Teacher", role=User.Role.TEACHER, is_active=True)
     student = User.objects.create_user("student@example.test", "Student", is_active=True)
-    course = Course.objects.create(title="Source", is_published=True)
+    course = Course.objects.create(title="Source", is_published=True, course_code="IT134", term="WIN26", section_code="M3")
     course.teachers.add(instructor)
     course.students.add(student)
     category = QuestionCategory.objects.create(course=course, name="Bank", import_filename="bank.xml")
@@ -60,10 +60,13 @@ def test_backup_restore_with_optional_students_and_results(client, settings, tmp
     assert response["Cache-Control"] == "private, no-store"
     export = reverse("courses:export", args=[course.pk])
     assert b"include_students" not in client.get(export).content
-    exported = b"".join(client.post(export, {"include_students": True}).streaming_content)
+    export_response = client.post(export, {"include_students": True})
+    assert export_response["Content-Disposition"] == 'attachment; filename="it134-win26-m3-source.zip"'
+    exported = b"".join(export_response.streaming_content)
     with ZipFile(BytesIO(exported)) as archive:
         manifest = json.loads(archive.read("course.json"))
         assert {"students", "attempts", "results"}.isdisjoint(manifest)
+        assert (manifest["course_code"], manifest["term"], manifest["section_code"]) == ("IT134", "WIN26", "M3")
     import_url = reverse("courses:import")
     assert b"include_students" not in client.get(import_url).content
     for title, payload in [("Exported content", exported), ("Content from backup", complete)]:
@@ -73,6 +76,7 @@ def test_backup_restore_with_optional_students_and_results(client, settings, tmp
         assert response.status_code == 302
         imported = Course.objects.get(title=title)
         assert not imported.is_published and not imported.students.exists()
+        assert (imported.course_code, imported.term, imported.section_code) == ("IT134", "WIN26", "M3")
         assert not Attempt.objects.filter(course=imported).exists()
         assert imported.sections.get(title="Assignments").blocks.count() == 2
     for title, include in [("Course only", False), ("With results", True)]:
