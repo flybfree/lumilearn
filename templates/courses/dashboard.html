@@ -6,6 +6,7 @@
   {% if user.is_superuser %}
     <div class="page-actions">
       <a href="{% url 'courses:lesson_upload' %}">Import lesson plan</a>
+      <a href="{% url 'courses:import' %}">Import course</a>
       <a class="primary-action" href="{% url 'courses:create' %}">New course</a>
     </div>
   {% endif %}

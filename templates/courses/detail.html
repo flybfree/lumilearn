@@ -21,6 +21,7 @@
   <p>
     <a href="{% url 'courses:edit' course.pk %}">Rename or publish course</a> ·
     <a href="{% url 'courses:backup' course.pk %}">Back up course</a> ·
+    <a href="{% url 'courses:export' course.pk %}">Export course</a> ·
     {% if user.is_superuser %}
       <a href="{% url 'courses:copy' course.pk %}">Copy course</a> ·
       <a href="{% url 'courses:restore' course.pk %}">Restore course</a> ·

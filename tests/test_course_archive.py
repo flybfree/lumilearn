@@ -58,6 +58,23 @@ def test_backup_restore_with_optional_students_and_results(client, settings, tmp
     response = client.post(backup, {"include_students": True})
     complete = b"".join(response.streaming_content)
     assert response["Cache-Control"] == "private, no-store"
+    export = reverse("courses:export", args=[course.pk])
+    assert b"include_students" not in client.get(export).content
+    exported = b"".join(client.post(export, {"include_students": True}).streaming_content)
+    with ZipFile(BytesIO(exported)) as archive:
+        manifest = json.loads(archive.read("course.json"))
+        assert {"students", "attempts", "results"}.isdisjoint(manifest)
+    import_url = reverse("courses:import")
+    assert b"include_students" not in client.get(import_url).content
+    for title, payload in [("Exported content", exported), ("Content from backup", complete)]:
+        response = client.post(import_url, {
+            "file": SimpleUploadedFile("course.zip", payload), "title": title, "include_students": True,
+        })
+        assert response.status_code == 302
+        imported = Course.objects.get(title=title)
+        assert not imported.is_published and not imported.students.exists()
+        assert not Attempt.objects.filter(course=imported).exists()
+        assert imported.sections.get(title="Assignments").blocks.count() == 2
     for title, include in [("Course only", False), ("With results", True)]:
         response = client.post(restore, {
             "file": SimpleUploadedFile("source.zip", complete), "title": title,

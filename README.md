@@ -37,6 +37,11 @@ draft course. The importer creates one section per day, with subsections for
 Objectives, Lecture Topics, Textbook Readings, and Assignments.
 
 Use **Back up course** on a course page to download course content and files.
+For a content-only transfer, choose **Export course** on the course page, then
+**Import course** from the administrator's Courses dashboard. An import creates
+a draft and skips student enrolments and quiz results even when the uploaded ZIP
+is a backup that contains those records.
+
 Administrators can use **Restore course** to create a separate draft from the ZIP.
 Check **Include students and completed quiz results** when exporting and again
 when restoring to carry over the student roster and results. Restored students are
@@ -72,9 +77,21 @@ plugin on Linux. Start Docker before running the installer.
 .\install.ps1
 ```
 
-If your local PowerShell policy blocks scripts, you can launch it with a
-process-only policy setting:
-`powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\install.ps1`.
+If PowerShell says the file is not digitally signed, run
+`Get-ExecutionPolicy -List`. With `RemoteSigned`, Windows may mark a script
+downloaded from GitHub or extracted from a downloaded ZIP. After reviewing
+the script and confirming its source, unblock just that file and rerun it:
+
+```powershell
+Unblock-File -LiteralPath .\install.ps1
+.\install.ps1
+```
+
+On a personal computer with a local `Restricted` policy, you can use
+`powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\install.ps1`
+to set the policy for that process only. If `MachinePolicy` or `UserPolicy`
+enforces signing or blocks scripts, ask IT for an approved way to run the
+installer. See [Microsoft's execution policy documentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies).
 
 **Linux**
 

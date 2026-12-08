@@ -92,14 +92,14 @@ Attempt (status, started_at, deadline_at, submitted_at, score, max_score, shuffl
 - Importing `.mbz` files directly stays out of scope. The converter script in `tools/` is a one-off and not part of the app. It reads only `questions.xml` and extracts nothing else.
 
 ## Phases
-Status: phases 1 to 5 built. Phase 6 pending.
+Status: phases 1 to 5 built. Phase 6 in progress.
 
 1. **Foundation**: scaffold, Docker Compose with Caddy, custom user model, invite and verify flow, roles, CI.
 2. **Courses**: course, section and block CRUD, rich text, YouTube blocks, file attachments, enrolment, student dashboard, drag-and-drop ordering.
 3. **Quiz core**: models, multichoice (single and multiple-answer) and truefalse, quiz builder, questions per page and navigation settings, attempt flow with shuffling, autosave, grading, results and teacher attempts table.
 4. **Moodle XML import**: importer with preview and duplicate detection, tested on the sample files and all 41 converted real files, plus generated fixtures.
 5. **More types and options** (built; not used by the real course): shortanswer, numerical, matching, cloze, and **optional question pools** (a quiz draws N random questions from a category per student).
-6. **Hardening** (pending): permission review, accessibility, Docker deployment test on a VPS, backup routine. Backup and deployment docs exist but are untested.
+6. **Hardening** (in progress): permission review, accessibility, Docker deployment test on a VPS, and a full-instance backup routine.
 
 ## Project layout
 ```
@@ -116,7 +116,8 @@ lumilearn/
 
 ## Open items
 - Permission review done 2026-12-02: access checks hold, and `tests/test_permissions.py` locks them in. Sign-in is throttled per email. Still open: the bootstrap admin uses a fixed public password until first sign-in, and `/admin/` is publicly reachable.
-- Full Docker Compose deployment and browser walk-through have not been tested.
+- Keyboard navigation: the shared page layout has a skip link that moves keyboard focus to the main content. Verified in Chrome.
+- Local Docker Compose smoke tests cover HTTPS startup, the login page, and static files. A VPS deployment and full-instance recovery rehearsal remain open.
 - Later idea: a class storage folder for file sharing (large files, software), possibly after phase 6.
 - The sample backup has no images or cloze, so those need generated fixtures.
 - Vimeo or file-upload video is assumed out of scope.

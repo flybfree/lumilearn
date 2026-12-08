@@ -241,9 +241,12 @@ def restore_content(archive, manifest, title, written_files, include_students):
 
     if not isinstance(manifest["assets"], list):
         raise ValueError("Invalid image references.")
+    content_assets = set(referenced_assets(groups)) if not include_students else None
     for digest in manifest["assets"]:
         if not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest):
             raise ValueError("Invalid image reference.")
+        if content_assets is not None and digest not in content_assets:
+            continue
         info = archive.getinfo(f"images/{digest}")
         if info.file_size > 2 * 1024 * 1024:
             raise ValueError("An embedded image exceeds the size limit.")

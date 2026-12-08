@@ -1,12 +1,12 @@
 {% extends "base.html" %}
-{% block title %}Back up course | LumiLearn{% endblock %}
+{% block title %}{% if content_only %}Export course{% else %}Back up course{% endif %} | LumiLearn{% endblock %}
 {% block content %}
-<h1>Back up {{ course.title }}</h1>
-<p>The backup includes sections, attachments, quizzes, and question banks.</p>
+<h1>{% if content_only %}Export{% else %}Back up{% endif %} {{ course.title }}</h1>
+<p>{% if content_only %}The ZIP contains course content only{% else %}The backup includes course content{% endif %}, including sections, attachments, quizzes, and question banks.</p>
 <form method="post">
   {% csrf_token %}
   {{ form.as_p }}
-  <button type="submit">Download backup</button>
+  <button type="submit">{% if content_only %}Download course ZIP{% else %}Download backup{% endif %}</button>
   <a href="{% url 'courses:detail' course.pk %}">Cancel</a>
 </form>
 {% endblock %}
