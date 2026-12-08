@@ -14,7 +14,7 @@ services:
       - |
         python manage.py migrate --noinput
         python manage.py collectstatic --noinput
-        exec gunicorn --bind 0.0.0.0:8000 config.wsgi:application
+        exec gunicorn --bind 0.0.0.0:8000 --worker-class gthread --threads 16 config.wsgi:application
     healthcheck:
       test:
         - CMD
